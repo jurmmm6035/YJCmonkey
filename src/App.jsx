@@ -5,7 +5,7 @@ import {
   BookmarkPlus, Pin,
 } from "lucide-react";
 import "./storage.js"; // installs window.storage backed by localStorage
-import defaultReagentDb from "./default-reagent-db.json"; // bundled 藥冊 snapshot (2025YJC + 2023HSU + 2025YKW), seeded on first launch
+import defaultReagentDb from "./default-reagent-db.json"; // bundled 藥冊 snapshot (2026YJC + 2023HSU + 2025YKW)
 import { filterReagents } from "./chemAliases.js"; // 化學式/縮寫搜尋對照表（例如 K2CO3、dppf、TBAF）
 
 const ACCENT = "#185FA5";
@@ -122,6 +122,56 @@ function mergeLocations(existing, incoming) {
   const incomingLabel = trimmedIncoming.includes("-") ? trimmedIncoming.split("-")[0] : trimmedIncoming;
   map.set(incomingLabel, trimmedIncoming);
   return Array.from(map.values()).join("、");
+}
+
+// ---------- 內建藥冊版本 ----------
+// 換新的 default-reagent-db.json 時，把 BUNDLED_DB_VERSION 改掉，已安裝的手機下次開啟就會自動合併新版。
+const BUNDLED_DB_VERSION = "2026-11-YJC";
+const BUNDLED_DB_LABEL = "2026/11 鄭家藥冊";
+// 由內建藥冊管理的位置標籤（含被取代的舊版標籤）；其他標籤視為使用者自己匯入的，合併時保留
+const MANAGED_LABELS = new Set(["2025YJC", "2026YJC", "2023HSU", "2025YKW"]);
+
+function locationParts(s) {
+  return String(s || "").split(/、/).map((p) => p.trim()).filter(Boolean);
+}
+function labelOf(part) {
+  return part.includes("-") ? part.split("-")[0] : part;
+}
+
+function seedFromBundled(bundled) {
+  return bundled.map((d) => ({
+    id: uid(), name: d.name, cas: d.cas || "", mw: d.mw, location: d.location || "",
+    density: d.density || "", molarity: d.molarity || "", purity: d.purity || "",
+  }));
+}
+
+// 以新版內建藥冊為底，再把手機裡的資料補回去：
+// - 同 CAS（沒有 CAS 就比對名稱）的試劑：保留使用者填過的密度／濃度／純度，以及非內建標籤的位置
+// - 內建藥冊沒有的試劑：手動新增的保留；只屬於內建藥冊、新版已經移除的就刪掉
+function migrateReagentDb(local, bundled) {
+  const base = seedFromBundled(bundled);
+  const byCas = new Map();
+  const byName = new Map();
+  for (const e of base) {
+    if (e.cas) byCas.set(String(e.cas).trim().toLowerCase(), e);
+    byName.set(String(e.name).trim().toLowerCase(), e);
+  }
+  const extra = [];
+  for (const l of local) {
+    const cas = String(l.cas || "").trim().toLowerCase();
+    const match = cas ? byCas.get(cas) : byName.get(String(l.name || "").trim().toLowerCase());
+    const parts = locationParts(l.location);
+    const ownParts = parts.filter((p) => !MANAGED_LABELS.has(labelOf(p)));
+    if (match) {
+      for (const f of ["density", "molarity", "purity"]) {
+        if (l[f] !== undefined && l[f] !== null && String(l[f]) !== "" && !match[f]) match[f] = String(l[f]);
+      }
+      for (const p of ownParts) match.location = mergeLocations(match.location, p);
+    } else if (parts.length === 0 || ownParts.length > 0) {
+      extra.push({ ...l, id: l.id || uid(), location: ownParts.join("、") });
+    }
+  }
+  return [...base, ...extra];
 }
 
 function csvToRows(text) {
@@ -356,23 +406,32 @@ export default function ReactionCalculator() {
   useEffect(() => {
     (async () => {
       let loadedDb = false;
+      let storedVersion = null;
+      try {
+        const v = await window.storage.get("reagent-db-version", false);
+        storedVersion = v && v.value ? JSON.parse(v.value) : null; // persistKey 存的是 JSON 字串
+      } catch (e) {}
       try {
         const res = await window.storage.get("reagent-db", false);
         if (res && res.value) {
           const parsed = JSON.parse(res.value);
           if (parsed.length > 0) {
-            dbRef.current = parsed;
-            setDb(parsed);
+            if (storedVersion === BUNDLED_DB_VERSION) {
+              dbRef.current = parsed;
+              setDb(parsed);
+            } else {
+              // 內建藥冊有新版：合併進手機裡的資料庫，保留手動新增的試劑和填過的密度／濃度／純度
+              setDbPersist(migrateReagentDb(parsed, defaultReagentDb));
+              persistKey("reagent-db-version", BUNDLED_DB_VERSION);
+              setTimeout(() => showToast(`內建藥冊已更新（${BUNDLED_DB_LABEL}）`), 600);
+            }
             loadedDb = true;
           }
         }
       } catch (e) {}
       if (!loadedDb) {
-        const seeded = defaultReagentDb.map((d) => ({
-          id: uid(), name: d.name, cas: d.cas || "", mw: d.mw, location: d.location || "",
-          density: d.density || "", molarity: d.molarity || "", purity: d.purity || "",
-        }));
-        setDbPersist(seeded);
+        setDbPersist(seedFromBundled(defaultReagentDb));
+        persistKey("reagent-db-version", BUNDLED_DB_VERSION);
       }
       let saved = [];
       try {

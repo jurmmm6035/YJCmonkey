@@ -3,5863 +3,5775 @@
     "name": "1,5-Pentanediol",
     "cas": "111-29-5",
     "mw": 104.15,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A1-1/A3-2"
   },
   {
     "name": "4-Nitroacetopheone",
     "cas": "100-19-6",
     "mw": 165.15,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
     "name": "Nitrotoluene",
     "cas": "99-99-0",
     "mw": 137.14,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
     "name": "Phosphorous acid",
     "cas": "13598-36-2",
     "mw": 82.0,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
-    "name": "Phosphorus Pentoxide",
+    "name": "Phosphorous pentoxide",
     "cas": "1314-56-3",
     "mw": 141.94,
-    "location": "2025YJC-A1-3、2023HSU-704-B4-3"
+    "location": "2026YJC-A1-1/A1-3、2023HSU-704-B4-3"
   },
   {
-    "name": "Isophthalic acid",
+    "name": "Phthalic acid",
     "cas": "121-91-5",
-    "mw": 166.13,
-    "location": "2025YJC-A1-1、2023HSU-701 防潮箱2"
+    "mw": 166.15,
+    "location": "2026YJC-A1-1、2023HSU-701 防潮箱2"
   },
   {
-    "name": "phthalic anhydride",
+    "name": "Phthalic anhydride",
     "cas": "85-44-9",
-    "mw": 148.117,
-    "location": "2025YJC-A1-1、2023HSU-701 防潮箱1-D-T、2025YKW-T1-3"
+    "mw": 148.12,
+    "location": "2026YJC-A1-1、2023HSU-701 防潮箱1-D-T、2025YKW-T1-3"
   },
   {
-    "name": "Propiolic Acid",
+    "name": "Propiollic acid",
     "cas": "471-25-0",
-    "mw": 70.047,
-    "location": "2025YJC-A1-1、2025YKW-R1-4"
+    "mw": 70.05,
+    "location": "2026YJC-A1-1、2025YKW-R1-4"
   },
   {
-    "name": "Dimethyl Disulfide",
+    "name": "Dimethyl disulfide",
     "cas": "624-92-0",
     "mw": 94.2,
-    "location": "2023HSU-704-B3-2"
+    "location": "2026YJC-A1-1、2023HSU-704-B3-2"
   },
   {
-    "name": "Pyromellitic dianhydride",
+    "name": "Pyromellitic Dianhydride",
     "cas": "89-32-7",
     "mw": 218.12,
-    "location": "2025YJC-A1-1、2023HSU-701 防潮箱1-A-C、2025YKW-O3-3"
+    "location": "2026YJC-A1-1、2023HSU-701 防潮箱1-A-C、2025YKW-O3-3"
   },
   {
-    "name": "S(-)-1-Phenylethylamine",
+    "name": "(s)-(-)-1-phenyl ethylamine",
     "cas": "2627-86-3",
     "mw": 121.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A1-1/A3-2"
   },
   {
-    "name": "dodec-1-yne",
+    "name": "1-Dodecyne",
     "cas": "765-03-7",
-    "mw": 166.303,
-    "location": "2025YJC-R1-10、2023HSU-704-B3-2"
+    "mw": 166.3,
+    "location": "2026YJC-A1-1/A1-2/R1-10、2023HSU-704-B3-2"
   },
   {
-    "name": "2,7-Dibromofluorene",
+    "name": "2,7-DIBROMOFLUORENE",
     "cas": "16433-88-8",
-    "mw": 324.01,
-    "location": "2025YJC-A1-1、2023HSU-704-B3-2"
+    "mw": 324.017,
+    "location": "2026YJC-A1-1、2023HSU-704-B3-2"
   },
   {
     "name": "Trimethylsilyl acetate",
     "cas": "2754-27-0",
     "mw": 132.23,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
     "name": "1,4-Dibromo-2,5-difluorobenzene",
     "cas": "327-51-5",
     "mw": 271.88,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
     "name": "Octadecylmethyldichlorosilane",
     "cas": "5157-75-5",
     "mw": 367.51,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
     "name": "(4-Nitrophenyl)acetic acid",
     "cas": "104-03-0",
     "mw": 181.15,
-    "location": "2025YJC-A1-1"
+    "location": "2026YJC-A1-1"
   },
   {
     "name": "Ammonium thiocyanate",
     "cas": "1762-95-4",
     "mw": 76.12,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A1-1/A2-1"
   },
   {
-    "name": "propionic acid",
+    "name": "propionsaure",
     "cas": "79-09-4",
-    "mw": 74.07900000000001,
-    "location": "2025YJC-A1-1、2025YKW-Acid"
+    "mw": 74.079,
+    "location": "2026YJC-A1-1、2025YKW-Acid"
   },
   {
     "name": "(Bromomethyl)pyridine hydrobromide",
     "cas": "31106-82-8",
     "mw": 252.94,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Bis(chloromethyl)anthracene",
     "cas": "10387-13-0",
     "mw": 275.17,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
-    "name": "4-Bromobenzyl bromide, 98%",
+    "name": "Bromobenzyl bromide",
     "cas": "589-15-1",
-    "mw": 249.933,
-    "location": "2025YJC-A1-2、2025YKW-O3-5"
+    "mw": 249.93,
+    "location": "2026YJC-A1-2、2025YKW-O3-5"
   },
   {
     "name": "Bromohexanoic acid",
     "cas": "4224-70-8",
     "mw": 195.06,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Bromopropionic acid",
     "cas": "598-72-1",
     "mw": 152.98,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Bromoterephthalic acid",
     "cas": "586-35-6",
     "mw": 245.03,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Butyric acid",
     "cas": "107-92-6",
     "mw": 88.11,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Butyrophenone",
     "cas": "495-40-9",
     "mw": 148.2,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
-    "name": "1,1,1,3,3,3-Hexamethyldisilazane 98%",
+    "name": "Hexamethyldisilane",
     "cas": "999-97-3",
-    "mw": 161.395,
-    "location": "2025YJC-A3-5、2025YKW-O2-3"
+    "mw": 161.4,
+    "location": "2026YJC-A1-2/A3-5、2025YKW-O2-3"
   },
   {
     "name": "Hexanoic acid",
     "cas": "142-62-1",
     "mw": 116.16,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Terephthaloyl chloride",
     "cas": "100-20-9",
     "mw": 203.02,
-    "location": "2025YJC-A2-4、2023HSU-704-B4-4"
+    "location": "2026YJC-A1-2/A2-4、2023HSU-704-B4-4"
   },
   {
-    "name": "Tetraethylammonium hydroxide",
+    "name": "Tetraethylammonium hydroxide(20% in H2O)",
     "cas": "77-98-5",
-    "mw": 147.26,
-    "location": "2025YJC-A3-5"
+    "mw": 147.3,
+    "location": "2026YJC-A1-2/A3-5"
   },
   {
-    "name": "Tetrabutylammonium hexafluorophosphate",
+    "name": "Tetra-n-butylammoniumhexafluorophosphate",
     "cas": "3109-63-5",
-    "mw": 387.43,
-    "location": "2025YJC-A1-2、2023HSU-704-B4-4"
+    "mw": 387.44,
+    "location": "2026YJC-A1-2、2023HSU-704-B4-4"
   },
   {
-    "name": "P-Toluoyl Chloride",
+    "name": "Toluoyl chloride",
     "cas": "874-60-2",
     "mw": 154.59,
-    "location": "2025YJC-R3-7右、2023HSU-704-B4-4"
+    "location": "2026YJC-A1-2/R3-5/R3-7右、2023HSU-704-B4-4"
   },
   {
     "name": "Pyridinium chlorochromate",
     "cas": "26299-14-9",
-    "mw": 215.553,
-    "location": "2025YJC-Dry下、2025YKW-D2"
+    "mw": 215.56,
+    "location": "2026YJC-A1-2/Dry下、2025YKW-D2"
   },
   {
     "name": "4,4'-Dimethylbenzophenone",
     "cas": "611-97-2",
     "mw": 210.28,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-2/A1-5"
   },
   {
     "name": "Diphenyl phosphrorchloridate",
     "cas": "2524-64-3",
     "mw": 286.64,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Quinoline",
     "cas": "91-22-5",
-    "mw": 129.16199999999998,
-    "location": "2025YJC-A1-2、2023HSU-704-B4-3、2025YKW-O5-3"
+    "mw": 129.16,
+    "location": "2026YJC-A1-2、2023HSU-704-B4-3、2025YKW-O5-3"
   },
   {
     "name": "Methyl 2-bromopropionate",
     "cas": "5445-17-0",
     "mw": 167.0,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "2-Bromobenzyl alcohol",
     "cas": "18982-54-2",
     "mw": 187.03,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Thiocarbonyldiimidazole",
     "cas": "6160-65-2",
     "mw": 178.21,
-    "location": "2025YJC-A1-2"
-  },
-  {
-    "name": "m-tolylmagnesium bromide",
-    "cas": "",
-    "mw": 195.34,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Chromium chloride",
     "cas": "10025-73-7",
     "mw": 158.36,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "3,4-Thiophenedicarboxylic acid",
     "cas": "4282-29-5",
     "mw": 172.16,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Antimonyl oxide",
     "cas": "1309-64-4",
     "mw": 291.52,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
-    "name": "hexamethylphosphoraminde 99%",
+    "name": "Hexamethylphosphoramide",
     "cas": "680-31-9",
-    "mw": 179.20399999999998,
-    "location": "2025YJC-A2-6、2023HSU-704-R4-7、2025YKW-T2-2"
+    "mw": 179.204,
+    "location": "2026YJC-A1-2/A2-6、2023HSU-704-R4-7、2025YKW-T2-2"
   },
   {
     "name": "1-Bromoheptane",
     "cas": "629-04-9",
     "mw": 179.1,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "Isoeugenol",
     "cas": "97-54-1",
-    "mw": 163.19599999999997,
-    "location": "2025YJC-A1-2、2025YKW-O3-4"
+    "mw": 163.196,
+    "location": "2026YJC-A1-2、2025YKW-O3-4"
   },
   {
-    "name": "Tin(II) chloride dihydrate",
+    "name": "Tin dichloride dihydrate",
     "cas": "10025-69-1",
     "mw": 225.63,
-    "location": "2025YJC-A3-4、2023HSU-704-防潮箱 Q-Z"
+    "location": "2026YJC-A1-2/A3-4、2023HSU-704-防潮箱 Q-Z"
   },
   {
     "name": "2,2′-Bis(3-amino-4-hydroxyphenyl)hexafluoropropane",
     "cas": "83558-87-6",
     "mw": 366.26,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
-    "name": "Lithium hydroxide, 98%",
+    "name": "Lithium hydroxide",
     "cas": "1310-65-2",
     "mw": 23.947,
-    "location": "2025YJC-A1-2、2023HSU-701L-L-P、2025YKW-D1"
+    "location": "2026YJC-A1-2/A2-2、2023HSU-701L-L-P、2025YKW-D1"
   },
   {
-    "name": "sodium ethoxide",
+    "name": "Sodium ethoxide",
     "cas": "141-52-6",
     "mw": 68.05,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A1-2/A3-5"
   },
   {
     "name": "4-Aminophenol",
     "cas": "123-30-8",
     "mw": 109.13,
-    "location": "2025YJC-A1-2、2023HSU-701 防潮箱2"
+    "location": "2026YJC-A1-2、2023HSU-701 防潮箱2"
   },
   {
     "name": "Potassium thiocyanate",
     "cas": "333-20-0",
     "mw": 97.18,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
-    "name": "tetrafluorohydroquinone",
+    "name": "Tetrafluorohydroquinone",
     "cas": "771-63-1",
     "mw": 182.07,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A1-2/A3-3"
   },
   {
     "name": "4,4′-[1,4-Phenylenebis(oxy)]bis[benzenamine]",
     "cas": "3491-12-1",
     "mw": 292.34,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
     "name": "4-Hexylbenzoyl chloride",
     "cas": "50606-95-6",
     "mw": 224.73,
-    "location": "2025YJC-A1-2"
+    "location": "2026YJC-A1-2"
   },
   {
-    "name": "p-Tolylmagnesium bromide",
-    "cas": "4294-57-9",
-    "mw": 195.34,
-    "location": "2025YJC-A1-2"
-  },
-  {
-    "name": "9,9-Dihexyl-2,7-diiodo-9H-fluorene",
-    "cas": "278176-05-9",
-    "mw": 610.34,
-    "location": "2025YJC-A1-2"
-  },
-  {
-    "name": "Hydriodic acid, 57% w/w aq. Soln.",
+    "name": "Hydriodic acid",
     "cas": "10034-85-2",
-    "mw": 127.91199999999999,
-    "location": "2025YJC-R1-2、2025YKW-O3-2"
+    "mw": 127.912,
+    "location": "2026YJC-A1-3/R1-2、2025YKW-O3-2"
   },
   {
-    "name": "chlorobenzene",
+    "name": "Chlrobenzene",
     "cas": "108-90-7",
-    "mw": 112.55600000000001,
-    "location": "2025YJC-A1-3、2025YKW-T2-2"
-  },
-  {
-    "name": "hydrazine",
-    "cas": "302-01-2",
-    "mw": 32.05,
-    "location": "2025YJC-A1-3"
+    "mw": 112.556,
+    "location": "2026YJC-A1-2/A1-3、2025YKW-T2-2"
   },
   {
     "name": "Aluminum isopropoxide",
     "cas": "555-31-7",
     "mw": 204.25,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Chloromethyl benzyl alcohol",
     "cas": "16473-35-1",
     "mw": 156.61,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Chloromethylbenzoyl chloride",
     "cas": "876-08-4",
     "mw": 189.04,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Chlorotriphenyl-silane",
     "cas": "76-86-8",
     "mw": 294.85,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Cyclohexyl-2-pyrrolidinone",
     "cas": "6837-24-7",
     "mw": 167.25,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Ethyl-4-Aminobenzoate",
     "cas": "94-09-7",
     "mw": 165.19,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Ethylenediamine",
     "cas": "107-15-3",
     "mw": 60.1,
-    "location": "2025YJC-A1-3、2023HSU-701R"
+    "location": "2026YJC-A1-3、2023HSU-701R"
   },
   {
     "name": "Ethylphenol",
     "cas": "123-07-9",
     "mw": 122.17,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Ethyltrichlorosilane",
     "cas": "115-21-9",
     "mw": 163.51,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
-    "name": "Iron(III) Chloride hexahydrate",
+    "name": "Iron(lll) chloride hexahydrate",
     "cas": "10025-77-1",
     "mw": 270.3,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A1-3/A3-3"
   },
   {
-    "name": "Dianhydro-D-glucitol",
+    "name": "Isosorbide",
     "cas": "652-67-5",
     "mw": 146.14,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A1-3/A2-4"
   },
   {
-    "name": "L-Menthol, 99%",
+    "name": "L-Menthol",
     "cas": "2216-51-5",
-    "mw": 156.26899999999998,
-    "location": "2025YJC-A1-3、2025YKW-O5-4"
+    "mw": 156.27,
+    "location": "2026YJC-A1-3、2025YKW-O5-4"
   },
   {
     "name": "Phosphorus red",
     "cas": "1617-0250",
     "mw": 30.97,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Sodium hydrogen sulfate monohydrate",
     "cas": "10034-88-5",
     "mw": 138.08,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
-    "name": "Sodium tert-butoxide",
+    "name": "Sodium t-butoxide",
     "cas": "865-48-5",
-    "mw": 96.10499999999999,
-    "location": "2025YJC-A3-5、2023HSU-704-防潮箱 Q-Z、2025YKW-D2"
+    "mw": 96.1,
+    "location": "2026YJC-A1-3/A3-5、2023HSU-704-防潮箱 Q-Z、2025YKW-D2"
   },
   {
     "name": "Sodium thiomethoxide",
     "cas": "5188-07-8",
     "mw": 70.09,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Thiophene-3-carboxylic acid",
     "cas": "88-13-1",
-    "mw": 128.14499999999998,
-    "location": "2025YJC-A1-3、2023HSU-704-B4-5、2025YKW-O3-3"
+    "mw": 128.15,
+    "location": "2026YJC-A1-3、2023HSU-704-B4-5、2025YKW-O3-3"
   },
   {
     "name": "Tetramethylammonoum hydroxide",
     "cas": "75-59-2",
     "mw": 91.15,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "3-Aminopentane",
     "cas": "616-24-0",
     "mw": 87.16,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "(Triisopropylsilyl)acetylene",
     "cas": "89343-06-6",
     "mw": 182.38,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Zinc selenide",
     "cas": "1315-09-9",
     "mw": 144.34,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "Ethyl cyanoformate",
     "cas": "623-49-4",
     "mw": 99.089,
-    "location": "2025YJC-A1-3、2023HSU-704-B3-5、2025YKW-O4-3"
+    "location": "2026YJC-A1-3、2023HSU-704-B3-5、2025YKW-O4-3"
   },
   {
-    "name": "Iron(III) chloride, anhydrous, 98%",
+    "name": "Iron(III) Chloride anhydrous",
     "cas": "7705-08-0",
-    "mw": 162.195,
-    "location": "2025YJC-A1-3、2023HSU-704-防潮箱 A-I、2025YKW-D2"
+    "mw": 162.21,
+    "location": "2026YJC-A1-3、2023HSU-704-防潮箱 A-I、2025YKW-D2"
   },
   {
-    "name": "Bis(benzonitrile)palladium chloride",
+    "name": "Bis(benzonitrile) Palladium(II) chloride",
     "cas": "14220-64-5",
     "mw": 383.568,
-    "location": "2025YJC-Dry上、2023HSU-704-防潮箱 A-I、2025YKW-D4"
+    "location": "2026YJC-A1-3/Dry上、2023HSU-704-防潮箱 A-I、2025YKW-D4"
   },
   {
-    "name": "2-Thiophenecarbonitrile, 98%",
+    "name": "Thiophene-2-carbonitrile",
     "cas": "1003-31-2",
     "mw": 109.146,
-    "location": "2025YJC-R3-7左、2023HSU-704-R4-6、2025YKW-O1-4"
+    "location": "2026YJC-A1-6/A2-2/A3-6/R3-7左、2023HSU-704-R4-6、2025YKW-O1-4"
   },
   {
     "name": "3-Bromoaniline",
     "cas": "591-19-5",
     "mw": 172.02,
-    "location": "2025YJC-A1-3、2023HSU-704-B3-2"
+    "location": "2026YJC-A1-3、2023HSU-704-B3-2"
   },
   {
-    "name": "2-bromobutane",
+    "name": "2-Bromobutane",
     "cas": "78-76-2",
-    "mw": 137.01999999999998,
-    "location": "2025YJC-A1-4、2025YKW-O6-5"
+    "mw": 137.02,
+    "location": "2026YJC-A1-3/A1-4、2025YKW-O6-5"
   },
   {
     "name": "1-(Chloromethyl)naphthalene",
     "cas": "86-52-2",
     "mw": 176.64,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
-    "name": "Chloro hydrate",
+    "name": "Chloral hydrate",
     "cas": "302-17-0",
     "mw": 165.394,
-    "location": "2025YJC-A1-3、2025YKW-O1-4"
+    "location": "2026YJC-A1-3、2025YKW-O1-4"
   },
   {
     "name": "1-Bromooctadecane",
     "cas": "112-89-0",
     "mw": 333.39,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
-    "name": "1-Iodooctane, 98+%, stab. With copper",
+    "name": "1-Iodooctane",
     "cas": "629-27-6",
-    "mw": 240.128,
-    "location": "2025YJC-A1-6、2025YKW-O3-4"
+    "mw": 240.13,
+    "location": "2026YJC-A1-3/A1-6、2025YKW-O3-4"
   },
   {
-    "name": "octyl cyanoacetate",
+    "name": "Octyl cyanoacetate",
     "cas": "15666-97-4",
     "mw": 197.27,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A1-3/A2-2"
   },
   {
     "name": "Fullerene",
     "cas": "99685-96-8",
     "mw": 720.66,
-    "location": "2025YJC-A1-3"
+    "location": "2026YJC-A1-3"
   },
   {
     "name": "1,8-Octanediol",
     "cas": "629-41-4",
-    "mw": 146.23,
-    "location": "2025YJC-A3-3、2023HSU-704-B4-3"
+    "mw": 146.227,
+    "location": "2026YJC-A1-3/A3-3、2023HSU-704-B4-3"
   },
   {
     "name": "2,5-Dibromoaniline",
     "cas": "3638-73-1",
     "mw": 250.92,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-3/A1-5"
   },
   {
     "name": "Acetone",
     "cas": "67-64-1",
-    "mw": 58.080000000000005,
-    "location": "2025YJC-A1-3、2025YKW-O3-5"
+    "mw": 58.08,
+    "location": "2026YJC-A1-3、2025YKW-O3-5"
   },
   {
     "name": "Potassium bromide",
     "cas": "7758-02-3",
     "mw": 119.0,
-    "location": "2025YJC-A1-4、2023HSU-704-B7"
+    "location": "2026YJC-A1-4/Dry上、2023HSU-704-B7"
   },
   {
     "name": "1-Bromohexane",
     "cas": "111-25-1",
     "mw": 165.07,
-    "location": "2025YJC-A3-6"
+    "location": "2026YJC-A1-4/A3-6"
   },
   {
     "name": "Copper(II) chloride",
     "cas": "7447-39-4",
     "mw": 134.45,
-    "location": "2025YJC-A1-5、2023HSU-704-B7"
+    "location": "2026YJC-A1-4/A1-5、2023HSU-704-B7"
   },
   {
-    "name": "Copper(II) oxide",
+    "name": "Copper oxide",
     "cas": "1317-38-0",
-    "mw": 79.545,
-    "location": "2025YJC-A3-3"
+    "mw": 79.55,
+    "location": "2026YJC-A1-4/A3-3"
   },
   {
-    "name": "Lithium Bis(trifluoromethanesulfonyl)imide",
+    "name": "Bis(trifluoromethane)sulfonimide lithium salt",
     "cas": "90076-65-6",
-    "mw": 287.073,
-    "location": "2025YJC-A1-4、2025YKW-D1"
+    "mw": 287.09,
+    "location": "2026YJC-A1-4、2025YKW-D1"
   },
   {
     "name": "Methylammonium iodide",
     "cas": "14965-49-2",
     "mw": 158.97,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A1-4/A3-3"
   },
   {
     "name": "2′-Hydroxyacetophenone",
     "cas": "118-93-4",
     "mw": 136.0,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "2-Methylnaphthalene",
     "cas": "91-57-6",
     "mw": 142.2,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
-    "name": "Aluminum chloride,anhydrous,powder,99%",
+    "name": "Aluminium chloride",
     "cas": "7446-70-0",
-    "mw": 133.332,
-    "location": "2025YJC-A2-1、2023HSU-704-B3-2、2025YKW-D2"
+    "mw": 133.33,
+    "location": "2026YJC-A1-4/A2-1、2023HSU-704-B3-2、2025YKW-D2"
   },
   {
-    "name": "Aminocyclohexanol",
+    "name": "trans-4-Aminocyclohexanol",
     "cas": "27489-62-9",
     "mw": 115.17,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "2,5-Dimethylbenzyl chloride",
     "cas": "824-45-3",
     "mw": 154.64,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
-    "name": "N,N′-Dimethylethylenediamine",
+    "name": "N,N-Dimethylethylene diamine",
     "cas": "110-70-3",
-    "mw": 88.154,
-    "location": "2025YJC-A1-6、2025YKW-O4-2"
+    "mw": 88.15,
+    "location": "2026YJC-A1-4/A1-6、2025YKW-O4-2"
   },
   {
     "name": "Dimethylphenol",
     "cas": "95-87-4",
     "mw": 122.17,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
-    "name": "o-cresol",
+    "name": "O-cresol",
     "cas": "95-48-7",
-    "mw": 108.13999999999999,
-    "location": "2025YJC-A1-4、2025YKW-O5-4"
+    "mw": 108.14,
+    "location": "2026YJC-A1-4、2025YKW-O5-4"
   },
   {
-    "name": "4-Methoxyphenylacetic acid, 99%",
+    "name": "Methoxyphenylacetic acid",
     "cas": "104-01-8",
-    "mw": 166.176,
-    "location": "2025YJC-A3-5、2025YKW-O4-4"
+    "mw": 166.18,
+    "location": "2026YJC-A1-4/A3-5、2025YKW-O4-4"
   },
   {
-    "name": "4,4′-Methylenebis(cyclohexylamine)",
+    "name": "4,4-Methylenebis(cyclohexylamine)",
     "cas": "1761-71-3",
     "mw": 210.36,
-    "location": "2025YJC-A1-4、2023HSU-701 防潮箱1-D-T"
+    "location": "2026YJC-A1-4、2023HSU-701 防潮箱1-D-T"
   },
   {
     "name": "2,3-Difluorophenol",
     "cas": "6418-38-8",
     "mw": 130.09,
-    "location": "2025YJC-A1-4、2023HSU-704-B3-2"
+    "location": "2026YJC-A1-4、2023HSU-704-B3-2"
   },
   {
-    "name": "1-Bromobutane,98%",
+    "name": "Butyl bromide",
     "cas": "109-65-9",
-    "mw": 137.01999999999998,
-    "location": "2025YJC-A1-4、2025YKW-O3-2"
+    "mw": 137.02,
+    "location": "2026YJC-A1-4、2025YKW-O3-2"
   },
   {
     "name": "pentafluorobenzoic acid",
     "cas": "602-94-8",
     "mw": 212.07,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "p-Xylylene dibromide",
     "cas": "623-24-5",
     "mw": 263.69,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "Undecenoyl chloride",
     "cas": "38460-95-6",
     "mw": 202.72,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
-    "name": "triisopropyl borate",
+    "name": "Triisopropyl borate",
     "cas": "5419-55-6",
     "mw": 188.07,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-A1-4/R1-1/R1-3"
   },
   {
     "name": "Lithium hydroxide monohydrate",
     "cas": "1310-66-3",
-    "mw": 41.06,
-    "location": "2025YJC-A2-2"
+    "mw": 41.96,
+    "location": "2026YJC-A1-4/A2-2"
   },
   {
-    "name": "zinc chloride, anhydrous, 98+%",
+    "name": "Zinc chloride",
     "cas": "7646-85-7",
-    "mw": 136.28,
-    "location": "2025YJC-Dry上、2025YKW-D2"
+    "mw": 136.6,
+    "location": "2026YJC-A1-4/Dry上、2025YKW-D2"
   },
   {
-    "name": "1-(4-Bromophenyl)octane",
+    "name": "1-Bromo-4-n-octylbenzene",
     "cas": "51554-93-9",
-    "mw": 269.22,
-    "location": "2025YJC-A1-4、2023HSU-704-B3-2"
+    "mw": 269.23,
+    "location": "2026YJC-A1-4、2023HSU-704-B3-2"
   },
   {
     "name": "Eaton's Reagent",
     "cas": "39394-84-8",
     "mw": 141.94,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
-    "name": "1-Methyl-2-pyrrolidone",
+    "name": "1-Methyl-2-pyrrolidine",
     "cas": "872-50-4",
-    "mw": 99.133,
-    "location": "2025YJC-A4-2、2023HSU-701R、2025YKW-O6-4"
+    "mw": 99.13,
+    "location": "2026YJC-A1-4/A4-2、2023HSU-701R、2025YKW-O6-4"
   },
   {
-    "name": "1-Bromooctane",
+    "name": "1-Bromoctane",
     "cas": "111-83-1",
-    "mw": 193.12,
-    "location": "2025YJC-A2-3、2023HSU-704-B3-2"
+    "mw": 193.13,
+    "location": "2026YJC-A1-4/A1-6/A2-3、2023HSU-704-B3-2"
   },
   {
     "name": "lead iodide",
     "cas": "10101630",
     "mw": 461.01,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "trichloroisocyanuric acid",
     "cas": "87-90-1",
     "mw": 232.41,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
-    "name": "1,4-Dibromobenzene",
+    "name": "1,4-dibromobenzene",
     "cas": "106-37-6",
     "mw": 235.9,
-    "location": "2025YJC-A1-4、2023HSU-704-B3-2"
+    "location": "2026YJC-A1-4、2023HSU-704-B3-2"
   },
   {
     "name": "methylbenzene sulfonhydrazide",
     "cas": "1576358",
     "mw": 186.23,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "2,4-thiazolidinedione",
     "cas": "2295-31-0",
     "mw": 117.13,
-    "location": "2025YJC-A1-4"
+    "location": "2026YJC-A1-4"
   },
   {
     "name": "Potassium nitrate",
     "cas": "7757-79-1",
     "mw": 101.1,
-    "location": "2025YJC-A1-4、2023HSU-704-B7"
+    "location": "2023HSU-704-B7"
   },
   {
-    "name": "Hydrazine monohydrate, 80%",
+    "name": "hydrazine monohydrate",
     "cas": "7803-57-8",
     "mw": 50.061,
-    "location": "2025YJC-A1-5、2025YKW-O2-3"
+    "location": "2026YJC-A1-3/A1-5、2025YKW-O2-3"
   },
   {
     "name": "2-Hexyl-1-decanol",
     "cas": "2425-77-6",
     "mw": 242.44,
-    "location": "2025YJC-A2-1、2023HSU-704-B3-5"
+    "location": "2026YJC-A1-5/A2-1、2023HSU-704-B3-5"
   },
   {
     "name": "1,4-Diphenoxybenzene",
     "cas": "3061-36-7",
     "mw": 262.31,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "1,4-Diiodobenzene",
     "cas": "624-38-4",
     "mw": 329.9,
-    "location": "2025YJC-A3-3、2023HSU-704-B3-2"
+    "location": "2026YJC-A1-4/A3-3、2023HSU-704-B3-2"
   },
   {
     "name": "3-Bromopyridine",
     "cas": "626-55-1",
-    "mw": 157.998,
-    "location": "2025YJC-A2-2、2025YKW-O6-2"
+    "mw": 158.0,
+    "location": "2026YJC-A1-5/A2-2、2025YKW-O6-2"
   },
   {
     "name": "3-Bromobenzo[b]thiophene",
     "cas": "7342-82-7",
     "mw": 213.09,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "4-n-octyloxybenzoic acid",
     "cas": "2493-84-7",
     "mw": 250.33,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "Sodium cyanoborohydride, 95%",
+    "name": "Sodium cyanoborohydride",
     "cas": "25895-60-7",
-    "mw": 62.84199999999999,
-    "location": "2025YJC-A1-5、2025YKW-D3"
+    "mw": 62.84,
+    "location": "2026YJC-A1-5、2025YKW-D3"
   },
   {
     "name": "9-Heptadecanone",
     "cas": "540-08-9",
     "mw": 254.46,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "Dichlorodioctylsilane",
+    "name": "Di-n-octyldichlorosilane",
     "cas": "18416-07-4",
     "mw": 325.43,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A1-5/A2-1"
   },
   {
-    "name": "5-Norbornene-2,3-dicarboxylic Anhydride",
+    "name": "5-Norbornene-2,3-dicarboxylic anhydride",
     "cas": "826-62-0",
     "mw": 164.16,
-    "location": "2025YJC-A1-5、2023HSU-701L-B"
+    "location": "2026YJC-A1-5、2023HSU-701L-B"
   },
   {
     "name": "2-Bromophenol",
     "cas": "95-56-7",
-    "mw": 173.009,
-    "location": "2025YJC-A1-5、2025YKW-O3-3"
+    "mw": 173.01,
+    "location": "2026YJC-A1-5、2025YKW-O3-3"
   },
   {
     "name": "4,4,5,5-Tetramethyl-2-phenyl-1,3,2-dioxaborolane",
     "cas": "24388-23-6",
     "mw": 204.08,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "2,5-Lutidine",
     "cas": "589-93-5",
     "mw": 107.15,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "Acetyl chloride, 98%",
+    "name": "Acetyl chloride",
     "cas": "75-36-5",
-    "mw": 78.495,
-    "location": "2025YJC-A2-5、2025YKW-T1-3"
+    "mw": 78.5,
+    "location": "2026YJC-A1-5/A2-5/R1-11、2025YKW-T1-3"
   },
   {
-    "name": "1,2-Dimethoxyethane",
+    "name": "Ethylene Glycol Dimethyl Ether",
     "cas": "110-71-4",
     "mw": 90.12,
-    "location": "2025YJC-A1-5、2023HSU-701R"
+    "location": "2026YJC-A1-5、2023HSU-701R"
   },
   {
     "name": "Ethylpropionat",
     "cas": "105-37-3",
     "mw": 102.13,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "isobutyl methyl ketone",
+    "name": "Isobutylmethylketone",
     "cas": "108-10-1",
     "mw": 100.16,
-    "location": "2025YJC-R3-1"
+    "location": "2026YJC-A1-5/R3-1"
   },
   {
     "name": "Naphthabenzin",
     "cas": "145-50-6",
     "mw": 374.43,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "Propylbenzol",
     "cas": "103-65-1",
     "mw": 120.19,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "Sodium bis(trimethylsilyl)amide",
+    "name": "Sodiumbis(trimethylsilyl)amide (1M in THF)",
     "cas": "1070-89-9",
-    "mw": 184.38,
-    "location": "2025YJC-A1-6、2023HSU-704-R4-3"
+    "mw": 183.38,
+    "location": "2026YJC-A1-5/A1-6、2023HSU-704-R4-3"
   },
   {
     "name": "Styrene",
     "cas": "100-42-5",
-    "mw": 104.15199999999999,
-    "location": "2025YJC-A1-5、2025YKW-R1-5"
+    "mw": 104.15,
+    "location": "2026YJC-A1-5/R3-1、2025YKW-R1-5"
   },
   {
     "name": "Poly(ethylene glycol methyl ether)",
     "cas": "9004-74-4",
     "mw": 350.0,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5/A3-1"
   },
   {
     "name": "4-Methyl-2-pentanol",
     "cas": "108-11-2",
     "mw": 102.18,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "Benzophenone imine",
     "cas": "1013-88-3",
     "mw": 181.23,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "2-Ethyl-1-hexylamine",
+    "name": "2-Ethylhexylamine",
     "cas": "104-75-6",
-    "mw": 129.24699999999999,
-    "location": "2025YJC-A1-5、2023HSU-704-R4-5、2025YKW-O6-4"
+    "mw": 129.247,
+    "location": "2026YJC-A1-5、2023HSU-704-R4-5、2025YKW-O6-4"
   },
   {
     "name": "4,4'-Dimethoxybenzophenone",
     "cas": "90-96-0",
-    "mw": 242.274,
-    "location": "2025YJC-A1-5、2025YKW-O2-2"
+    "mw": 242.27,
+    "location": "2026YJC-A1-5、2025YKW-O2-2"
   },
   {
     "name": "1,2,4,5-Benzenetetramone tetrahydrochloride",
     "cas": "4506-66-5",
     "mw": 284.01,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "4,4'-Dihydroxybenzophenone",
     "cas": "611-99-4",
     "mw": 214.22,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "1,3-DIBROMO-5,5- DIMETHYLHYDRATION, 98%",
+    "name": "1,3-Dibromo-5,5-dimethylhydantoin",
     "cas": "77-48-5",
-    "mw": 285.923,
-    "location": "2025YJC-A3-5、2025YKW-D4"
+    "mw": 285.92,
+    "location": "2026YJC-A1-5/A3-5、2025YKW-D4"
   },
   {
-    "name": "CsOH aqueous 50 wt%",
+    "name": "Cesium hydroxide",
     "cas": "21351-79-1",
     "mw": 149.912,
-    "location": "2025YJC-A2-3、2025YKW-D1"
+    "location": "2026YJC-A1-5/A2-3、2025YKW-D1"
   },
   {
     "name": "1,2,4,5-Tetrabromobenzene",
     "cas": "636-28-2",
     "mw": 393.7,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A1-5/A2-2"
   },
   {
     "name": "Diphenylgermanium dichloride",
     "cas": "1613-66-7",
     "mw": 297.71,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "1-Formylpiperidine",
+    "name": "N-Formylpiperidine",
     "cas": "2591-86-8",
     "mw": 113.16,
-    "location": "2025YJC-A1-5、2023HSU-704-B3-5"
+    "location": "2026YJC-A1-5、2023HSU-704-B3-5"
   },
   {
     "name": "2-Bromo-5-methoxybenzaldehyde",
     "cas": "7507-86-0",
     "mw": 215.05,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "9,10-Phenanthrenequinone",
+    "name": "Phenanthrenequinone",
     "cas": "84-11-7",
-    "mw": 208.21,
-    "location": "2025YJC-A3-6"
+    "mw": 208.22,
+    "location": "2026YJC-A1-5/A3-6"
   },
   {
     "name": "1-Methylpiperazine",
     "cas": "109-01-3",
     "mw": 100.16,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "(3,3,3-Trifluoropropyl)trimethoxysilane",
     "cas": "429-60-7",
     "mw": 218.25,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "2,6-Dihydroxynaphthalene",
+    "name": "2,6-Dihydroxy naphthalene",
     "cas": "581-43-1",
     "mw": 160.17,
-    "location": "2025YJC-A2-4、2023HSU-704-防潮箱 A-I"
+    "location": "2026YJC-A1-5/A2-4、2023HSU-704-防潮箱 A-I"
   },
   {
     "name": "2-Bromopyridine",
     "cas": "109-04-6",
     "mw": 157.998,
-    "location": "2025YJC-A1-5、2023HSU-701L-B、2025YKW-O6-5"
+    "location": "2026YJC-A1-5、2023HSU-701L-B、2025YKW-O6-5"
   },
   {
     "name": "Copper(II)-acetate",
     "cas": "66923-66-8",
     "mw": 199.65,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
     "name": "Tris(4,7-diphenyl-1,10-phenanthroline)ruthenium(II) dichloride complex",
     "cas": "36309-88-3",
     "mw": 1169.17,
-    "location": "2025YJC-A1-5"
+    "location": "2026YJC-A1-5"
   },
   {
-    "name": "1-Bromododecane",
+    "name": "1-bromododecane",
     "cas": "143-15-7",
     "mw": 249.23,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A1-5/A3-3"
   },
   {
     "name": "Acrylic acid 2-hydroxyethyl Ester",
     "cas": "818-61-1",
     "mw": 116.12,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "Chlorohexane",
     "cas": "544-10-5",
     "mw": 120.62,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "Cyclohexene",
     "cas": "110-83-8",
     "mw": 82.14,
-    "location": "2025YJC-A1-6、2023HSU-704-B6"
+    "location": "2026YJC-A1-6、2023HSU-704-B6"
   },
   {
     "name": "Dimethylfuran",
     "cas": "625-86-5",
     "mw": 96.13,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "Ethylbenzene",
     "cas": "100-41-1",
     "mw": 106.17,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "Heptylaniline",
     "cas": "37529-27-4",
     "mw": 191.32,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
-    "name": "Linalool, 97%",
+    "name": "Linalool",
     "cas": "78-70-6",
-    "mw": 154.253,
-    "location": "2025YJC-A1-6、2025YKW-O6-2"
+    "mw": 154.25,
+    "location": "2026YJC-A1-6、2025YKW-O6-2"
   },
   {
     "name": "Methoxy-2-propanol",
     "cas": "107-98-2",
     "mw": 90.12,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "2-n-Octyl-1-dodecanol",
     "cas": "5333-42-6",
-    "mw": 298.55,
-    "location": "2025YJC-A3-5、2023HSU-704-B4-3"
+    "mw": 298.56,
+    "location": "2026YJC-A1-6/A2-2/A2-3/A3-5、2023HSU-704-B4-3"
   },
   {
     "name": "Copper(Ⅰ) oxide",
     "cas": "1317-39-1",
     "mw": 143.09,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6/Dry下"
   },
   {
-    "name": "fluorene, 98+%",
+    "name": "Fluorene",
     "cas": "86-73-7",
-    "mw": 166.223,
-    "location": "2025YJC-A1-6、2023HSU-704-B3-5、2025YKW-O5-4"
+    "mw": 166.22,
+    "location": "2026YJC-A1-6、2023HSU-704-B3-5、2025YKW-O5-4"
   },
   {
-    "name": "trimethylamine hydrochloride",
+    "name": "Trimethylamine hydrochloride",
     "cas": "593-81-7",
     "mw": 95.57,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A1-6/A3-3"
   },
   {
     "name": "Triphenylmethane",
     "cas": "519-73-3",
     "mw": 244.33,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "4,4'-Dibromobiphenyl",
     "cas": "92-86-4",
     "mw": 312.0,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
-    "name": "o-Phenylenediamine",
+    "name": "1,2-Phenylenediamine",
     "cas": "95-54-5",
-    "mw": 108.14399999999999,
-    "location": "2025YJC-A3-6、2025YKW-R1-2"
+    "mw": 108.14,
+    "location": "2026YJC-A1-6/A3-6、2025YKW-R1-2"
   },
   {
     "name": "2-Nitroaniline",
     "cas": "88-74-4",
-    "mw": 138.12,
-    "location": "2025YJC-A1-6、2023HSU-704-B4-3"
+    "mw": 138.13,
+    "location": "2026YJC-A1-6、2023HSU-704-B4-3"
   },
   {
-    "name": "potassium fluoride 99% , extra pure, anhydrous",
+    "name": "Potassium fluoride",
     "cas": "7789-23-3",
-    "mw": 58.096000000000004,
-    "location": "2025YJC-A1-6、2023HSU-704-B7、2025YKW-O4-5"
+    "mw": 58.096,
+    "location": "2026YJC-A1-6、2023HSU-704-B7、2025YKW-O4-5"
   },
   {
     "name": "Diethyl oxalate",
     "cas": "95-92-1",
     "mw": 146.14,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
-    "name": "4-tert-butylpyridine",
+    "name": "4-tert-Butylpyridine",
     "cas": "3978-81-2",
     "mw": 135.21,
-    "location": "2025YJC-A1-6、2023HSU-704-B3-2"
+    "location": "2026YJC-A1-6、2023HSU-704-B3-2"
   },
   {
-    "name": "Bis(trimethyltin) acetylene",
-    "cas": "2117-50-2",
-    "mw": 351.61,
-    "location": "2025YJC-A1-6"
-  },
-  {
-    "name": "1-iodo-2-nitrobenzene, 97%",
+    "name": "1-Iodo-2-nitrobenzene",
     "cas": "609-73-4",
-    "mw": 249.007,
-    "location": "2025YJC-A1-6、2025YKW-O2-4"
+    "mw": 249.01,
+    "location": "2026YJC-A1-6、2025YKW-O2-4"
   },
   {
-    "name": "Cesium Fluoride,99%",
+    "name": "Cesium fluoride",
     "cas": "13400-13-0",
-    "mw": 151.903,
-    "location": "2025YJC-Dry上、2025YKW-D1"
+    "mw": 151.91,
+    "location": "2026YJC-A1-6/Dry上、2025YKW-D1"
   },
   {
     "name": "Pyrene",
     "cas": "129-00-0",
-    "mw": 202.2506,
-    "location": "2025YJC-A1-6、2023HSU-704-B3-5"
+    "mw": 202.29,
+    "location": "2026YJC-A1-6、2023HSU-704-B3-5"
   },
   {
     "name": "4-Bromo-2-nitroaniline",
     "cas": "875-51-4",
     "mw": 217.02,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "Tetrafluoroboric acid-diethyl ether complex",
     "cas": "67969-82-8",
     "mw": 161.93,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
-    "name": "Boron trifluoride diethyl etherate, 98+%",
+    "name": "Boron trifluoride etherate",
     "cas": "109-63-7",
-    "mw": 141.927,
-    "location": "2025YJC-R1-3、2023HSU-704-R4-5、2025YKW-O2-3"
+    "mw": 141.93,
+    "location": "2026YJC-A1-6/R3-4/R1-2、2023HSU-704-R4-5、2025YKW-O2-3"
   },
   {
     "name": "Tetramethylamimonium chloride",
     "cas": "75-57-0",
     "mw": 109.6,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
     "name": "Glyoxal",
     "cas": "107-22-2",
     "mw": 58.04,
-    "location": "2025YJC-A1-6"
+    "location": "2026YJC-A1-6"
   },
   {
-    "name": "2,3-Dichloro-5,6-dicyano-1,4- benzoquinone, 98%",
+    "name": "2,3-Dichloro-5.6-dicyano-1,4-benzoquinone",
     "cas": "84-58-2",
-    "mw": 227.0,
-    "location": "2025YJC-R1-9、2023HSU-704-R4-5、2025YKW-O6-3"
+    "mw": 227.01,
+    "location": "2026YJC-A1-6/R3-3右/R1-7、2023HSU-704-R4-5、2025YKW-O6-3"
   },
   {
-    "name": "heptyne",
+    "name": "1-Heptyne",
     "cas": "628-71-7",
-    "mw": 96.17,
-    "location": "2025YJC-R3-4"
+    "mw": 96.57,
+    "location": "2026YJC-A1-6/R3-4"
   },
   {
-    "name": "Glycerol",
+    "name": "Glycerol anhydrous extrapure",
     "cas": "56-81-5",
     "mw": 92.1,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A1-6/A2-5"
   },
   {
     "name": "Acetamide",
     "cas": "60-35-5",
     "mw": 59.07,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "2-Acetonaphthone",
     "cas": "93083",
     "mw": 170.21,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "N-Acetylglycine",
     "cas": "543-24-8",
     "mw": 117.1,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "2-Aminobenzophenone",
     "cas": "2835-77-0",
-    "mw": 197.23,
-    "location": "2025YJC-A2-1、2023HSU-701L-A"
+    "mw": 197.24,
+    "location": "2026YJC-A2-1、2023HSU-701L-A"
   },
   {
-    "name": "4-aminobenzonitrile, 98%",
+    "name": "4-Aminobenzonitrile",
     "cas": "873-74-5",
-    "mw": 118.139,
-    "location": "2025YJC-A2-1、2025YKW-O6-3"
+    "mw": 118.14,
+    "location": "2026YJC-A2-1、2025YKW-O6-3"
   },
   {
     "name": "(+)-6-Aminopenicillanic acid",
     "cas": "551-16-6",
     "mw": 216.25,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "Ammonium nitrate",
     "cas": "6484-52-2",
     "mw": 80.04,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "Ammonium sulfate",
     "cas": "7783-20-2",
     "mw": 132.14,
-    "location": "2025YJC-A2-1、2023HSU-701R"
+    "location": "2026YJC-A2-1、2023HSU-701R"
   },
   {
     "name": "1-Decyne",
     "cas": "764-93-2",
     "mw": 138.25,
-    "location": "2025YJC-R3-7右"
+    "location": "2026YJC-A2-1/A2-2/R3-7右"
   },
   {
     "name": "2-Ethylhexyl cyanoacetate",
     "cas": "13361-34-7",
     "mw": 197.27,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "Benzil, 99+%",
+    "name": "Benzil",
     "cas": "134-81-6",
-    "mw": 210.232,
-    "location": "2025YJC-A2-1、2025YKW-O4-5"
+    "mw": 210.23,
+    "location": "2026YJC-A2-1、2025YKW-O4-5"
   },
   {
     "name": "2,6-diamino-anthraquinone",
     "cas": "131-14-6",
     "mw": 238.241,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "9-aminofluorene hydrochloride",
     "cas": "5978-75-6",
     "mw": 217.69,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "3-ethylrhodanine",
     "cas": "7648-01-3",
     "mw": 161.245,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "2-butyne-1,4-diol",
     "cas": "110-65-6",
     "mw": 86.09,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "4-Hydroxybenzoic acid",
     "cas": "99-96-7",
-    "mw": 138.122,
-    "location": "2025YJC-A2-1、2023HSU-701L-E-K、2025YKW-O4-3"
+    "mw": 138.12,
+    "location": "2026YJC-A2-1、2023HSU-701L-E-K、2025YKW-O4-3"
   },
   {
     "name": "Aniline hydrochloride",
     "cas": "142-04-1",
     "mw": 129.59,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "4,4'-Dimethoxybenzil",
+    "name": "p-Anisil",
     "cas": "1226-42-2",
     "mw": 270.28,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "Anthraflavic Acid",
+    "name": "Anthraflavic acid",
     "cas": "84-60-6",
     "mw": 240.21,
-    "location": "2025YJC-A2-1、2023HSU-701L-A"
+    "location": "2026YJC-A2-1、2023HSU-701L-A"
   },
   {
     "name": "Antimony(IV) oxide",
     "cas": "1332-81-6",
     "mw": 307.52,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "n-Amyltriphenylphosphonium bromide",
     "cas": "21406-61-1",
     "mw": 413.34,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "4-Ethyltoluene",
     "cas": "622-96-8",
     "mw": 120.19,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "D,L-alanine",
     "cas": "302-72-7",
     "mw": 89.09,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "3-Iodoanisole",
     "cas": "766-85-8",
     "mw": 234.03,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "2-Iodoethanol",
     "cas": "624-76-0",
     "mw": 171.97,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "1-Iodopentane",
     "cas": "628-17-1",
     "mw": 198.05,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "4-Iodophenetole",
     "cas": "699-08-1",
     "mw": 248.06,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "Iridium acetylacetonate",
     "cas": "15635-87-7",
     "mw": 489.54,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "Iridium trichloride",
     "cas": "10025-83-9",
     "mw": 298.58,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "D,L-Isoleucine",
     "cas": "443-79-8",
     "mw": 131.18,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "L-Isoleucine",
     "cas": "73-32-5",
     "mw": 131.18,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "(S)-2-Amino-4-methylpentanoic acid, 98+%",
+    "name": "L-Leucine",
     "cas": "61-90-5",
-    "mw": 131.175,
-    "location": "2025YJC-A2-2、2025YKW-O4-3"
+    "mw": 131.17,
+    "location": "2026YJC-A2-1/A2-2、2025YKW-O4-3"
   },
   {
     "name": "4-hydroxybutyl acrylate",
     "cas": "2478-10-06 00:00:00",
     "mw": 144.17,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "benzoylchloromethyl ether",
     "cas": "3587-60-8",
     "mw": 156.61,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "anthranilic acid",
     "cas": "118-92-3",
     "mw": 137.14,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "1,4-Diacetoxybenzene",
+    "name": "1,4-diacetoxy benzene",
     "cas": "1205-91-0",
     "mw": 194.18,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "Trioctylmethylammonium chloride (Aliquat 336)",
+    "name": "Trioctylmethylammonium Chloride",
     "cas": "63393-96-4",
     "mw": 404.164,
-    "location": "2025YJC-A2-1、2023HSU-704-B3-2、2025YKW-O1-2"
+    "location": "2026YJC-A2-1、2023HSU-704-B3-2、2025YKW-O1-2"
   },
   {
     "name": "Triethylene glycol divinyl ether",
     "cas": "765-12-8",
     "mw": 202.25,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "Sulfuryl chloride,97%",
+    "name": "Sulfuryl chloride",
     "cas": "7791-25-5",
-    "mw": 134.95800000000003,
-    "location": "2025YJC-R1-6、2025YKW-O3-2"
+    "mw": 134.958,
+    "location": "2026YJC-A2-1/R1-6、2025YKW-O3-2"
   },
   {
-    "name": "(Trimethylsilyl)acetylene, 98%",
+    "name": "ethynyltrimetylsilane",
     "cas": "1066-54-2",
     "mw": 98.22,
-    "location": "2025YJC-R1-1、2025YKW-R1-2"
+    "location": "2026YJC-R3-3左/R1-1/R1-3、2025YKW-R1-2"
   },
   {
-    "name": "4,4'-Oxydiphthalic anhydride",
+    "name": "4,4′-Oxydiphthalic anhydride",
     "cas": "1823-59-2",
     "mw": 310.21,
-    "location": "2025YJC-A2-1、2023HSU-704-B7"
+    "location": "2026YJC-A2-1、2023HSU-704-B7"
   },
   {
     "name": "Tetramethoxysilane",
     "cas": "681-84-5",
     "mw": 152.22,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "3,3′-[Sulfonylbis(4,1-phenyleneoxy)]bis[benzenamine]",
     "cas": "30203-11-3",
     "mw": 432.49,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-1/A2-5"
   },
   {
     "name": "Vinyltrimethoxysilane",
     "cas": "2768-02-07 00:00:00",
     "mw": 148.23,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "4,4'-Biphthalic Anhydride",
     "cas": "2420-78-3",
     "mw": 294.22,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "3-(Methyacryloyloxy) Propyl Trimethoxysilane",
+    "name": "3-(Trimethoxysilyl)propyl methacrylate",
     "cas": "2530-85-0",
-    "mw": 248.3483,
-    "location": "2025YJC-A2-1、2023HSU-704-B3-5"
+    "mw": 248.348,
+    "location": "2026YJC-A2-1、2023HSU-704-B3-5"
   },
   {
     "name": "Diphenyl isophthalate",
     "cas": "744-45-6",
     "mw": 318.32,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
     "name": "Nickel(II) Bromide Ethylene Glycol Dimethyl Ether Complex",
     "cas": "28923-39-3",
     "mw": 308.61,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "1,2- Bis(diphenylphosphino)ethane,97+",
+    "name": "1,2-Bis(diphenylphosphino)ethane",
     "cas": "1663-45-2",
     "mw": 398.426,
-    "location": "2025YJC-A2-1、2023HSU-704-B3-2、2025YKW-D4"
+    "location": "2026YJC-A2-1、2023HSU-704-B3-2、2025YKW-D4"
   },
   {
     "name": "Cyclobutane-1,2,3,4-tetracarboxylic dianhydride",
     "cas": "4415-87-6",
     "mw": 196.11,
-    "location": "2025YJC-A2-1、2023HSU-701 防潮箱2"
+    "location": "2023HSU-701 防潮箱2"
   },
   {
-    "name": "Cobalt(II) chloride",
+    "name": "Cobalt chloride",
     "cas": "7646-79-9",
     "mw": 129.84,
-    "location": "2025YJC-A3-2、2023HSU-701 防潮箱2"
+    "location": "2026YJC-A2-1/A3-2、2023HSU-701 防潮箱2"
   },
   {
     "name": "Tellurium tetrachloride",
     "cas": "10026-07-0",
     "mw": 269.41,
-    "location": "2025YJC-A2-1"
+    "location": "2026YJC-A2-1"
   },
   {
-    "name": "Hexachloroplatinic acid hexahydrate",
+    "name": "hydrogen hexachloroplatinate(III)",
     "cas": "18497-13-7",
     "mw": 517.9,
-    "location": "2025YJC-A2-1、2023HSU-704-R4-4"
+    "location": "2026YJC-A2-1、2023HSU-704-R4-4"
   },
   {
     "name": "bromothymol blue",
     "cas": "76-59-5",
     "mw": 624.32,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "Benzoin",
     "cas": "119-53-9",
     "mw": 212.24,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "Benzyltriethylammonium chloride 98%",
+    "name": "Benzyltriethylammonium Chloride",
     "cas": "56-37-1",
-    "mw": 203.71,
-    "location": "2025YJC-A2-2、2025YKW-O1-2"
+    "mw": 227.78,
+    "location": "2026YJC-A2-2、2025YKW-O1-2"
   },
   {
-    "name": "(S)-(-)-1,1'-Bi-2-naphthol, 99%",
+    "name": "(S)-(–)-1,1'-bi-2-naphthol",
     "cas": "18531-99-2",
-    "mw": 302.32899999999995,
-    "location": "2025YJC-A2-2、2025YKW-D2"
+    "mw": 286.33,
+    "location": "2026YJC-A2-2、2025YKW-D2"
   },
   {
-    "name": "4,4'-Dihydroxybiphenyl",
+    "name": "4,4'-Biphenol",
     "cas": "92-88-6",
     "mw": 186.21,
-    "location": "2025YJC-A2-4、2023HSU-701L-B"
+    "location": "2026YJC-A2-2/A2-4、2023HSU-701L-B"
   },
   {
-    "name": "Bisphenol A diglycidyl ether",
+    "name": "2,2-bis(4-glycidyloxyphenyl)propane",
     "cas": "1675-54-3",
-    "mw": 340.41,
-    "location": "2025YJC-A2-2、2023HSU-701 防潮箱2"
+    "mw": 340.42,
+    "location": "2026YJC-A2-2、2023HSU-701 防潮箱2"
   },
   {
     "name": "2,2-bis(4-hydroxyphenyl)hexafluoropropane",
     "cas": "1478-61-1",
     "mw": 336.23,
-    "location": "2025YJC-A2-2"
-  },
-  {
-    "name": "4.4'-bis-(bromomethyl)biphenyl",
-    "cas": "20248-86-6",
-    "mw": 340.05,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "2,5-bis(chloromethyl)-p-xylene",
     "cas": "6298-72-2",
     "mw": 203.11,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "2,5-bis(hexyloxy)benzene-1,4-diacetonitrile",
     "cas": "151903-53-6",
     "mw": 356.5,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "Boric acid (GR), 99.5%",
+    "name": "Boric acid",
     "cas": "10043-35-3",
-    "mw": 61.831,
-    "location": "2025YJC-A2-2、2025YKW-I"
+    "mw": 61.83,
+    "location": "2026YJC-A2-2、2025YKW-I"
   },
   {
-    "name": "11-Bromo-1-undecanol",
+    "name": "11-bromo-1-undecanol",
     "cas": "1611-56-9",
     "mw": 251.2,
-    "location": "2025YJC-A2-2、2023HSU-701L-B"
+    "location": "2026YJC-A2-2、2023HSU-701L-B"
   },
   {
     "name": "1-Bromo-2,5-dimethoxybenzene",
     "cas": "25245-34-5",
     "mw": 217.07,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "5-Bromo-1-pentanol, 90%",
+    "name": "5-bromo-1-pentanol",
     "cas": "34626-51-2",
-    "mw": 167.046,
-    "location": "2025YJC-A2-2、2025YKW-R1-2"
+    "mw": 167.04,
+    "location": "2026YJC-A2-2、2025YKW-R1-2"
   },
   {
     "name": "4-Bromo-2-fluoroaniline",
     "cas": "367-24-8",
     "mw": 190.01,
-    "location": "2025YJC-A2-2、2023HSU-704-B3-2"
+    "location": "2026YJC-A2-2、2023HSU-704-B3-2"
   },
   {
     "name": "1-Bromo-3-chloropropane",
     "cas": "109-70-6",
     "mw": 157.44,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-Bromo-3-methylaniline",
     "cas": "6933-10-04 00:00:00",
     "mw": 186.06,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "2-Bromo-6-methoxynaphthalene",
     "cas": "5111-65-9",
     "mw": 237.09,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-Bromoacetophenone",
     "cas": "99-90-1",
     "mw": 199.05,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-Bromobenzyl alcohol",
     "cas": "873-75-6",
     "mw": 187.04,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "1-Bromodecane",
     "cas": "112-29-8",
     "mw": 221.18,
-    "location": "2025YJC-A3-6"
+    "location": "2026YJC-A2-2/A2-3/A3-6"
   },
   {
     "name": "4-Bromophenylacetic acid",
     "cas": "1878-68-8",
     "mw": 215.05,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "4-Bromoveratrole, 97%",
+    "name": "4-Bromoveratrole",
     "cas": "2859-78-1",
-    "mw": 217.06199999999998,
-    "location": "2025YJC-A2-2、2025YKW-O4-4"
+    "mw": 217.07,
+    "location": "2026YJC-A2-2、2025YKW-O4-4"
   },
   {
     "name": "trans-4-n-butyl cyclohexane-carboxylic acid",
     "cas": "38289-28-0",
     "mw": 184.28,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-(tert-butyl)benzyl chloride",
     "cas": "19692-45-6",
     "mw": 182.69,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "1-n-butyl-4-iodobenzene",
     "cas": "20651-67-6",
     "mw": 260.12,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "2-(4-tert-Butylphenyl)-5-(4-biphenylyl)-1,3,4-oxadiazole",
     "cas": "15082-28-7",
-    "mw": 354.44,
-    "location": "2025YJC-A2-2、2023HSU-701L-B"
+    "mw": 354.45,
+    "location": "2026YJC-A2-2、2023HSU-701L-B"
   },
   {
-    "name": "L-(+)-lactic acid",
+    "name": "L-(+)-Lactic acid",
     "cas": "79-33-4",
     "mw": 90.08,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-A2-2/R3-4"
   },
   {
     "name": "Lanthanum(III) chloride heptahydrate",
     "cas": "10025-84-0",
     "mw": 371.37,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "1-Dodecanol",
+    "name": "Lauryl alcohol",
     "cas": "112-53-8",
-    "mw": 186.33,
-    "location": "2025YJC-A2-2、2023HSU-704-B3-2"
+    "mw": 186.3,
+    "location": "2026YJC-A2-2、2023HSU-704-B3-2"
   },
   {
     "name": "D,L-Leucine",
     "cas": "328-39-2",
     "mw": 131.17,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "Lithium trifluoromethanesulfonate",
     "cas": "33454-82-9",
     "mw": 156.0,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "Benzoic acid, 98%",
+    "name": "Benzoic acid",
     "cas": "65-85-0",
-    "mw": 122.123,
-    "location": "2025YJC-A2-2、2023HSU-704-B3-2、2025YKW-O6-5"
+    "mw": 122.12,
+    "location": "2026YJC-A2-2、2023HSU-704-B3-2、2025YKW-O6-5"
   },
   {
     "name": "1,2-benzenedimethanol",
     "cas": "612-14-6",
     "mw": 138.16,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4,4'-Bis(carbazol-9-yl)biphenyl",
     "cas": "58328-31-7",
     "mw": 484.59,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-(tert-Butyl)benzyl bromide",
     "cas": "18880-00-7",
     "mw": 227.15,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "1,5-Dihydroxynaphthalene",
     "cas": "83-56-7",
     "mw": 160.17,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-2/A2-3"
   },
   {
     "name": "pyridinium dichromate (PDC)",
     "cas": "20039-37-6",
     "mw": 376.2,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "2-Aminobiphenyl",
+    "name": "2-aminobiphenyl",
     "cas": "90-41-5",
     "mw": 169.22,
-    "location": "2025YJC-A2-2、2023HSU-701L-A"
+    "location": "2026YJC-A2-2、2023HSU-701L-A"
   },
   {
     "name": "6-bromo-2-naphthoic acid",
     "cas": "5773-80-8",
     "mw": 251.08,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-Bromopyridine hydrochloride",
     "cas": "19524-06-2",
     "mw": 194.46,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "benzoin isobutyl ether",
     "cas": "22499-12-3",
     "mw": 268.3,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "Barium hydroxide octahydrate",
     "cas": "12230-71-6",
     "mw": 315.46,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "4-Bromo-2,6-dimethylphenol",
+    "name": "4-bromo-2,6-dimethylphenol",
     "cas": "2374-05-2",
     "mw": 201.06,
-    "location": "2025YJC-A2-2、2023HSU-704-B3-2"
+    "location": "2026YJC-A2-2、2023HSU-704-B3-2"
   },
   {
     "name": "R-(-)-3-bromo-2-methyl-1-propanol",
     "cas": "93381-28-3",
     "mw": 153.02,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "Ethyl acetoacetate, 99+%",
+    "name": "ethyl acetoacetate",
     "cas": "141-97-9",
     "mw": 130.143,
-    "location": "2025YJC-A2-2、2023HSU-704-B3-5、2025YKW-O5-2"
+    "location": "2026YJC-A2-2、2023HSU-704-B3-5、2025YKW-O5-2"
   },
   {
     "name": "BINOL",
     "cas": "602-09-5",
     "mw": 286.33,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "2-bromo-p-xylene",
     "cas": "553-94-6",
     "mw": 185.06,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "3,5-dihydrobenzoic acid",
     "cas": "99--10-5",
     "mw": 154.12,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "4-sec-butylaniline",
     "cas": "30273-11-1",
     "mw": 149.23,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "1,10-Phenanthroline",
     "cas": "66-71-7",
     "mw": 180.21,
-    "location": "2025YJC-A2-2、2025YKW-O4-2"
+    "location": "2025YKW-O4-2"
   },
   {
     "name": "2′,4′-Dihydroxyacetophenone",
     "cas": "89-84-9",
     "mw": 152.15,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "Acenaphthene",
     "cas": "83-32-9",
     "mw": 154.21,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
-    "name": "2-naphthol",
+    "name": "2-Naphthol",
     "cas": "135-19-3",
-    "mw": 144.17299999999997,
-    "location": "2025YJC-A3-4、2025YKW-O2-4"
+    "mw": 144.173,
+    "location": "2026YJC-A2-2/A3-4、2025YKW-O2-4"
   },
   {
     "name": "Dimethyl succinate",
     "cas": "106-65-0",
     "mw": 146.14,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-2/A2-3"
   },
   {
-    "name": "1,8-Diazabicyclo[5.4.0]undec-7-ene, 99%",
+    "name": "1,8-Diazabicyclo[5.4.0]undec-7-ene",
     "cas": "6674-22-2",
-    "mw": 152.24099999999999,
-    "location": "2025YJC-A2-2、2023HSU-704-B3-2、2025YKW-O1-3"
-  },
-  {
-    "name": "1,1,1,3,3,3-Hexafluoro-2-propanol",
-    "cas": "920-66-1",
-    "mw": 168.04,
-    "location": "2025YJC-A2-2"
+    "mw": 152.241,
+    "location": "2026YJC-A2-2、2023HSU-704-B3-2、2025YKW-O1-3"
   },
   {
     "name": "lignoceric saure",
     "cas": "557-59-5",
     "mw": 368.64,
-    "location": "2025YJC-A2-2"
+    "location": "2026YJC-A2-2"
   },
   {
     "name": "Coumarin 1",
     "cas": "91-44-1",
     "mw": 231.29,
-    "location": "2025YJC-A2-3"
-  },
-  {
-    "name": "4-hexylbenzoic acid",
-    "cas": "21643-38-9",
-    "mw": 206.28,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2,5-diamino-1,4-dihydroxy-benzene dihydrochloride",
     "cas": "365-02924",
     "mw": 213.06,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2,6-dimethylnaphthalene",
     "cas": "581-42-0",
     "mw": 156.22,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "n-Caprinaldehyde",
     "cas": "112-31-2",
     "mw": 156.27,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "D-(+)-Cellobiose",
     "cas": "528-50-7",
     "mw": 342.29,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
-    "name": "Cerium(III) chloride heptahydrate, 99%",
+    "name": "Cerium(III) chloride heptahydrate",
     "cas": "18618-55-8",
-    "mw": 1469.7810000000002,
-    "location": "2025YJC-A2-3、2025YKW-D1"
+    "mw": 372.58,
+    "location": "2026YJC-A2-3、2025YKW-D1"
   },
   {
     "name": "Cetyl alcohol",
     "cas": "36653-82-4",
     "mw": 242.44,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
-    "name": "p-Chlorobenzoic acid",
+    "name": "4-Chlorobenzoic acid",
     "cas": "74-11-3",
     "mw": 156.57,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
-    "name": "Charcoal activated, powder pr. g grade",
+    "name": "Charcoal activated",
     "cas": "7440-44-0",
-    "mw": 12.011,
-    "location": "2025YJC-A2-3、2025YKW-I"
+    "mw": 12.01,
+    "location": "2026YJC-A2-3、2025YKW-I"
   },
   {
     "name": "3-Chloro-4-hydroxy-benzoic acid",
     "cas": "3964-58-7",
     "mw": 181.57,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "1-Chloroanthraquinone",
     "cas": "82-44-0",
     "mw": 242.66,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "Cholesterol",
     "cas": "57-88-5",
     "mw": 386.65,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2,4,6-Collidine",
     "cas": "108-75-8",
     "mw": 121.18,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "1,4-Cyclohexanediol",
     "cas": "556-48-9",
     "mw": 116.16,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "Ethyl phenylacetate",
     "cas": "101-97-3",
     "mw": 164.2,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "1-Ethyl-2-iodobenzene",
     "cas": "18282-40-1",
     "mw": 232.06,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2,2'-Ethylidenebis(4,6-di-tert-butylphenol)",
     "cas": "35958-30-6",
     "mw": 438.7,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2-Fluoro-4-iodoaniline",
     "cas": "29632-74-4",
     "mw": 237.01,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
-    "name": "Iodine monochloride solution",
+    "name": "Iodine monochloride",
     "cas": "7790-99-0",
-    "mw": 162.36,
-    "location": "2025YJC-R1-13"
+    "mw": 162.35,
+    "location": "2026YJC-A2-3/R3-4/R1-10/R1-12"
   },
   {
     "name": "Copper(II) acetate monohydrate",
     "cas": "6046-93-1",
     "mw": 199.65,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "4-Fluorobiphenyl",
     "cas": "324-74-3",
     "mw": 172.2,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "n-Propyl Triphenylphosphonium bromide",
     "cas": "6228-47-3",
     "mw": 385.28,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
-    "name": "3-Vinyl-2-pyrrolidinone",
+    "name": "N-vinyl-2-pyrrolidone",
     "cas": "88-12-0",
     "mw": 111.14,
-    "location": "2025YJC-A2-3、2023HSU-704-B4-5"
+    "location": "2026YJC-A2-3、2023HSU-704-B4-5"
   },
   {
     "name": "Iron(III) perchlorate hydrate",
     "cas": "15201-61-3",
     "mw": 354.19,
-    "location": "2025YJC-A2-3"
-  },
-  {
-    "name": "Quinine sulfate salt monohydrate",
-    "cas": "303137-00-0",
-    "mw": 440.51,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "1,5-Dibromo-2,6-dihydroxynaphthalene",
     "cas": "132178-78-0",
     "mw": 317.96,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "trans-cinnamic acid",
     "cas": "140-10-3",
     "mw": 148.16,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "Coumarin 138",
     "cas": "62669-74-3",
     "mw": 229.28,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "Norbornadiene Rhodium(I) Chloride Dimer",
     "cas": "12257-42-0",
     "mw": 461.0,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2,6-dimethylquinoline",
     "cas": "877-43-0",
     "mw": 157.21,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "ferrous sulfate",
     "cas": "7720-78-7",
     "mw": 151.91,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "3,5-Di-tert-butyltoluol",
     "cas": "15181-11-0",
     "mw": 204.35,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "Quinizarin",
     "cas": "81-64-1",
     "mw": 240.21,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "2-2-diphenylpropane",
     "cas": "778-22-3",
     "mw": 196.29,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "1,2-Bis[bis(pentafluorophenyl)phosphino]ethane",
     "cas": "76858-94-1",
     "mw": 794.19,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
-    "name": "Tetrafluoroboric acid, ca 50% w/w aq. Soln.",
+    "name": "Tetrafluoroboric acid",
     "cas": "16872-11-0",
     "mw": 87.81,
-    "location": "2025YJC-R3-4、2025YKW-O3-4"
+    "location": "2026YJC-A2-3/R3-4、2025YKW-O3-4"
   },
   {
     "name": "1,4-Naphthalenediol",
     "cas": "571-60-8",
     "mw": 160.17,
-    "location": "2025YJC-A2-3"
+    "location": "2026YJC-A2-3"
   },
   {
     "name": "3,4-Dimethylanisole",
     "cas": "4685-47-6",
     "mw": 136.19,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,5-Dimethylanisole",
     "cas": "1706-11-2",
     "mw": 136.19,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "4-(Dimethylamino)pyridine, 99%",
     "cas": "1122-58-3",
     "mw": 122.17099999999999,
-    "location": "2025YJC-A2-4、2023HSU-701 防潮箱2、2025YKW-O4-3"
+    "location": "2023HSU-701 防潮箱2、2025YKW-O4-3"
   },
   {
     "name": "9,10-Dimethylanthracene",
     "cas": "781-43-1",
     "mw": 206.29,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "1,10-Decanediol",
     "cas": "112-47-0",
     "mw": 174.28,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-2/A2-4"
   },
   {
     "name": "9-Decen-1-ol",
     "cas": "13019-22-2",
     "mw": 156.27,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "1,4-Diacetoxy-2-bromo-benzene",
     "cas": "52376-16-6",
     "mw": 273.08,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "3,3'-Diaminobenzidine",
     "cas": "91-95-2",
     "mw": 214.27,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
-    "name": "4,4'-Diaminodiphenyl Ether",
+    "name": "4,4'-Diaminodiphenyl ether",
     "cas": "101-80-4",
     "mw": 200.24,
-    "location": "2025YJC-A2-4、2023HSU-701L-A"
+    "location": "2026YJC-A2-4、2023HSU-701L-A"
   },
   {
     "name": "3,3'-Diaminodiphenyl methane",
     "cas": "19471-12-6",
     "mw": 198.26,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,6-Dimethylphenol",
     "cas": "576-26-1",
-    "mw": 122.17,
-    "location": "2025YJC-A2-4、2023HSU-701L-C-D"
+    "mw": 122.16,
+    "location": "2026YJC-A2-4、2023HSU-701L-C-D"
   },
   {
-    "name": "1,4-Diazabicyclo[2.2.2]octane, 98%",
+    "name": "1,4-Diazabicyclo[2.2.2]octane",
     "cas": "280-57-9",
-    "mw": 112.176,
-    "location": "2025YJC-R3-3右、2025YKW-D2"
+    "mw": 112.17,
+    "location": "2026YJC-A2-4/R3-3右、2025YKW-D2"
   },
   {
     "name": "Dibenzo-18-crown 6-Ether",
     "cas": "14187-32-7",
     "mw": 360.41,
-    "location": "2025YJC-A2-4、2023HSU-704-B3-2"
+    "location": "2023HSU-704-B3-2"
   },
   {
     "name": "5-Dibenzosuberenone",
     "cas": "2222-33-5",
     "mw": 206.24,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "Dibenzyldithiocarbamic acid, zinc salt",
     "cas": "14726-36-4",
     "mw": 610.2,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "9,10-Dibromoanthracene",
     "cas": "523-27-3",
     "mw": 336.04,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "3,5-Dibromobenzoic acid",
     "cas": "618-58-6",
     "mw": 279.93,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "1,7-Dibromoheptane",
     "cas": "4549-31-9",
     "mw": 258.0,
-    "location": "2025YJC-A2-4"
-  },
-  {
-    "name": "4,4'-Dicarboxydiphenyl ether",
-    "cas": "2215-89-6",
-    "mw": 258.23,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "p-Dichlorobenzene",
     "cas": "106-46-7",
     "mw": 147.0,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "m-Dichlorobenzene",
     "cas": "541-73-1",
     "mw": 147.0,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "1,4-Dichlorocyclohexane(cis-trans mixture)",
     "cas": "19398-57-3",
     "mw": 153.05,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "α,α'-Dichloro-m-xylene",
     "cas": "626-16-4",
     "mw": 175.06,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,5-Dichlorophenol",
     "cas": "583-78-8",
     "mw": 163.0,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "Diethyl-2,5-dihydroxyterephthalate",
     "cas": "5870-38-2",
     "mw": 254.24,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,5-Difluoroaniline",
     "cas": "367-30-6",
-    "mw": 129.109,
-    "location": "2025YJC-A2-4、2025YKW-O1-5"
+    "mw": 129.11,
+    "location": "2026YJC-A2-4、2025YKW-O1-5"
   },
   {
     "name": "2,2'-Dihydroxy-4,4'-dimethoxybenzophenone",
     "cas": "131-54-4",
     "mw": 274.27,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "3,4-Dihydroxybenzaldehyde",
     "cas": "139-85-5",
     "mw": 138.12,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "3,4-Dihydroxybenzoic acid",
     "cas": "99-50-3",
     "mw": 154.12,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,4-Dihydroxybenzoic acid",
     "cas": "89-86-1",
     "mw": 154.12,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "3,5-Dihydroxybenzyl alcohol",
     "cas": "29654-55-5",
-    "mw": 108.13999999999999,
-    "location": "2025YJC-A2-4、2023HSU-704-B3-2、2025YKW-O1-4"
+    "mw": 140.14,
+    "location": "2026YJC-A2-4、2023HSU-704-B3-2、2025YKW-O1-4"
   },
   {
     "name": "2,5-Dihydroxy-p-quinone",
     "cas": "615-94-1",
     "mw": 140.1,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
-    "name": "Dimesitylboron fluoride",
-    "cas": "436-59-9",
-    "mw": 268.19,
-    "location": "2025YJC-A2-4"
-  },
-  {
-    "name": "dimethoxybenzyl alcohol",
+    "name": "3,4-Dimethoxybenzyl alcohol",
     "cas": "93-03-8",
     "mw": 168.19,
-    "location": "2025YJC-R3-3右"
+    "location": "2026YJC-A2-4/R3-3右"
   },
   {
     "name": "2,6-Dimethoxyphenol",
     "cas": "91-10-1",
     "mw": 154.17,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "Dimethyl 5-hydroxyisophthalate",
     "cas": "13036-02-7",
     "mw": 210.19,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "Dimethyl isophthalate",
     "cas": "1459-93-4",
     "mw": 194.19,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,5-Dimethyl-1,3,4-thiadiazole",
     "cas": "27464-82-0",
     "mw": 114.17,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "1,5-Dimethyl-2-pyrrolecarbonitrile",
     "cas": "56341-36-7",
     "mw": 120.15,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
-    "name": "3-(Dimethylamino)propyl Chloride Hydrochloride",
+    "name": "3-Dimethylaminopropylchlorid hydrochlorid",
     "cas": "5407-04-5",
     "mw": 158.07,
-    "location": "2025YJC-A2-4、2023HSU-704-B3-2"
+    "location": "2026YJC-A2-4、2023HSU-704-B3-2"
   },
   {
     "name": "2,5-Dimethylbenzoic acid",
     "cas": "610-72-0",
     "mw": 150.17,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "1-(2,5-Dimethylphenyl)piperazine",
     "cas": "1013-25-8",
     "mw": 190.29,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,5-dimethylthiophene",
     "cas": "638-02-8",
     "mw": 112.19,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
     "name": "N,N-Dimethyl-α-naphthylamine",
     "cas": "86-56-6",
     "mw": 171.24,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,7-Dinitro-9-fluorenone",
     "cas": "31551-45-8",
     "mw": 270.2,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
     "name": "2,2'-Dinitrobiphenyl",
     "cas": "2436-96-6",
     "mw": 244.21,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
-    "name": "N-N-DimethyImethacrylamide",
-    "cas": "6976-91-6",
-    "mw": 113.16,
-    "location": "2025YJC-A2-4"
-  },
-  {
-    "name": "N,N′-Dicyclohexylcarbodiimide",
+    "name": "Dicyclohexylcarbodiimide",
     "cas": "538-75-0",
-    "mw": 206.33300000000003,
-    "location": "2025YJC-A2-4、2023HSU-701L-C-D、2025YKW-O3-3"
+    "mw": 206.333,
+    "location": "2026YJC-A2-4、2023HSU-701L-C-D、2025YKW-O3-3"
   },
   {
     "name": "Sodium amide",
     "cas": "7782-92-5",
     "mw": 39.01,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
-    "name": "2-Isopropoxy-4,4,5,5-Tetramethyl-1,3,2-Dioxaborolane",
+    "name": "Isopropoxy 4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
     "cas": "61676-62-8",
     "mw": 186.06,
-    "location": "2025YJC-R1-2、2023HSU-704-B4-2"
+    "location": "2026YJC-A2-4/R1-2/R1-3、2023HSU-704-B4-2"
   },
   {
     "name": "2,6-dibromoaniline",
     "cas": "608-30-0",
     "mw": 250.92,
-    "location": "2025YJC-A2-4"
+    "location": "2026YJC-A2-4"
   },
   {
-    "name": "2-(2-Ethoxyethoxy)ethanol",
+    "name": "Diethylene glycol monoethyl ether",
     "cas": "111-90-0",
     "mw": 134.17,
-    "location": "2025YJC-A2-5、2023HSU-704-B6"
+    "location": "2026YJC-A2-5、2023HSU-704-B6"
   },
   {
-    "name": "2, 4-Dihydroxybenzaldehyde",
+    "name": "2,4-Dihydroxybenzaldehyde",
     "cas": "95-01-2",
-    "mw": 138.122,
-    "location": "2025YJC-A2-5、2025YKW-O3-2"
+    "mw": 138.12,
+    "location": "2026YJC-A2-5、2025YKW-O3-2"
   },
   {
     "name": "2,7-Dihydroxynaphthalene",
     "cas": "582-17-2",
     "mw": 160.17,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "1,4-Dimethoxybenzene",
     "cas": "150-78-7",
     "mw": 138.17,
-    "location": "2025YJC-A2-5、2023HSU-704-B3-2"
+    "location": "2026YJC-A2-5、2023HSU-704-B3-2"
   },
   {
-    "name": "3,4-Dimethoxyphenylacetic acid 98%",
+    "name": "(3,4-Dimethoxyphenyl)-acetic acid",
     "cas": "93-40-3",
-    "mw": 196.202,
-    "location": "2025YJC-A2-5、2025YKW-O5-3"
+    "mw": 196.2,
+    "location": "2026YJC-A2-5、2025YKW-O5-3"
   },
   {
     "name": "3,7-Dimethyl-1-octanol",
     "cas": "106-21-8",
-    "mw": 158.28,
-    "location": "2025YJC-A3-6"
+    "mw": 158.29,
+    "location": "2026YJC-A2-5/A3-6"
   },
   {
     "name": "Dimethyl-2,6-naphthalene dicarboxylate",
     "cas": "840-65-3",
     "mw": 244.24,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "Dipotassium hydrogenphosphate",
     "cas": "7758-11-4",
     "mw": 174.18,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "Disodium hydrogen phosphate anhydrous",
     "cas": "7558-79-4",
     "mw": 141.96,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "2,6-Di-tert-butyl phenol",
     "cas": "128-39-2",
     "mw": 206.33,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
-    "name": "2,6-Di-tert-butyl-4-methylphenol",
+    "name": "2,6-Di-tert-butyl-4-methyl phenol",
     "cas": "128-37-0",
-    "mw": 220.35,
-    "location": "2025YJC-A2-5、2023HSU-704-B3-2"
+    "mw": 220.36,
+    "location": "2026YJC-A2-5、2023HSU-704-B3-2"
   },
   {
     "name": "β-D-Galactose pentaacetate",
     "cas": "4163-60-4",
     "mw": 390.33,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "D-Glucosamine hydrochloride",
     "cas": "66-84-2",
     "mw": 215.63,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "D-(+)-Glucose anhydrous",
     "cas": "462-62-6",
     "mw": 180.16,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "Glycine ethyl ester hydrochloride",
     "cas": "623-33-6",
     "mw": 139.58,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "Graphite flake",
     "cas": "7782-42-5",
     "mw": 12.01,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "Sodium methoxide",
     "cas": "124-41-4",
-    "mw": 54.024,
-    "location": "2025YJC-A2-6、2023HSU-704-B4-4、2025YKW-O5-3"
+    "mw": 54.02,
+    "location": "2026YJC-A2-5/A2-6、2023HSU-704-B4-4、2025YKW-O5-3"
   },
   {
     "name": "Decanoic acid",
     "cas": "334-48-5",
     "mw": 172.26,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "2,1,3-Benzothiadiazole",
     "cas": "273-13-2",
     "mw": 136.17,
-    "location": "2025YJC-A2-5、2023HSU-704-B3-2"
+    "location": "2026YJC-A2-4/A2-5、2023HSU-704-B3-2"
   },
   {
-    "name": "phenol",
+    "name": "Phenol",
     "cas": "108-95-2",
-    "mw": 98.145,
-    "location": "2025YJC-A2-5、2023HSU-704-B4-3、2025YKW-O2-4"
+    "mw": 94.11,
+    "location": "2026YJC-A2-5、2023HSU-704-B4-3、2025YKW-O2-4"
   },
   {
-    "name": "4-Hydroxyphenylacetic Acid",
+    "name": "p-Hydroxyphenylacetic acid",
     "cas": "156-38-7",
     "mw": 152.15,
-    "location": "2025YJC-A2-5、2023HSU-704-B3-5"
+    "location": "2026YJC-A2-2/A2-5、2023HSU-704-B3-5"
   },
   {
-    "name": "2-Ethylhexanol",
+    "name": "2-Ethtl-1-hexanol",
     "cas": "104-76-7",
     "mw": 130.23,
-    "location": "2025YJC-A2-5、2023HSU-704-B3-5"
+    "location": "2026YJC-A2-5、2023HSU-704-B3-5"
   },
   {
     "name": "3,5-dinitrobenzoic acid",
     "cas": "99-34-3",
     "mw": 212.11,
-    "location": "2025YJC-A2-5"
+    "location": "2026YJC-A2-5"
   },
   {
     "name": "3,5-Heptanedione",
     "cas": "7424-54-6",
-    "mw": 128.171,
-    "location": "2025YJC-A2-6、2025YKW-O6-4"
+    "mw": 128.17,
+    "location": "2026YJC-A2-6、2025YKW-O6-4"
   },
   {
-    "name": "Heptaldehyde",
+    "name": "n-Heptyl aldehyde",
     "cas": "111-71-7",
     "mw": 114.19,
-    "location": "2025YJC-R1-3、2023HSU-704-B3-5"
+    "location": "2026YJC-A2-6/R1-2、2023HSU-704-B3-5"
   },
   {
     "name": "Hexabromobenzene",
     "cas": "87-82-1",
     "mw": 551.49,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Hexachloroethane",
     "cas": "67-72-1",
     "mw": 236.74,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "1-Iodonaphthalene",
     "cas": "90-14-2",
     "mw": 254.07,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "N,N'-Diisopropylcarbodiimide",
     "cas": "693-13-0",
     "mw": 126.2,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "4-(Hexyloxy)-benzaldehyde",
     "cas": "5136-94-7",
     "mw": 206.28,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "4-Hexyloxyphenol",
     "cas": "18979-55-0",
     "mw": 194.27,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "4-(4'-n-hexylphenyl)benzoic acid",
     "cas": "59662-48-5",
     "mw": 282.38,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "5-Hexyn-1-ol",
     "cas": "928-90-5",
     "mw": 98.15,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "HOBt (anhydrous)",
     "cas": "2592-95-2",
     "mw": 135.13,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "6-Hydroxy-2-naphthoic acid",
     "cas": "16712-64-4",
     "mw": 188.18,
-    "location": "2025YJC-A3-6、2023HSU-701R"
+    "location": "2026YJC-A2-6/A3-6、2023HSU-701R"
   },
   {
     "name": "4-Hydroxy-3-nitrobenzoic acid",
     "cas": "616-82-0",
     "mw": 183.12,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "4-Hydroxy-4'-iodobiPhenyl",
     "cas": "29558-78-9",
     "mw": 296.11,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "3-Hydroxycinnamic acid",
     "cas": "14755-02-3",
     "mw": 164.16,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "6-Hydroxycoumarin",
     "cas": "6093-68-1",
     "mw": 162.14,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
-    "name": "7-Hydroxycoumarin, 98%",
+    "name": "7-Hydroxycoumarin",
     "cas": "93-35-6",
-    "mw": 162.144,
-    "location": "2025YJC-A2-6、2025YKW-O4-2"
+    "mw": 162.14,
+    "location": "2026YJC-A2-6、2025YKW-O4-2"
   },
   {
     "name": "2-(2-Hydroxyethoxy)phenol",
     "cas": "4792-78-3",
     "mw": 154.16,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
-    "name": "Hydroxylamine hydrochloride, 99%",
+    "name": "Hydroxylamine hydrochloride",
     "cas": "5470-11-1",
-    "mw": 69.488,
-    "location": "2025YJC-A2-6、2023HSU-704-R4-9、2025YKW-O5-3"
+    "mw": 69.49,
+    "location": "2026YJC-A2-6、2023HSU-704-R4-9、2025YKW-O5-3"
   },
   {
     "name": "D-4-Hydroxyphenyl-glycine",
     "cas": "22818-40-2",
     "mw": 167.16,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
-    "name": "N-Hydroxysuccinimide, 98%",
+    "name": "N-Hydroxysuccinimide (NHS)",
     "cas": "6066-82-6",
-    "mw": 115.088,
-    "location": "2025YJC-A2-6、2025YKW-O2-2"
+    "mw": 115.09,
+    "location": "2026YJC-A2-6、2025YKW-O2-2"
   },
   {
     "name": "Magnesium oxide",
     "cas": "1309-48-4",
     "mw": 40.3,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Manganese(II) oxide",
     "cas": "1344-43-0",
     "mw": 70.94,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Methyl 2-aminothiophene-3-carboxylate",
     "cas": "4651-81-4",
     "mw": 157.19,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Methyl 4-(bromomethyl)-benzoate",
     "cas": "2417-72-3",
     "mw": 229.08,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Methyl formate",
     "cas": "107-31-3",
     "mw": 60.04,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "2-Methyl-1-butanol",
     "cas": "137-32-6",
     "mw": 88.15,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
-    "name": "tertbutyl alcohol, 99%",
+    "name": "tert-Butanol",
     "cas": "75-65-0",
-    "mw": 74.12299999999999,
-    "location": "2025YJC-A2-6、2023HSU-704-B7、2025YKW-S"
+    "mw": 74.12,
+    "location": "2026YJC-A2-6、2023HSU-704-B7、2025YKW-S"
   },
   {
     "name": "4,4'-Methylenebis(2-methylcyclohexylamine)",
     "cas": "6864-37-5",
     "mw": 238.41,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "4-Methylumbelliferone",
     "cas": "90-33-5",
     "mw": 176.17,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Molybdenum(IV) sulfide",
     "cas": "1317-33-5",
     "mw": 160.07,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
-    "name": "Hexanal, 98%",
+    "name": "Hexanal",
     "cas": "66-25-1",
     "mw": 100.161,
-    "location": "2025YJC-A2-6、2025YKW-O6-3"
+    "location": "2026YJC-A1-6/A2-6、2025YKW-O6-3"
   },
   {
     "name": "camphor powder",
     "cas": "76-22-2",
     "mw": 152.24,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Bisphenol A",
     "cas": "80-05-7",
     "mw": 228.29,
-    "location": "2025YJC-A2-6、2023HSU-701L-B"
+    "location": "2026YJC-A2-6、2023HSU-701L-B"
   },
   {
     "name": "Pentafluorobenzonitrile",
     "cas": "773-82-0",
     "mw": 193.07,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
     "name": "Tetramethylammonium chloride",
     "cas": "75-57-6",
     "mw": 109.6,
-    "location": "2025YJC-A2-6"
+    "location": "2026YJC-A2-6"
   },
   {
-    "name": "POTASSIUM PERMANGANATE EP",
+    "name": "Permanganic acid (HMnO4), potassium salt (1:1)",
     "cas": "7722-64-7",
     "mw": 158.032,
-    "location": "2025YJC-A3-6、2023HSU-704-B7、2025YKW-I-K"
+    "location": "2026YJC-A2-6/A3-6、2023HSU-704-B7、2025YKW-I-K"
   },
   {
-    "name": "sodium bicarbonate, 99% Vetec™ reagent grade",
+    "name": "Sodium hydrogen carbonate",
     "cas": "144-55-8",
     "mw": 84.006,
-    "location": "2025YJC-A2-6、2023HSU-701L-Q-Z、2025YKW-I-Na"
+    "location": "2026YJC-A2-6、2023HSU-701L-Q-Z、2025YKW-I-Na"
   },
   {
-    "name": "Sodium sulfite anhydrous, 97%",
+    "name": "Sodium sulfite",
     "cas": "7757-83-7",
-    "mw": 126.03699999999999,
-    "location": "2025YJC-A3-4、2023HSU-704-B7、2025YKW-I-Na"
+    "mw": 126.04,
+    "location": "2026YJC-A3-1/A3-4、2023HSU-704-B7、2025YKW-I-Na"
   },
   {
     "name": "Phthalimide potassium salt",
     "cas": "1074-82-4",
     "mw": 185.22,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
-    "name": "Potassium carbonate, anhydrous, 99%",
+    "name": "Potassium carbonate",
     "cas": "584-08-7",
-    "mw": 138.204,
-    "location": "2025YJC-A4-2、2023HSU-701R、2025YKW-I-K"
+    "mw": 138.21,
+    "location": "2026YJC-A3-1/A4-2、2023HSU-701R、2025YKW-I-K"
   },
   {
     "name": "1,4-Dibromo-2,5-dimethylbenzene",
     "cas": "1074-24-4",
     "mw": 263.96,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
     "name": "Perfluoro-compond FC-72",
     "cas": "355-42-0",
     "mw": 340.0,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
     "name": "Phenyl sulfone",
     "cas": "127-63-9",
     "mw": 218.27,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
     "name": "Poly(styrene-alt-maleic anhydride, partial methyl ester",
     "cas": "31959-78-1",
     "mw": 35000.0,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
     "name": "Polyethylene glycol",
     "cas": "25322-68-3",
     "mw": 200.0,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1/A3-2"
   },
   {
-    "name": "Potassium hydrogen sulfate",
+    "name": "Potassium bisufate",
     "cas": "7646-93-7",
-    "mw": 136.162,
-    "location": "2025YJC-A3-1、2025YKW-I-K"
+    "mw": 136.16,
+    "location": "2026YJC-A3-1、2025YKW-I-K"
   },
   {
     "name": "Potassium sodium tartrate",
     "cas": "304-59-6",
-    "mw": 282.218,
-    "location": "2025YJC-A3-1、2025YKW-I-Na"
+    "mw": 282.1,
+    "location": "2026YJC-A3-1、2025YKW-I-Na"
   },
   {
     "name": "Propiophenone",
     "cas": "93-55-0",
     "mw": 134.18,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
     "name": "Pyridine hydrochloride",
     "cas": "628-13-7",
     "mw": 115.56,
-    "location": "2025YJC-A3-1"
+    "location": "2026YJC-A3-1"
   },
   {
     "name": "Zinc bromide",
     "cas": "7699-45-8",
     "mw": 225.19,
-    "location": "2025YJC-A3-1、2023HSU-704-防潮箱 Q-Z"
+    "location": "2026YJC-A3-1、2023HSU-704-防潮箱 Q-Z"
   },
   {
-    "name": "Tetraethyl orthosilicate",
+    "name": "tetraethoxysilane",
     "cas": "78-10-4",
     "mw": 208.33,
-    "location": "2025YJC-A3-1、2023HSU-704-B4-5"
+    "location": "2026YJC-A3-1、2023HSU-704-B4-5"
   },
   {
     "name": "2-Acetylthiophene",
     "cas": "88-15-3",
     "mw": 126.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "4,5-Dimethyl-2-nitroaniline",
     "cas": "6972-71-0",
     "mw": 166.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "1,4,5,8-Naphthalenetetracarboxylic dianhydride",
     "cas": "81-30-1",
     "mw": 268.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "3,3'-Dihydroxybenzidine",
     "cas": "2373-98-0",
     "mw": 216.24,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "12-Molybdophosphoric acid hydrate",
+    "name": "Molybdatophosphoric acid hydrate",
     "cas": "51429-74-4",
-    "mw": 1825.3580000000002,
-    "location": "2025YJC-A3-2、2023HSU-704-B4-2、2025YKW-O5-2"
+    "mw": 1825.25,
+    "location": "2026YJC-A3-2、2023HSU-704-B4-2、2025YKW-O5-2"
   },
   {
     "name": "Copper(I) chloride",
     "cas": "7758-89-6",
-    "mw": 98.99600000000001,
-    "location": "2025YJC-A3-2、2023HSU-701L-C-D、2025YKW-D2"
+    "mw": 99.0,
+    "location": "2026YJC-A3-2、2023HSU-701L-C-D、2025YKW-D2"
   },
   {
     "name": "1-Bromo-2-naphthaldehyde",
     "cas": "3378-82-3",
     "mw": 235.08,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "2-Bromo-5-fluorobenzaldehyde",
     "cas": "94569-84-3",
     "mw": 203.01,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "1-Bromotetradecane",
     "cas": "112-71-0",
-    "mw": 277.28,
-    "location": "2025YJC-A3-2、2023HSU-704-B3-2"
+    "mw": 277.3,
+    "location": "2026YJC-A3-2、2023HSU-704-B3-2"
   },
   {
     "name": "4-Nitrobenzoic acid",
     "cas": "62-23-7",
     "mw": 167.12,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "4-Nitrophthalonitrile",
     "cas": "31643-49-9",
     "mw": 173.13,
-    "location": "2025YJC-A3-2、2023HSU-701L-L-P"
+    "location": "2026YJC-A3-2、2023HSU-701L-L-P"
   },
   {
     "name": "2-Nitrothiophene",
     "cas": "609-40-5",
     "mw": 129.14,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Pentacosadiynoic acid",
     "cas": "66990-32-7",
     "mw": 374.61,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Pentadecane",
     "cas": "629-62-9",
     "mw": 212.42,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "4-N-Pentylbenzoyl chloride",
     "cas": "49763-65-7",
     "mw": 210.71,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "4-Pentyn-1-o",
+    "name": "4-Pentyn-1-ol",
     "cas": "5390-04-5",
     "mw": 84.12,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-A3-2/R3-3左"
   },
   {
     "name": "Phenyl-1,2-ethanediol",
     "cas": "93-56-1",
     "mw": 138.16,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "2-PhenyI-1-propanol",
     "cas": "1123-85-9",
     "mw": 136.19,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "1-phenyI-1-propanol",
     "cas": "93-54-9",
     "mw": 136.19,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Phenylacetic acid methyl ester",
     "cas": "101-41-7",
     "mw": 150.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "L-Phenylalanine, 99%",
+    "name": "L-Phenylalanine",
     "cas": "63-91-2",
-    "mw": 165.19199999999998,
-    "location": "2025YJC-A3-2、2025YKW-O5-5"
+    "mw": 165.19,
+    "location": "2026YJC-A3-2、2025YKW-O5-5"
   },
   {
     "name": "DL-phenylalanine",
     "cas": "150-30-1",
     "mw": 165.19,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "4-PhenyIcyclohexanone",
+    "name": "4-Phenylcyclohexanone",
     "cas": "4894-75-1",
     "mw": 174.24,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "DL-α-Phenylglycine",
     "cas": "2835-06-5",
     "mw": 151.16,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Phenylhydroquinone",
     "cas": "1079-21-6",
     "mw": 186.21,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "N-Phenyl-O-phenylenediamine",
     "cas": "534-85-0",
     "mw": 184.24,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "4-Aminodiphenylamine",
+    "name": "N-Phenyl-p-phenylenediamine",
     "cas": "101-54-2",
     "mw": 184.24,
-    "location": "2025YJC-A3-2、2023HSU-704-B4-3"
+    "location": "2026YJC-A3-2、2023HSU-704-B4-3"
   },
   {
     "name": "(S)-(+)-2-Phenylpropionic acid",
     "cas": "7782-24-3",
     "mw": 150.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Phthalocyanine Blue",
     "cas": "147-14-8",
     "mw": 576.08,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Phthalocyanine Green",
     "cas": "1328-53-6",
     "mw": 576.08,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Phthalocyanine",
     "cas": "574-93-6",
     "mw": 514.54,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Phthalocyanine cobalt",
     "cas": "3317-67-7",
     "mw": 571.46,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Platinum(0)-1,3-divinyl-1,1,3,3-tetramethyldisiloxane complex solution",
     "cas": "68478-92-2",
     "mw": 381.48,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Poly(ethylene glycol) diglycol ether",
     "cas": "26403-72-5",
     "mw": 526.6,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Poly(methylhydrosiloxane)",
     "cas": "63148-57-2",
     "mw": 222.5,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Poly(styrene-alt-maleic acid) sodium salt solution",
     "cas": "25736-61-2",
     "mw": 388.26,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Poly(vinylpyrrolidone)",
     "cas": "9003-39-8",
     "mw": 1300000.0,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "1-Propenylmagnesium bromide solution",
+    "name": "1-Propenylmagnesium bromide",
     "cas": "14092-04-7",
-    "mw": 145.28,
-    "location": "2025YJC-R1-3"
+    "mw": 145.29,
+    "location": "2026YJC-A3-2/R1-3",
+    "molarity": "0.5"
   },
   {
     "name": "DL-2-Phenyl propionic acid",
     "cas": "492-37-5",
     "mw": 1580.18,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "Phenylboronic acid,98%",
+    "name": "Phenylboric acid",
     "cas": "98-80-6",
     "mw": 121.93,
-    "location": "2025YJC-A3-2、2025YKW-R1-1"
+    "location": "2026YJC-A3-2/R1-3、2025YKW-R1-1"
   },
   {
-    "name": "3,4,9,10-Perylenetetracarboxylic dianhydride",
+    "name": "3,4,9,10-Perylenetetracarboxylic 3,4:9,10-dianhydride",
     "cas": "128-69-8",
     "mw": 392.32,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-2/A3-5"
   },
   {
     "name": "2-Propylaniline",
     "cas": "1821-39-2",
     "mw": 135.21,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "4-n-Propylbiphenyl",
     "cas": "102893-45-9",
     "mw": 196.29,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "4-Pyrrolidinqpyridine",
+    "name": "4-Pyrrolidinopyridine",
     "cas": "2456-81-7",
     "mw": 148.21,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "n-Undecyl aldehyde",
     "cas": "112-44-7",
     "mw": 170.3,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "w-Undecylenyl alcohol",
     "cas": "112-43-6",
     "mw": 170.3,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "4-Fluorobenzonitrile",
     "cas": "1194-02-1",
     "mw": 121.11,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "Bis(4-bromophenyl) ether",
     "cas": "2050-47-7",
     "mw": 328.0,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "1-bromo-3-fluoro-4-iodobenzene",
+    "name": "1-Bromo-3-fluoro-4-iodobenzene",
     "cas": "105931-73-5",
     "mw": 300.89,
-    "location": "2025YJC-A3-3、2023HSU-704-B3-2"
+    "location": "2026YJC-A3-2/A3-3、2023HSU-704-B3-2"
   },
   {
-    "name": "Lithium chloride, anhydrous 99% min",
+    "name": "Lithium chloride",
     "cas": "7447-41-8",
     "mw": 42.39,
-    "location": "2025YJC-Dry下、2023HSU-704-防潮箱 L-P、2025YKW-D1"
+    "location": "2026YJC-A3-2/Dry下、2023HSU-704-防潮箱 L-P、2025YKW-D1"
   },
   {
-    "name": "Anthracene,99%",
+    "name": "Anthracene",
     "cas": "120-12-7",
     "mw": 178.234,
-    "location": "2025YJC-A3-2、2025YKW-T1-1"
+    "location": "2026YJC-A3-2、2025YKW-T1-1"
   },
   {
     "name": "DL-α-phenylethylalcohol",
     "cas": "13323-81-4",
     "mw": 122.16,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "pentabromophenol",
     "cas": "608-71-9",
     "mw": 488.6,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "Rhodamine 6G",
+    "name": "Rhodamine",
     "cas": "989-38-8",
-    "mw": 479.017,
-    "location": "2025YJC-A3-2、2025YKW-O2-2"
+    "mw": 479.01,
+    "location": "2026YJC-A3-2、2025YKW-O2-2"
   },
   {
-    "name": "Triphenylphosphine, powder, 99%",
+    "name": "Triphenylphosphine",
     "cas": "603-35-0",
-    "mw": 262.292,
-    "location": "2025YJC-A3-2、2025YKW-O1-2"
+    "mw": 262.29,
+    "location": "2026YJC-A3-2、2025YKW-O1-2"
   },
   {
     "name": "Dibutylgermanium dichloride",
     "cas": "4593-81-1",
     "mw": 257.77,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
     "name": "DL-Proline",
     "cas": "609-36-9",
     "mw": 115.13,
-    "location": "2025YJC-A3-2"
+    "location": "2026YJC-A3-2"
   },
   {
-    "name": "1-Octyne, 98%",
+    "name": "1-Octyne",
     "cas": "629-05-0",
-    "mw": 110.19999999999999,
-    "location": "2025YJC-A3-2、2025YKW-O3-2"
+    "mw": 110.2,
+    "location": "2026YJC-A2-2/A3-2、2025YKW-O3-2"
   },
   {
     "name": "Sodium hydride",
     "cas": "7646-69-7",
     "mw": 24.0,
-    "location": "2025YJC-A3-3、2023HSU-701 防潮箱2"
+    "location": "2026YJC-A3-2/A3-3、2023HSU-701 防潮箱2"
   },
   {
     "name": "9,10-Diphenylanthracene",
     "cas": "1499-10-1",
     "mw": 330.42,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Diisopropylamine, 99+%",
+    "name": "diisopropylamine",
     "cas": "108-18-9",
-    "mw": 101.19300000000001,
-    "location": "2025YJC-A4-2、2025YKW-O4-2"
+    "mw": 101.193,
+    "location": "2026YJC-A3-3/A4-2、2025YKW-O4-2"
   },
   {
     "name": "N-Fluorobenzenesulfonimide",
     "cas": "133745-75-2",
-    "mw": 315.333,
-    "location": "2025YJC-A3-4、2025YKW-O6-2"
+    "mw": 315.34,
+    "location": "2026YJC-A3-3/A3-4、2025YKW-O6-2"
   },
   {
     "name": "Silver trifluoromethanesulfonate",
     "cas": "2923-28-6",
-    "mw": 256.93,
-    "location": "2025YJC-A3-3、2025YKW-R1-3"
+    "mw": 256.94,
+    "location": "2026YJC-A3-3/Dry上、2025YKW-R1-3"
   },
   {
-    "name": "Diphenylacetic acid, 99%",
+    "name": "Diphenylacetic acid",
     "cas": "117-34-0",
-    "mw": 212.248,
-    "location": "2025YJC-A3-3、2025YKW-O4-3"
+    "mw": 212.24,
+    "location": "2026YJC-A3-3、2025YKW-O4-3"
   },
   {
     "name": "6-Bromoveratraldehyde",
     "cas": "5392-10-9",
     "mw": 245.07,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "n-octadecane",
+    "name": "n-Octadecane",
     "cas": "593-45-3",
-    "mw": 254.49,
-    "location": "2025YJC-A3-5"
+    "mw": 254.5,
+    "location": "2026YJC-A3-3/A3-5"
   },
   {
     "name": "Di-2-pyridyl ketone",
     "cas": "19437-26-4",
-    "mw": 184.19,
-    "location": "2025YJC-A3-5"
+    "mw": 184.2,
+    "location": "2026YJC-A3-3/A3-5"
   },
   {
-    "name": "(S)-(+)-2-octanol",
+    "name": "(R)-(-)-2-Octanol",
     "cas": "5978-70-1",
     "mw": 130.23,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Terephthalaldehyde",
+    "name": "p-Terephthalaldehyde",
     "cas": "623-27-8",
-    "mw": 134.13,
-    "location": "2025YJC-A3-3、2023HSU-704-B4-5"
+    "mw": 134.14,
+    "location": "2026YJC-A3-3、2023HSU-704-B4-5"
   },
   {
     "name": "p-terephthalaldehydic acid",
     "cas": "619-66-9",
     "mw": 150.13,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "terephthalic acid diethyl ester",
     "cas": "636-09-9",
     "mw": 222.24,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "tetrabromobisphenol A",
     "cas": "79-94-7",
     "mw": 543.88,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "Tetrabutylammonium hydrogen sulfate",
     "cas": "32503-27-8",
     "mw": 339.53,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "4-tetradecylaniline",
     "cas": "91323-12-5",
     "mw": 289.51,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Tetraethylene glycol",
+    "name": "tetraethylenglycol",
     "cas": "112-60-7",
     "mw": 194.23,
-    "location": "2025YJC-R1-1"
+    "location": "2026YJC-A3-3/R1-1"
   },
   {
     "name": "tetramethylsilane",
     "cas": "75-76-3",
     "mw": 88.22,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "DL-thioctic acid",
     "cas": "1077-28-7",
     "mw": 206.32,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-3/A3-4"
   },
   {
     "name": "2,5-thiophenedicarboxylic acid",
     "cas": "4282-31-9",
     "mw": 172.16,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Titanium(IV) n-butoxide, 99+%",
+    "name": "titanium (IV) n-butoxide",
     "cas": "5593-70-4",
-    "mw": 340.327,
-    "location": "2025YJC-A3-3、2025YKW-O5-3"
+    "mw": 340.35,
+    "location": "2026YJC-A3-3、2025YKW-O5-3"
   },
   {
-    "name": "Titanium(IV) oxide",
+    "name": "titanium oxide P25 Nano grade",
     "cas": "13463-67-7",
     "mw": 79.87,
-    "location": "2025YJC-A3-3、2023HSU-704-B7"
+    "location": "2026YJC-A3-3、2023HSU-704-B7"
   },
   {
-    "name": "Titanium(IV) Isopropoxide, 98+%",
+    "name": "titanium(IV) isopropoxide",
     "cas": "546-68-9",
-    "mw": 284.219,
-    "location": "2025YJC-A3-3、2025YKW-O6-2"
+    "mw": 284.26,
+    "location": "2026YJC-A3-3、2025YKW-O6-2"
   },
   {
-    "name": "(cid:9)Disodium edetate dihydrate",
+    "name": "titriplex",
     "cas": "6381-92-6",
-    "mw": 334.25700000000006,
-    "location": "2025YJC-A3-3、2025YKW-O5-5"
+    "mw": 372.24,
+    "location": "2026YJC-A3-3、2025YKW-O5-5"
   },
   {
-    "name": "Sodium p-toluenesulfinate, 97%",
+    "name": "p-toluenesulfinic acid sodium salt",
     "cas": "824-79-3",
-    "mw": 712.724,
-    "location": "2025YJC-A3-3、2025YKW-O3-2"
+    "mw": 178.18,
+    "location": "2026YJC-A3-3、2025YKW-O3-2"
   },
   {
     "name": "1,1,1,2,2,3,3,4,4,5,5,6,6-tridecafluoro-8-iodooctane",
     "cas": "2043-57-4",
     "mw": 474.0,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "trifluoroacetamide",
     "cas": "354-38-1",
     "mw": 113.04,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "trimethylamine N-oxide Dihydrate",
     "cas": "62637-93-8",
     "mw": 75.11,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "2,4,6-Trimethylphenol, >98",
+    "name": "2,4,6-trimethylphenol",
     "cas": "527-60-6",
-    "mw": 136.194,
-    "location": "2025YJC-A3-3、2025YKW-O6-5"
+    "mw": 136.19,
+    "location": "2026YJC-A3-3、2025YKW-O6-5"
   },
   {
     "name": "trimethylsilyl)-propansulfonsaure natrium salz",
     "cas": "2039-96-5",
     "mw": 218.32,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "DL-tyrosine",
     "cas": "556-03-6",
     "mw": 181.19,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Terephthalic acid",
+    "name": "terephthalic acid",
     "cas": "100-21-0",
     "mw": 166.13,
-    "location": "2025YJC-A3-3、2023HSU-701L-Q-Z"
+    "location": "2026YJC-A3-3、2023HSU-701L-Q-Z"
   },
   {
-    "name": "triphenylene",
+    "name": "Triphenylene",
     "cas": "217-59-4",
     "mw": 228.29,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-A3-3/R3-3左"
   },
   {
     "name": "Salicylaldehyde",
     "cas": "90-02-8",
     "mw": 122.12,
-    "location": "2025YJC-R1-1"
+    "location": "2026YJC-A3-3/R1-1"
   },
   {
     "name": "4′-Hydroxyacetophenone",
     "cas": "99-93-4",
     "mw": 136.15,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "Zinc Acetate",
     "cas": "5970-45-6",
     "mw": 219.49,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Selenium Dioxide",
+    "name": "Selenium(IV) oxide",
     "cas": "7446-08-4",
     "mw": 110.96,
-    "location": "2025YJC-A3-3、2023HSU-704-B4-4"
+    "location": "2026YJC-A3-3、2023HSU-704-B4-4"
   },
   {
-    "name": "Ammonium cerium (IV) nitrate, 98%",
+    "name": "Ceric ammonium nitrate",
     "cas": "16774-21-3",
-    "mw": 548.2180000000001,
-    "location": "2025YJC-A3-3、2025YKW-D1"
+    "mw": 548.23,
+    "location": "2026YJC-A3-3、2025YKW-D1"
   },
   {
     "name": "1-Chlorooctane",
     "cas": "111-85-3",
     "mw": 148.67,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "4,4'-Ethylidenebisphenol",
     "cas": "2081-08-5",
     "mw": 214.26,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "1,3-Bis(1-adamantyl)imidazolium tetrafluoroborate",
     "cas": "286014-42-4",
     "mw": 424.33,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "[3-Trimethoxysilyl Propyl]octadecyl-dimethyl ammonium chloride",
     "cas": "43570-8",
     "mw": 496.3,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "1-1'-(Methylenedi-4,1-phenyl)bismaleimide",
     "cas": "13676-54-5",
     "mw": 358.35,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "Tributylamine",
     "cas": "102-82-9",
     "mw": 185.75,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "1-Octanol,2-butyl-",
+    "name": "2-Butyl-1-octanol",
     "cas": "3913-02-8",
-    "mw": 186.3342,
-    "location": "2025YJC-A3-3、2023HSU-704-B3-2"
+    "mw": 186.33,
+    "location": "2026YJC-A3-3、2023HSU-704-B3-2"
   },
   {
-    "name": "1-Bromo-4-iodobenzene",
+    "name": "1-Bromo-4-Iodobenzene",
     "cas": "589-87-7",
-    "mw": 282.91,
-    "location": "2025YJC-A3-3、2023HSU-704-B3-2"
+    "mw": 282.906,
+    "location": "2026YJC-A3-3、2023HSU-704-B3-2"
   },
   {
-    "name": "1-Chloro-4-iodobenzene",
+    "name": "1-Chloro-4-Iodobenzene",
     "cas": "637-87-6",
     "mw": 238.45,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "4-Fluoroiodobenzene",
+    "name": "1-Fluoro-4-iodobenzene",
     "cas": "352-34-1",
     "mw": 222.0,
-    "location": "2025YJC-A3-3、2023HSU-704-B3-5"
+    "location": "2026YJC-A3-3、2023HSU-704-B3-5"
   },
   {
     "name": "Trimesitylphosphine",
     "cas": "23897-15-6",
     "mw": 388.54,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "Tri-o-tolylphosphine",
+    "name": "Tris(2-methylphenyl)phosphine",
     "cas": "6163-58-2",
-    "mw": 304.373,
-    "location": "2025YJC-A3-3、2023HSU-704-R4-2-T、2025YKW-D4"
+    "mw": 304.365,
+    "location": "2026YJC-A3-3、2023HSU-704-R4-2-T、2025YKW-D4"
   },
   {
-    "name": "Cyanuric Chloride 99%",
+    "name": "Cyanuric chloride",
     "cas": "108-77-0",
-    "mw": 184.404,
-    "location": "2025YJC-A3-3、2025YKW-R1-3"
+    "mw": 184.41,
+    "location": "2026YJC-A3-3、2025YKW-R1-3"
   },
   {
     "name": "PCBM",
     "cas": "160848-22-6",
     "mw": 911.0,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A1-3/A3-3"
   },
   {
-    "name": "(3-isocyanatopropyl)triethoxysilane, 95%",
+    "name": "3-(Triethoxysilyl)propyl isocyanate",
     "cas": "24801-88-5",
     "mw": 247.366,
-    "location": "2025YJC-A3-3、2025YKW-O2-2"
+    "location": "2026YJC-A3-3、2025YKW-O2-2"
   },
   {
     "name": "P-tert-octylphenol",
     "cas": "140-66-9",
     "mw": 206.32,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
     "name": "1,2,2,6,6-Pentamethylpiperidine",
     "cas": "79-55-0",
     "mw": 155.28,
-    "location": "2025YJC-A3-3"
+    "location": "2026YJC-A3-3"
   },
   {
-    "name": "LAWESSON'S REAGENT",
+    "name": "Lawesson reagent",
     "cas": "19172-47-5",
-    "mw": 404.452,
-    "location": "2025YJC-A3-3、2025YKW-O1-4"
+    "mw": 404.47,
+    "location": "2026YJC-A3-3、2025YKW-O1-4"
   },
   {
     "name": "5-Bromoresorcinol",
     "cas": "106120-04-1",
     "mw": 189.01,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Propanedioic Acid",
+    "name": "Malonic acid",
     "cas": "141-82-2",
-    "mw": 104.061,
-    "location": "2025YJC-A3-5、2023HSU-704-B4-2、2025YKW-O6-4"
+    "mw": 104.06,
+    "location": "2026YJC-A3-4/A3-5、2023HSU-704-B4-2、2025YKW-O6-4"
   },
   {
-    "name": "Salicylic acid 99%",
+    "name": "salicyclic acid",
     "cas": "69-72-7",
-    "mw": 276.244,
-    "location": "2025YJC-A3-4、2025YKW-O5-3"
+    "mw": 138.12,
+    "location": "2026YJC-A3-4、2025YKW-O5-3"
   },
   {
-    "name": "Silica gel 60",
+    "name": "sand",
     "cas": "14808-60-7",
     "mw": 60.08,
-    "location": "2025YJC-A3-6"
+    "location": "2026YJC-A3-4/A3-6"
   },
   {
     "name": "silver nitrite",
     "cas": "7783-99-5",
     "mw": 153.88,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "Sodium acetate anhydrous",
     "cas": "127-09-3",
-    "mw": 82.03399999999999,
-    "location": "2025YJC-A4-2、2023HSU-704-防潮箱 Q-Z、2025YKW-D1"
+    "mw": 82.034,
+    "location": "2026YJC-A2-3/A3-4/A4-2、2023HSU-704-防潮箱 Q-Z、2025YKW-D1"
   },
   {
-    "name": "Sodium bromide",
+    "name": "sodium bromide",
     "cas": "7647-15-6",
-    "mw": 102.89,
-    "location": "2025YJC-A3-4、2023HSU-704-B7"
+    "mw": 102.91,
+    "location": "2026YJC-A3-4、2023HSU-704-B7"
   },
   {
     "name": "Sodium formaldehyde sulfoxylate dihyolate",
     "cas": "6035-47-8",
     "mw": 154.12,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Sodium formate, 98%",
+    "name": "sodium formate",
     "cas": "141-53-7",
-    "mw": 68.00699999999999,
-    "location": "2025YJC-A3-4、2025YKW-D1"
+    "mw": 68.01,
+    "location": "2026YJC-A3-4、2025YKW-D1"
   },
   {
     "name": "sodium hypophosphite monohydrate",
     "cas": "10039-56-2",
     "mw": 105.99,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "sodium silicate solution",
     "cas": "6834-92-0",
     "mw": 242.23,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Sodium sulfate",
+    "name": "sodium sulfate",
     "cas": "7757-82-6",
-    "mw": 142.036,
-    "location": "2025YJC-A4-2、2023HSU-704-B4-4、2025YKW-I-Na"
+    "mw": 142.04,
+    "location": "2026YJC-A4-2"
   },
   {
     "name": "sodium tetraborate",
     "cas": "1303-96-4",
     "mw": 381.37,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Stearic acid",
+    "name": "stearic acid",
     "cas": "57-11-4",
-    "mw": 284.484,
-    "location": "2025YJC-A3-4、2025YKW-O3-3"
+    "mw": 284.48,
+    "location": "2026YJC-A3-4、2025YKW-O3-3"
   },
   {
     "name": "stearyl Alcohol",
     "cas": "112-92-5",
     "mw": 270.5,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "succinyl chloride",
     "cas": "543-20-4",
     "mw": 154.98,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "sulfanilic acid",
     "cas": "121-57-3",
     "mw": 173.19,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "DL-valine",
     "cas": "516-06-3",
     "mw": 117.15,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "vanillic acid",
     "cas": "121-34-6",
     "mw": 168.15,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "L(+)-weinsaure (tartaric acid)",
     "cas": "87-69-4",
     "mw": 150.09,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "xanthurenic acid",
     "cas": "59-00-7",
     "mw": 205.17,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "p-xylene glycol",
     "cas": "589-29-7",
     "mw": 138.17,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "p-xylylene dichloride",
     "cas": "623-25-6",
     "mw": 175.05,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "N,N,N′,N′- Tetramethylethylenediamine 99%",
+    "name": "N,N.N',N'-Tetramethylethylenediamine",
     "cas": "110-18-9",
-    "mw": 116.208,
-    "location": "2025YJC-A3-4、2023HSU-704-R4-6、2025YKW-O5-3"
+    "mw": 116.21,
+    "location": "2026YJC-A3-4、2023HSU-704-R4-6、2025YKW-O5-3"
   },
   {
     "name": "Di-tert-butyl-Malonate",
     "cas": "541-16-2",
     "mw": 216.28,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "zinc oxide 20nm",
     "cas": "1314-13-2",
     "mw": 81.39,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Manganese(III) acetate dihydrate",
+    "name": "Manganese(III) Acetate dihydrate",
     "cas": "19513-05-4",
     "mw": 268.1,
-    "location": "2025YJC-A3-4、2025YKW-D2"
+    "location": "2026YJC-A3-4、2025YKW-D2"
   },
   {
     "name": "Glutaric acid",
     "cas": "110-94-1",
     "mw": 132.11,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "Pimelic acid",
     "cas": "111-16-0",
     "mw": 160.17,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Copper(I) iodide",
+    "name": "Copper(I) Iodide",
     "cas": "7681-65-4",
     "mw": 190.45,
-    "location": "2025YJC-Dry下、2023HSU-704-B3-2、2025YKW-D1"
+    "location": "2026YJC-A1-6/A2-4/A3-4/Dry下、2023HSU-704-B3-2、2025YKW-D1"
   },
   {
     "name": "4,5-Dichlorophthalic acid",
     "cas": "56962-08-4",
-    "mw": 235.016,
-    "location": "2025YJC-A3-4、2023HSU-704-B3-2、2025YKW-O2-2"
+    "mw": 235.02,
+    "location": "2026YJC-A3-4、2023HSU-704-B3-2、2025YKW-O2-2"
   },
   {
-    "name": "Tungstic acid sodium salt dihydrate ACS 99%-101%",
+    "name": "Sodium tungstate dihydrate",
     "cas": "10213-10-2",
-    "mw": 329.84599999999995,
-    "location": "2025YJC-A3-4、2025YKW-D3"
+    "mw": 329.85,
+    "location": "2026YJC-A3-4、2025YKW-D3"
   },
   {
     "name": "2-Chloroanilline",
     "cas": "95-51-2",
     "mw": 127.57,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "Octadecyltrimethoxysilane",
     "cas": "3069-42-9",
     "mw": 374.67,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
-    "name": "Tetrabutylammonium chloride, 95%",
+    "name": "Tetrabutylammomium chloride",
     "cas": "1112-67-0",
     "mw": 277.921,
-    "location": "2025YJC-A3-4、2025YKW-D1"
+    "location": "2026YJC-A3-4、2025YKW-D1"
   },
   {
     "name": "2,2-Bis[4-(4-maleimidophenoxy)phenyl] propane",
     "cas": "79922-55-7",
     "mw": 570.6,
-    "location": "2025YJC-A3-4"
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "D-(-)-Ribose",
     "cas": "",
-    "mw": 150.13,
-    "location": "2025YJC-A3-4"
+    "mw": 195.34,
+    "location": "2026YJC-A3-4"
   },
   {
     "name": "5-Bromoisatin",
     "cas": "87-48-9",
     "mw": 226.03,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
-    "name": "methansulfonic acid",
+    "name": "Methanesulfonic acid",
     "cas": "75-75-2",
     "mw": 96.11,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-A3-5/R3-2"
   },
   {
     "name": "Ethanolamine",
     "cas": "141-43-5",
     "mw": 61.08,
-    "location": "2025YJC-A3-5、2023HSU-704-B3-5"
+    "location": "2026YJC-A3-5、2023HSU-704-B3-5"
   },
   {
     "name": "1-Indanone",
     "cas": "83-33-0",
     "mw": 132.16,
-    "location": "2025YJC-A3-5、2023HSU-704-B4-2"
+    "location": "2026YJC-A3-5、2023HSU-704-B4-2"
   },
   {
     "name": "2,4-dinitroanisole",
     "cas": "119-27-7",
     "mw": 198.14,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "2-Phenylindene",
     "cas": "4505-48-0",
     "mw": 192.26,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "tert-butyl magnesium chloride",
     "cas": "677-22-5",
     "mw": 116.87,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
-    "name": "Chromium(VI) oxide, 98%",
+    "name": "chromium(VI) trioxide",
     "cas": "1333-82-0",
-    "mw": 99.993,
-    "location": "2025YJC-A3-5、2025YKW-T1-2"
+    "mw": 99.99,
+    "location": "2026YJC-A3-5、2025YKW-T1-2"
   },
   {
     "name": "tert-butyl Bromoacetate",
     "cas": "5292-43-3",
     "mw": 195.06,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "Hexanenirtrile",
     "cas": "628-73-9",
     "mw": 97.16,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "lauric acid",
     "cas": "143-07-7",
     "mw": 200.32,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "Magnesiumsulfate hydrate",
     "cas": "14168-73-1",
     "mw": 138.38,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
-    "name": "Methacrylic acid Isobutyl ester",
+    "name": "methacrylic acid isobutyl ester cas",
     "cas": "97-86-9",
     "mw": 142.2,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-A3-5/R3-5"
   },
   {
     "name": "methacrylic acid stearyll ester cas",
     "cas": "251-013-5",
     "mw": 338.57,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "methacylamide",
     "cas": "79-39-0",
     "mw": 85.1,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "Phthalide",
     "cas": "87-41-2",
     "mw": 134.13,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "sodium perchloroate",
     "cas": "7601-89-0",
     "mw": 122.44,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "3-Dimethylaminopropylamine",
     "cas": "109-55-7",
     "mw": 102.18,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "1-Bromo-2-chloroethane",
     "cas": "107-04-0",
-    "mw": 143.40800000000002,
-    "location": "2025YJC-A3-5、2025YKW-O4-3"
+    "mw": 143.42,
+    "location": "2026YJC-A3-5、2025YKW-O4-3"
   },
   {
     "name": "Heptane",
     "cas": "142-82-5",
     "mw": 100.2,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
-    "name": "Benzyltrimethylammonium hydroxide, 40% in toluene",
+    "name": "Benzyltrimethylammonium hydroxide",
     "cas": "100-85-6",
-    "mw": 167.25199999999998,
-    "location": "2025YJC-A3-5、2025YKW-O4-4"
+    "mw": 167.25,
+    "location": "2026YJC-A3-5、2025YKW-O4-4"
   },
   {
-    "name": "N-octylamine",
+    "name": "Octylamine",
     "cas": "111-86-4",
-    "mw": 129.24699999999999,
-    "location": "2025YJC-A3-6、2025YKW-O1-4"
+    "mw": 129.24,
+    "location": "2026YJC-A3-5/A3-6、2025YKW-O1-4"
   },
   {
     "name": "Kaliumjodat",
     "cas": "",
-    "mw": 214.0,
-    "location": "2025YJC-A3-5"
+    "mw": 195.34,
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "Phthalimide",
     "cas": "",
     "mw": 147.13,
-    "location": "2025YJC-A3-5"
+    "location": "2026YJC-A3-5"
   },
   {
     "name": "1-Undecanol",
     "cas": "112-42-5",
     "mw": 172.31,
-    "location": "2025YJC-A3-6"
+    "location": "2026YJC-A3-6"
   },
   {
-    "name": "Catecol, 99%",
+    "name": "Catechol",
     "cas": "120-80-9",
-    "mw": 110.11200000000001,
-    "location": "2025YJC-A3-6、2025YKW-D5"
+    "mw": 110.1,
+    "location": "2026YJC-A3-6、2025YKW-D5"
   },
   {
     "name": "2-Oxindole",
     "cas": "59-48-3",
     "mw": 133.15,
-    "location": "2025YJC-A3-6"
+    "location": "2026YJC-A3-6"
   },
   {
     "name": "Ethyl 2-thiopheneacetate",
     "cas": "57382-97-5",
     "mw": 170.23,
-    "location": "2025YJC-A3-6"
+    "location": "2026YJC-A3-6"
   },
   {
     "name": "2,5-Dibromothiophene",
     "cas": "3141-27-3",
     "mw": 241.93,
-    "location": "2025YJC-R1-6"
+    "location": "2026YJC-A3-6/R3-6左/R1-6"
   },
   {
-    "name": "Aluminum oxide",
+    "name": "aluminium oxide",
     "cas": "1344-28-1",
-    "mw": 101.961,
-    "location": "2025YJC-A3-6、2023HSU-704-B7、2025YKW-D4"
+    "mw": 101.96,
+    "location": "2026YJC-A3-6/R3-12、2023HSU-704-B7、2025YKW-D4"
   },
   {
-    "name": "Acetaminophene",
+    "name": "4-Hydroxyacetanilide",
     "cas": "103-90-2",
-    "mw": 151.16,
-    "location": "2025YJC-A3-6、2023HSU-704-B3-2"
+    "mw": 151.17,
+    "location": "2026YJC-A3-6、2023HSU-704-B3-2"
   },
   {
-    "name": "Potassium persulfate, GR 98%",
+    "name": "potassium persulfate",
     "cas": "7727-21-1",
-    "mw": 270.308,
-    "location": "2025YJC-A3-6、2025YKW-I-K"
+    "mw": 270.33,
+    "location": "2026YJC-A3-6、2025YKW-I-K"
   },
   {
     "name": "Ethylamine",
     "cas": "75-04-7",
     "mw": 45.09,
-    "location": "2025YJC-A4-1"
+    "location": "2026YJC-A4-1"
   },
   {
-    "name": "N-butylamine, 99%",
+    "name": "Butylamine",
     "cas": "109-73-9",
-    "mw": 73.139,
-    "location": "2025YJC-A4-1、2025YKW-O4-5"
+    "mw": 73.14,
+    "location": "2026YJC-A4-1、2025YKW-O4-5"
   },
   {
     "name": "Molybdenum(V) chloride anhydrous",
     "cas": "10241-05-1",
     "mw": 273.21,
-    "location": "2025YJC-A4-1"
+    "location": "2026YJC-A4-1"
   },
   {
     "name": "Ammonia solution",
     "cas": "",
-    "mw": 17.03,
-    "location": "2025YJC-A4-1"
+    "mw": 195.34,
+    "location": "2026YJC-A4-1"
   },
   {
-    "name": "Ammonium Hydroxide 28% GR",
+    "name": "Ammonium hydroxide soln.",
     "cas": "1336-21-6",
     "mw": 35.046,
-    "location": "2025YJC-A4-1、2025YKW-T2-2"
+    "location": "2026YJC-A4-1、2025YKW-T2-2"
   },
   {
     "name": "Tin(II) oxide",
     "cas": "21651-19-4",
     "mw": 134.71,
-    "location": "2025YJC-A4-1"
+    "location": "2026YJC-A4-1"
   },
   {
     "name": "Ethylene glycol",
     "cas": "107-21-1",
-    "mw": 62.06,
-    "location": "2025YJC-A4-2、2023HSU-704-B6"
+    "mw": 62.07,
+    "location": "2026YJC-A4-2、2023HSU-704-B6"
   },
   {
-    "name": "N,N-Dimethylacetamide",
+    "name": "N,N-Dimethyl acetamide",
     "cas": "127-19-5",
     "mw": 87.12,
-    "location": "2025YJC-A4-2、2023HSU-701R"
+    "location": "2026YJC-A4-2、2023HSU-701R"
   },
   {
-    "name": "Diethylamine, 99+%",
+    "name": "Diethylamine",
     "cas": "109-89-7",
-    "mw": 73.139,
-    "location": "2025YJC-A4-2、2023HSU-704-B3-2、2025YKW-O5-3"
+    "mw": 73.14,
+    "location": "2026YJC-A4-2、2023HSU-704-B3-2、2025YKW-O5-3"
   },
   {
     "name": "Di-n-butylamine",
     "cas": "111-92-2",
     "mw": 129.24,
-    "location": "2025YJC-A4-2"
+    "location": "2026YJC-A4-2"
   },
   {
-    "name": "Piperidine, 99%",
+    "name": "Piperidine",
     "cas": "110-89-4",
     "mw": 85.15,
-    "location": "2025YJC-A4-2、2023HSU-704-B4-3、2025YKW-O5-2"
+    "location": "2026YJC-A4-2、2023HSU-704-B4-3、2025YKW-O5-2"
   },
   {
     "name": "Isopropylamine",
     "cas": "75-31-0",
-    "mw": 59.112,
-    "location": "2025YJC-A4-2、2023HSU-704-B4-2、2025YKW-O6-1"
+    "mw": 59.11,
+    "location": "2026YJC-A4-2、2023HSU-704-B4-2、2025YKW-O6-1"
   },
   {
     "name": "Ammonium chloride",
     "cas": "12125-0-2-9",
     "mw": 53.49,
-    "location": "2025YJC-A4-2"
+    "location": "2026YJC-A4-2"
   },
   {
-    "name": "Sodium metabisulfite",
+    "name": "Sodium meta-Bisulfite",
     "cas": "7681-57-4",
     "mw": 190.095,
-    "location": "2025YJC-A4-2、2025YKW-D1"
+    "location": "2026YJC-A4-2、2025YKW-D1"
   },
   {
     "name": "Sodium thiosulfate pentahydrate",
     "cas": "10102-17-7",
     "mw": 248.18,
-    "location": "2025YJC-A4-2"
+    "location": "2026YJC-A4-2"
   },
   {
     "name": "Sodium percarbonate",
     "cas": "15630-89-4",
-    "mw": 157.00900000000001,
-    "location": "2025YJC-A4-2、2025YKW-I-Na"
+    "mw": 157.009,
+    "location": "2026YJC-A4-2、2025YKW-I-Na"
   },
   {
     "name": "Sodium bicarbonate",
     "cas": "144-56-8",
     "mw": 84.01,
-    "location": "2025YJC-A4-2"
+    "location": "2026YJC-A4-2"
   },
   {
     "name": "Potassium chloride",
     "cas": "",
     "mw": 74.55,
-    "location": "2025YJC-A4-2"
+    "location": "2026YJC-A4-2"
   },
   {
     "name": "Potassium hydroxide",
     "cas": "1310-58-3",
-    "mw": 56.105000000000004,
-    "location": "2025YJC-A4-2、2023HSU-704-防潮箱 L-P、2025YKW-I-K"
+    "mw": 56.105,
+    "location": "2026YJC-A4-2、2023HSU-704-防潮箱 L-P、2025YKW-I-K"
   },
   {
-    "name": "Sodium",
+    "name": "Sodium sticks in mineral oil",
     "cas": "7440-23-5",
     "mw": 22.99,
-    "location": "2025YJC-A4-2、2023HSU-704-B4-4、2025YKW-D3"
+    "location": "2026YJC-A4-2、2023HSU-704-B4-4、2025YKW-D3"
   },
   {
-    "name": "SODIUM HYDROXIDE (K ≦0.02%) puriss. p.a., ACS reagent, reag. Ph.",
+    "name": "Sodium hydroxide",
     "cas": "1310-73-2",
     "mw": 39.997,
-    "location": "2025YJC-A4-2、2023HSU-701L-Q-Z、2025YKW-I-Na"
+    "location": "2026YJC-A4-2、2023HSU-701L-Q-Z、2025YKW-I-Na"
   },
   {
-    "name": "Sodium Bisulfite",
+    "name": "Sodium bisulfite",
     "cas": "7631-90-5",
     "mw": 104.055,
-    "location": "2025YJC-A4-2、2025YKW-I-Na"
+    "location": "2026YJC-A4-2、2025YKW-I-Na"
   },
   {
     "name": "Diethylene glycol",
     "cas": "111-46-6",
     "mw": 106.12,
-    "location": "2025YJC-A4-2、2023HSU-704-B6"
+    "location": "2026YJC-A4-2、2023HSU-704-B6"
   },
   {
-    "name": "sodium borohydride, 98%, powder",
+    "name": "Sodium borohydride",
     "cas": "16940-66-2",
-    "mw": 37.831999999999994,
-    "location": "2025YJC-Dry下、2023HSU-704-防潮箱 Q-Z、2025YKW-D3"
+    "mw": 37.832,
+    "location": "2026YJC-Dry上/Dry下、2023HSU-704-防潮箱 Q-Z、2025YKW-D3"
   },
   {
-    "name": "p-Toluenesulfonic acid monohydrate",
+    "name": "p-Toluenesulfonic acid",
     "cas": "6192-52-5",
     "mw": 190.213,
-    "location": "2025YJC-Dry下、2023HSU-704-B4-4、2025YKW-O4-3"
+    "location": "2026YJC-Dry上/Dry下、2023HSU-704-B4-4、2025YKW-O4-3"
   },
   {
-    "name": "Tin(II) Chloride, 98%, anhydrous",
+    "name": "Tin(II) chloride",
     "cas": "7772-99-8",
     "mw": 189.61,
-    "location": "2025YJC-Dry上、2023HSU-704-B7、2025YKW-O4-3"
+    "location": "2026YJC-Dry上/Dry下、2023HSU-704-B7、2025YKW-O4-3"
   },
   {
     "name": "Sodium Trifluoromethane Sulfinate",
     "cas": "2926-29-6",
     "mw": 156.07,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "Trimethyltin chloride",
     "cas": "1066-45-1",
     "mw": 199.27,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-Dry上/R3-4/R1-3"
   },
   {
     "name": "Potassium bromide",
     "cas": "7758-02-03 00:00:00",
     "mw": 119.0,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "Copper (II) acetate, anhydrous, 98%",
+    "name": "Copper(II) acetate/anhydrous",
     "cas": "142-71-2",
-    "mw": 181.63400000000001,
-    "location": "2025YJC-Dry上、2023HSU-704-防潮箱 A-I、2025YKW-D1"
+    "mw": 181.634,
+    "location": "2026YJC-Dry上、2023HSU-704-防潮箱 A-I、2025YKW-D1"
   },
   {
     "name": "K片",
     "cas": "",
-    "mw": 39.1,
-    "location": "2025YJC-Dry上"
+    "mw": 195.34,
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "[1,2-Bis(diphenylphosphino)ethane]dichloronickel(II)",
     "cas": "14647-23-5",
     "mw": 542.02,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "L-PROLINE, 99%",
+    "name": "L-Proline",
     "cas": "147-85-3",
     "mw": 115.132,
-    "location": "2025YJC-Dry上、2025YKW-O5-2"
+    "location": "2026YJC-Dry下、2025YKW-O5-2"
   },
   {
     "name": "Tetramethylammonium fluoride",
     "cas": "373-68-2",
     "mw": 93.14,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "Quinone",
+    "name": "p-chloranil",
     "cas": "分裝",
     "mw": 108.1,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上/Dry下"
   },
   {
     "name": "Nitrosoniem hexafluoroantimonate",
     "cas": "16941-06-3",
     "mw": 266.76,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "4,5-difluoro-2-nitroaniline",
     "cas": "78056-39-0",
     "mw": 174.11,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "Platinum chloride",
+    "name": "Platinum(II) chloride",
     "cas": "10025-65-7",
     "mw": 265.99,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-A1-2/Dry上"
   },
   {
-    "name": "Tris(Triphenylphosphine)Rhodium(I) Chloride, 98%",
+    "name": "Chorotris(triphenylphosphine) rhodium(II)",
     "cas": "14694-95-2",
     "mw": 925.232,
-    "location": "2025YJC-Dry上、2025YKW-D2"
+    "location": "2026YJC-Dry上、2025YKW-D2"
   },
   {
-    "name": "1,1′-Ferrocenediyl- bis(diphenylphosphine)",
+    "name": "1,1'-Bis(diphenylphosphino)ferrocene",
     "cas": "12150-46-8",
     "mw": 554.391,
-    "location": "2025YJC-Dry上、2023HSU-704-防潮箱 A-I、2025YKW-D4"
+    "location": "2026YJC-Dry上、2023HSU-704-防潮箱 A-I、2025YKW-D4"
   },
   {
-    "name": "Nickel(II) acetylacetonate, 95%",
+    "name": "Nickel(II) 2,4-pentanedionate",
     "cas": "3264-82-2",
     "mw": 256.911,
-    "location": "2025YJC-Dry上、2025YKW-D1"
+    "location": "2026YJC-Dry上、2025YKW-D1"
   },
   {
     "name": "Bismuth(III) chloride",
     "cas": "7787-60-2",
     "mw": 315.34,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "Trimethylacetic acid, 99%",
+    "name": "Trimethylacetic acid",
     "cas": "75-98-9",
     "mw": 102.133,
-    "location": "2025YJC-Dry上、2025YKW-Acid"
+    "location": "2026YJC-Dry上、2025YKW-Acid"
   },
   {
-    "name": "1,2- DIBROMOTETRACHLOROETHANE,",
+    "name": "1,2-Dibromotetrachloroethane",
     "cas": "630-25-1",
     "mw": 327.646,
-    "location": "2025YJC-Dry上、2023HSU-704-B3-2、2025YKW-O1-2"
+    "location": "2026YJC-Dry上、2023HSU-704-B3-2、2025YKW-O1-2"
   },
   {
-    "name": "[1,3-Bis(diphenylphosphino)propane]nickel(II) chloride",
+    "name": "[1,3-Bis(diphenylphosphine)propane] nickel(II)",
     "cas": "15629-92-2",
-    "mw": 542.042262,
-    "location": "2025YJC-Dry上、2023HSU-704-B3-2"
+    "mw": 542.042,
+    "location": "2026YJC-Dry上、2023HSU-704-B3-2"
   },
   {
-    "name": "[1,1'-Bis(diphenylphosphino)ferrocene]dichloropalladium(II)",
+    "name": "[1,1′-Bis(diphenylphosphino)ferrocene]dichloropalladium(II)",
     "cas": "72287-26-4",
     "mw": 731.7,
-    "location": "2025YJC-R1-9、2023HSU-704-R4-1-B"
+    "location": "2026YJC-Dry上/R1-12、2023HSU-704-R4-1-B"
   },
   {
     "name": "Bis(acetonitrile)dichloropalladium(II)",
     "cas": "14592-56-4",
     "mw": 259.426,
-    "location": "2025YJC-Dry上、2025YKW-D4"
+    "location": "2025YKW-D4"
   },
   {
     "name": "Tetrabutylammonium iodide",
     "cas": "311-28-4",
     "mw": 369.375,
-    "location": "2025YJC-Dry上、2023HSU-704-防潮箱 Q-Z、2025YKW-D1"
+    "location": "2026YJC-Dry上、2023HSU-704-防潮箱 Q-Z、2025YKW-D1"
   },
   {
     "name": "Silver(I) fluoride",
     "cas": "7775-41-9",
     "mw": 126.866,
-    "location": "2025YJC-Dry上、2025YKW-D1"
+    "location": "2026YJC-Dry上、2025YKW-D1"
   },
   {
-    "name": "d-Benzene",
-    "cas": "",
-    "mw": 84.15,
-    "location": "2025YJC-Dry上"
-  },
-  {
-    "name": "Platinum(II) chloride",
-    "cas": "",
-    "mw": 265.99,
-    "location": "2025YJC-Dry上"
-  },
-  {
-    "name": "POTASSIUM IODIDE GR 99.5 %",
+    "name": "Potassium iodide",
     "cas": "7681-11-0",
     "mw": 166.002,
-    "location": "2025YJC-Dry上、2023HSU-704-B7、2025YKW-D1"
+    "location": "2026YJC-Dry上、2023HSU-704-B7、2025YKW-D1"
   },
   {
     "name": "Di-μ-chlorobis[(1,2,5,6-η)-1,5-cyclooctadiene]dirhodium",
     "cas": "12092-47-6",
     "mw": 493.09,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "Potassium periodate",
     "cas": "7790-21-8",
     "mw": 230.0,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry下"
   },
   {
     "name": "trans-2-[3-(4-tert-Butylphenyl)-2-methyl-2-propenylidene]malononitrile",
     "cas": "300364-84-5",
     "mw": 250.34,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "2-Propanol, 1,1,1,3,3,3-hexafluoro-, 2,2′,2′′-phosphite",
     "cas": "66470-81-3",
     "mw": 522.07,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "Manganese(IV) oxide",
+    "name": "Manganese oxide (MnO2)",
     "cas": "1313-13-9",
     "mw": 86.936,
-    "location": "2025YJC-Dry上、2025YKW-D3"
+    "location": "2026YJC-Dry下、2025YKW-D3"
   },
   {
-    "name": "1-Chloromethyl-4-fluoro-1,4- diazoniabicyclo[2.2.2]octane",
+    "name": "N-Fluoro-N'-(chloromethyl)triethylenediamine Bis(tetrafluoroborate)",
     "cas": "140681-55-6",
     "mw": 354.255,
-    "location": "2025YJC-Dry上、2023HSU-704-B3-2、2025YKW-O3-3"
+    "location": "2026YJC-Dry上、2023HSU-704-B3-2、2025YKW-O3-3"
   },
   {
     "name": "Silver chloride",
     "cas": "7783-90-6",
     "mw": 143.32,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
-    "name": "CESIUM CARBONATE, 99.5%, FOR ANALYSIS",
+    "name": "Cesium carbonate",
     "cas": "534-17-8",
-    "mw": 325.81800000000004,
-    "location": "2025YJC-Dry上、2023HSU-704-B7、2025YKW-D1"
+    "mw": 325.818,
+    "location": "2026YJC-Dry上、2023HSU-704-B7、2025YKW-D1"
   },
   {
     "name": "[1,1'-Bis(diphenylphosphino)ferrocene]palladium(II) Dichloride Dichloromethane Adduct",
     "cas": "95464-05-4",
     "mw": 816.62,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "6-Methyl-3-pyridinecarboxaldehyde",
     "cas": "53014-84-9",
     "mw": 121.14,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "4,4′-Bis(1,1-dimethylethyl)-2,2′-bipyridine",
     "cas": "72914-19-3",
     "mw": 268.4,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "2-(Dicyclohexylphosphino)biphenyl",
     "cas": "247940-06-3",
     "mw": 350.486,
-    "location": "2025YJC-Dry上、2025YKW-D4"
+    "location": "2026YJC-Dry上、2025YKW-D4"
   },
   {
     "name": "Bromoform-d",
     "cas": "2909-52-6",
     "mw": 253.73,
-    "location": "2025YJC-Dry上"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "Methyliminodiacetic acid",
     "cas": "4408-64-4",
     "mw": 147.13,
-    "location": "2025YJC-Dry下"
+    "location": "2026YJC-Dry上"
   },
   {
     "name": "Potassium acetate",
     "cas": "127-08-2",
     "mw": 98.14,
-    "location": "2025YJC-Dry下、2023HSU-704-B7"
+    "location": "2026YJC-Dry下、2023HSU-704-B7"
   },
   {
-    "name": "Iodine GR, 99.8%",
+    "name": "Iodine",
     "cas": "7553-56-2",
     "mw": 253.808,
-    "location": "2025YJC-Dry下、2023HSU-704-防潮箱 A-I、2025YKW-T1-1"
+    "location": "2026YJC-Dry下、2023HSU-704-防潮箱 A-I、2025YKW-T1-1"
   },
   {
-    "name": "potassium tert-butoxide",
+    "name": "Potassium tert-butoxide",
     "cas": "865-47-4",
     "mw": 112.213,
-    "location": "2025YJC-Dry下、2023HSU-704-防潮箱 L-P、2025YKW-D2"
+    "location": "2026YJC-Dry下、2023HSU-704-防潮箱 L-P、2025YKW-D2"
   },
   {
-    "name": "Magnesium",
+    "name": "Magnesium powder",
     "cas": "7439-95-4",
     "mw": 24.305,
-    "location": "2025YJC-Dry下、2023HSU-704-防潮箱 L-P、2025YKW-D3"
+    "location": "2026YJC-Dry下、2023HSU-704-防潮箱 L-P、2025YKW-D3"
   },
   {
-    "name": "Carbon tetrabromide",
+    "name": "Carbontetrabromide",
     "cas": "558-13-4",
     "mw": 331.63,
-    "location": "2025YJC-Dry下、2023HSU-704-B3-2"
+    "location": "2026YJC-Dry下、2023HSU-704-B3-2"
   },
   {
-    "name": "Znic powder",
+    "name": "Zinc powder 325 mech",
     "cas": "7440-66-6",
     "mw": 65.38,
-    "location": "2025YJC-Dry下、2023HSU-704-防潮箱 Q-Z、2025YKW-D2"
+    "location": "2026YJC-Dry下、2023HSU-704-防潮箱 Q-Z、2025YKW-D2"
   },
   {
-    "name": "Ammonium Acetate Extra_Pure",
+    "name": "Ammonium acetate",
     "cas": "631-61-8",
     "mw": 77.083,
-    "location": "2025YJC-Dry下、2023HSU-704-B7、2025YKW-I- NH4"
+    "location": "2026YJC-Dry下、2023HSU-704-B7、2025YKW-I- NH4"
   },
   {
-    "name": "Trimethyl borate, 99%",
+    "name": "Trimethyl borate",
     "cas": "121-43-7",
     "mw": 103.912,
-    "location": "2025YJC-Dry下、2025YKW-O3-4"
+    "location": "2026YJC-Dry下、2025YKW-O3-4"
   },
   {
     "name": "Tin(II) chloride dihydrate",
     "cas": "10025691",
     "mw": 225.65,
-    "location": "2025YJC-Dry下"
+    "location": "2026YJC-Dry下"
   },
   {
     "name": "Silver trifluoroacetate",
     "cas": "2966-50-9",
     "mw": 220.88,
-    "location": "2025YJC-Dry下"
+    "location": "2026YJC-Dry下"
   },
   {
-    "name": "Palladium acetate 99.9%",
+    "name": "Palladium acetate",
     "cas": "3375-31-3",
-    "mw": 224.50799999999998,
-    "location": "2025YJC-R3-3左、2023HSU-704-防潮箱 L-P、2025YKW-D4"
+    "mw": 224.508,
+    "location": "2026YJC-Dry下/R3-3左、2023HSU-704-防潮箱 L-P、2025YKW-D4"
   },
   {
     "name": "Antimony chloride",
     "cas": "7647-18-9",
     "mw": 228.12,
-    "location": "2025YJC-Dry下"
+    "location": "2026YJC-Dry下"
   },
   {
     "name": "isoprene",
     "cas": "78-79-5",
     "mw": 68.119,
-    "location": "2025YJC-R3-1、2025YKW-R1-5"
+    "location": "2025YKW-R1-5"
   },
   {
-    "name": "2-Hydroxyethyl methacrylate",
+    "name": "2-hydroxyethyl methacrylate",
     "cas": "868-77-9",
     "mw": 130.14,
-    "location": "2025YJC-R3-1、2023HSU-704-R4-7"
+    "location": "2026YJC-R3-1、2023HSU-704-R4-7"
   },
   {
-    "name": "reratrole",
+    "name": "1,2-dimethoxybenzene",
     "cas": "91-16-7",
-    "mw": 138.16,
-    "location": "2025YJC-R1-3"
+    "mw": 138.17,
+    "location": "2026YJC-R3-1/R1-3"
   },
   {
     "name": "methyl acrylate 99%",
     "cas": "96-33-3",
     "mw": 86.09,
-    "location": "2025YJC-R3-1"
+    "location": "2026YJC-R3-1"
   },
   {
     "name": "1,5-dibromopentane",
     "cas": "111-24-0",
     "mw": 229.94,
-    "location": "2025YJC-R3-1"
+    "location": "2026YJC-R3-1"
   },
   {
-    "name": "Trifluoromethanesulfonic anhydride, 98%",
+    "name": "Trifluoromethanesulfonic anhydride",
     "cas": "358-23-6",
-    "mw": 282.125,
-    "location": "2025YJC-R3-6左、2023HSU-704-B4-5、2025YKW-O6-5"
+    "mw": 282.14,
+    "location": "2026YJC-R3-1/R3-2/R3-6左、2023HSU-704-B4-5、2025YKW-O6-5"
   },
   {
     "name": "3-Chloroperbenzoic acid",
     "cas": "937-14-4",
     "mw": 172.57,
-    "location": "2025YJC-R3-1"
+    "location": "2026YJC-R3-1"
   },
   {
     "name": "furfural",
     "cas": "98-01-1-",
     "mw": 96.08,
-    "location": "2025YJC-R3-1"
+    "location": "2026YJC-R3-1"
   },
   {
-    "name": "2,3-epoxypropyl)-methacrylat",
+    "name": "Glycidyl methacrylate",
     "cas": "106-91-2",
     "mw": 142.16,
-    "location": "2025YJC-R3-6右"
+    "location": "2026YJC-R3-1/R3-5/R3-6右"
   },
   {
     "name": "Allyl chloride",
     "cas": "107-05-1",
     "mw": 76.523,
-    "location": "2025YJC-R3-1、2025YKW-R3-1"
+    "location": "2026YJC-R3-1、2025YKW-R3-1"
   },
   {
-    "name": "2-ethylhexyl acrylate",
+    "name": "2-ethyl hexyl acrylate",
     "cas": "103-11-7",
     "mw": 184.28,
-    "location": "2025YJC-R1-10"
+    "location": "2026YJC-R3-1/R1-10"
   },
   {
     "name": "1,2–Dichloroethane solution",
     "cas": "107-06-02",
     "mw": 98.96,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
-    "name": "Methacrylic acid",
+    "name": "2-methylpropenoic acid",
     "cas": "79-41-4",
     "mw": 86.09,
-    "location": "2025YJC-R1-11、2023HSU-701L-L-P、2025YKW-R1-5"
+    "location": "2026YJC-R3-2/R1-11、2023HSU-701L-L-P、2025YKW-R1-5"
   },
   {
-    "name": "5-Chloro-2-thiophenecarboxylic acid",
+    "name": "5-Chlorothiophene-2-carboxylic Acid",
     "cas": "24065-33-6",
     "mw": 162.594,
-    "location": "2025YJC-R3-2、2023HSU-704-B3-2"
+    "location": "2026YJC-R3-2、2023HSU-704-B3-2"
   },
   {
     "name": "2-Thiophenecarboxylic Acid",
     "cas": "527-72-0",
     "mw": 128.15,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "Hexamethyldistannane",
     "cas": "661-69-8",
     "mw": 327.61,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "Butyl methacrylate",
     "cas": "97-88-1",
     "mw": 142.2,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "5-Bromo-2-thiophenecarboxylic acid",
     "cas": "7311-63-9",
     "mw": 207.05,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "N,N-Dimethyl-p-toluidin",
     "cas": "99-97-8",
     "mw": 135.21,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "2,5-dimethoxytetrahydrofuran",
     "cas": "696-59-3",
     "mw": 132.16,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
-    "name": "Iodomethane, 95%",
+    "name": "iodomethane",
     "cas": "74-88-4",
-    "mw": 141.939,
-    "location": "2025YJC-R3-2、2025YKW-R1-5"
+    "mw": 141.94,
+    "location": "2026YJC-R3-2、2025YKW-R1-5"
   },
   {
     "name": "Methylmagnesium bromide",
     "cas": "75-16-1",
     "mw": 119.24,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-2/R3-4"
   },
   {
     "name": "Methyllithium solution",
     "cas": "917-54-4",
     "mw": 21.98,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "diethyl aluminium chloride ca. 15% in n-Hexane",
     "cas": "96-10-6",
     "mw": 120.56,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "Methyl 4-(chloroformyl)butyrate",
     "cas": "1501-26-4",
     "mw": 164.59,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "lithium tetrachloro-cuprate",
     "cas": "15489-27-7",
     "mw": 219.24,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2",
+    "molarity": "0.1"
   },
   {
-    "name": "Isopropylmagnesium chloride solution",
+    "name": "isopropylMAGNESIUM chlorid",
     "cas": "1068-55-9",
     "mw": 102.85,
-    "location": "2025YJC-R3-2、2023HSU-704-防潮箱 A-I"
+    "location": "2026YJC-R3-2、2023HSU-704-防潮箱 A-I"
   },
   {
-    "name": "Hexa-n-butylditin,98%",
+    "name": "Hexabutylditin",
     "cas": "813-19-4",
-    "mw": 460.84399999999994,
-    "location": "2025YJC-R3-2、2023HSU-704-R4-3、2025YKW-F1-2"
+    "mw": 580.12,
+    "location": "2026YJC-R3-2、2023HSU-704-R4-3、2025YKW-F1-2"
   },
   {
-    "name": "2-chloroethyl viny1 ether",
+    "name": "2-Chloroethyl vinyl ether",
     "cas": "110-75-8",
     "mw": 106.55,
-    "location": "2025YJC-R3-2、2023HSU-704-B3-2"
+    "location": "2026YJC-R3-2、2023HSU-704-B3-2"
   },
   {
     "name": "diethyl acetone-1,3-dicarboxylate",
     "cas": "105-50-0",
     "mw": 202.21,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2"
   },
   {
     "name": "1,1,1-Tris(4-hydroxyphenyl)ethane",
     "cas": "27955-94-8",
     "mw": 306.36,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-2/R3-4"
   },
   {
     "name": "2-Bromothiophene",
     "cas": "1003-09-4",
     "mw": 163.04,
-    "location": "2025YJC-R1-3、2023HSU-704-R4-1-B"
+    "location": "2026YJC-R3-2/R1-2、2023HSU-704-R4-1-B"
   },
   {
-    "name": "Methacryloyl chloride",
+    "name": "methacryloyl chloride, 98% stablized with 0.1% phenothiazine",
     "cas": "920-46-7",
-    "mw": 104.53,
-    "location": "2025YJC-R3-3右、2023HSU-704-R4-3"
+    "mw": 104.54,
+    "location": "2026YJC-R3-2/R3-3右、2023HSU-704-R4-3"
   },
   {
-    "name": "3,4-Dihydro-2H-pyran",
+    "name": "3,4-dihydro-2H-pyran",
     "cas": "110-87-2",
     "mw": 84.12,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R3-2/R3-4/R1-3"
   },
   {
     "name": "Allyl acetate",
     "cas": "591-87-7",
     "mw": 100.117,
-    "location": "2025YJC-R1-3、2025YKW-R1-4"
+    "location": "2026YJC-R3-2/R1-3、2025YKW-R1-4"
   },
   {
     "name": "Phenylmagnesium bromide solution",
     "cas": "100-58-3",
     "mw": 181.31,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2",
+    "molarity": "3"
   },
   {
     "name": "Isopropenylmagnesium bromide",
     "cas": "13291-18-4",
     "mw": 145.29,
-    "location": "2025YJC-R3-2"
+    "location": "2026YJC-R3-2",
+    "molarity": "0.5"
   },
   {
-    "name": "dibromoethylene",
+    "name": "1,2-Dibromoethylene",
     "cas": "540-49-8",
     "mw": 185.85,
-    "location": "2025YJC-R3-3右"
+    "location": "2026YJC-R3-3右"
   },
   {
     "name": "heptynoic acid",
     "cas": "30964-00-2",
     "mw": 126.15,
-    "location": "2025YJC-R3-3右"
+    "location": "2026YJC-R3-3右"
   },
   {
     "name": "diethylene glycol diacrylate",
     "cas": "4074-88-8",
     "mw": 214.22,
-    "location": "2025YJC-R3-3右"
+    "location": "2026YJC-R3-3右"
   },
   {
     "name": "epoxyoctadecane",
     "cas": "7390-81-0",
     "mw": 268.48,
-    "location": "2025YJC-R3-3右"
+    "location": "2026YJC-R3-3右"
   },
   {
     "name": "Thieno[3,2-b]thiophene",
     "cas": "251-41-2",
     "mw": 140.22,
-    "location": "2025YJC-R3-3右"
+    "location": "2026YJC-R3-3右"
   },
   {
-    "name": "(Diethylamino)sulfur trifluoride",
+    "name": "dimethyl aminosulfur trifluoride",
     "cas": "38078-09-0",
     "mw": 161.19,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-3右/R3-10"
   },
   {
-    "name": "4-Hydroxybenzyl Alcohol",
+    "name": "p-hydroxybenzyl alcohol",
     "cas": "623-05-2",
     "mw": 124.14,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-3右/R3-5"
   },
   {
     "name": "sodium perrhenate",
     "cas": "13472-33-8",
     "mw": 273.19,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
-    "name": "3-bromofuran, 98%",
+    "name": "3-Bromofuran",
     "cas": "22037-28-1",
-    "mw": 146.97099999999998,
-    "location": "2025YJC-R1-2、2025YKW-R1-3"
+    "mw": 146.97,
+    "location": "2026YJC-R3-3左/R1-2、2025YKW-R1-3"
   },
   {
     "name": "Vinylphosphonic acid",
     "cas": "1746-03-8",
     "mw": 108.03,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
-    "name": "Tetrakis(triphenylphosphine)palladiu m 99%",
+    "name": "TETRAKIS(TRIPHENYLPHOSPHIN)-PALLADIUM(O)",
     "cas": "14221-01-3",
-    "mw": 1155.5879999999997,
-    "location": "2025YJC-R1-12、2023HSU-704-R4-2-T、2025YKW-F1-3"
+    "mw": 1155.56,
+    "location": "2026YJC-R3-3左/R3-6左/R3-11/R1-12、2023HSU-704-R4-2-T、2025YKW-F1-3"
   },
   {
-    "name": "1-Ethyl-3-(3- dimethylaminopropyl)carbodiimide",
+    "name": "N-(3-Dimethylaminopropyl)-N′-ethylcarbodiimide",
     "cas": "1892-57-5",
-    "mw": 155.245,
-    "location": "2025YJC-R3-3左、2025YKW-F1-3"
+    "mw": 155.24,
+    "location": "2026YJC-R3-3左、2025YKW-F1-3"
   },
   {
     "name": "Potassium perrhenate",
     "cas": "10466-65-6",
     "mw": 289.3,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
     "name": "4-Ethylcyclohexanol",
     "cas": "4534-74-1",
     "mw": 128.1,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
     "name": "2-hydroxy-5-methoxybenzaldehyde",
     "cas": "672-13-9",
     "mw": 152.15,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
     "name": "10-Undecyn-1-ol",
     "cas": "2774-84-7",
     "mw": 168.28,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
     "name": "4-n-pentylcyclohexanol",
     "cas": "61203-83-6",
     "mw": 170.29,
-    "location": "2025YJC-R3-3左"
+    "location": "2026YJC-R3-3左"
   },
   {
-    "name": "1,4-Dibromobutane",
+    "name": "1,4-dibromobutane",
     "cas": "110-52-1",
-    "mw": 215.91,
-    "location": "2025YJC-R3-4、2023HSU-704-B3-2"
+    "mw": 215.92,
+    "location": "2026YJC-R3-4、2023HSU-704-B3-2"
   },
   {
     "name": "Heptafluoropropyltrifluorovinyl ether",
     "cas": "1623-05-8",
     "mw": 266.04,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
     "name": "4-iodobenzoic acid ethyl ester",
     "cas": "51934-41-9",
     "mw": 276.07,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
     "name": "methylthiophene",
     "cas": "554-14-3",
     "mw": 98.17,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
     "name": "4-methylcyclohexanol",
     "cas": "589-91-3",
     "mw": 114.19,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
     "name": "diphenyliodonium hexafluoroarsenate",
     "cas": "62613-15-4",
     "mw": 470.03,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
-    "name": "Ethanethiol",
+    "name": "ethanthiol",
     "cas": "75-08-1",
     "mw": 62.13,
-    "location": "2025YJC-R3-4、2025YKW-T2-3"
+    "location": "2026YJC-R3-4、2025YKW-T2-3"
   },
   {
     "name": "dimethylsulfide",
     "cas": "75-18-3",
     "mw": 62.14,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
-    "name": "Dichloroacetyl chloride",
+    "name": "dichloroacetylchloride",
     "cas": "79-36-7",
-    "mw": 147.379,
-    "location": "2025YJC-R3-4、2025YKW-D2"
+    "mw": 147.39,
+    "location": "2026YJC-R3-4、2025YKW-D2"
   },
   {
     "name": "1,2-bis(2-chloroethoxy)ethane",
     "cas": "112-26-5",
     "mw": 187.06,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
-    "name": "4-Ethylcyclohexanone",
+    "name": "4-ethyl cyclohexanone",
     "cas": "5441-51-0",
     "mw": 126.2,
-    "location": "2025YJC-R3-4、2023HSU-704-B3-5"
+    "location": "2026YJC-R3-4、2023HSU-704-B3-5"
   },
   {
-    "name": "Diisopropyl azodicarboxylate",
+    "name": "diisopropyl azodicarboxylate",
     "cas": "2446-83-5",
     "mw": 202.21,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
-    "name": "1,2-dibromoethane",
+    "name": "ethylene dibromide",
     "cas": "106-93-4",
-    "mw": 187.862,
-    "location": "2025YJC-R3-4、2025YKW-T2-2"
+    "mw": 187.86,
+    "location": "2026YJC-R3-4、2025YKW-T2-2"
   },
   {
     "name": "Tris(2,2′-bipyridyl)dichlororuthenium(II) hexahydrate",
     "cas": "14323-06-9",
     "mw": 748.62,
-    "location": "2025YJC-R3-4"
+    "location": "2026YJC-R3-4"
   },
   {
     "name": "4-Methoxystyrene",
     "cas": "637-69-4",
     "mw": 134.18,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
-    "name": "Vanillin, 98% Vetec™ reagent grade",
+    "name": "4-hydroxy-3-methoxy-benzaldehyde",
     "cas": "121-33-5",
     "mw": 152.149,
-    "location": "2025YJC-R3-5、2025YKW-O4-4"
+    "location": "2026YJC-R3-5、2025YKW-O4-4"
   },
   {
     "name": "1,2-Bis(chlorodimethylsilyl)ethane",
     "cas": "13528-93-3",
     "mw": 215.26,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Dimethylethoxysilane",
     "cas": "14857-34-2",
     "mw": 104.22,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "2-Iodothiophene",
     "cas": "3437-95-4",
     "mw": 210.04,
-    "location": "2025YJC-R3-7左"
+    "location": "2026YJC-R3-5/R3-7左"
   },
   {
     "name": "4-Fluorophenylmagnesium Bromide",
     "cas": "352-13-6",
     "mw": 199.31,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Glyoxylic acid",
     "cas": "563-96-2",
     "mw": 92.05,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "1,2-Dibromo-4,5-difluorobenzene",
     "cas": "64695-78-9",
     "mw": 271.89,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Epibromohydrin",
     "cas": "3132-64-7",
     "mw": 136.98,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Benzoyl peroxide",
     "cas": "94-36-0",
-    "mw": 242.23,
-    "location": "2025YJC-R1-3、2023HSU-701L-B"
+    "mw": 242.33,
+    "location": "2026YJC-R3-5/R1-2/R1-3、2023HSU-701L-B"
   },
   {
     "name": "1-Ethynyl-4-fluorobenzene",
     "cas": "766-98-3",
     "mw": 120.12,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "4-Fluoro-alpha-methylstyrene",
     "cas": "350-40-3",
     "mw": 136.17,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "cis-3-Hexen-1-ol",
     "cas": "928-96-1",
     "mw": 100.16,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "4-Methoxybenzyl Chloride",
     "cas": "824-94-2",
     "mw": 156.61,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Methacryloxypropyl trichlorosilane",
     "cas": "7351-61-3",
     "mw": 261.61,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "2,5-Diiodothiophene",
     "cas": "625-88-7",
     "mw": 335.93,
-    "location": "2025YJC-R3-12"
+    "location": "2026YJC-R3-5/R3-12"
   },
   {
     "name": "3,4-Difluoroiodobenzene",
     "cas": "64248-58-4",
     "mw": 239.99,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "3-Methyl-3-oxetanemethanol",
     "cas": "3143-02-0",
     "mw": 102.13,
-    "location": "2025YJC-R3-5、2023HSU-704-R4-4"
+    "location": "2026YJC-R3-5、2023HSU-704-R4-4"
   },
   {
     "name": "5-Methylthiophene-2-carboxaldehyde",
     "cas": "13679-70-4",
     "mw": 126.18,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
-    "name": "4,4'-(Hexafluoroisopropylidene)diphthalic anhydride",
+    "name": "4,4'-hexafluoroisopropylidene diphthalic anhydride",
     "cas": "1107-00-2",
     "mw": 444.24,
-    "location": "2025YJC-R3-5、2023HSU-701L-E-K"
+    "location": "2026YJC-R3-5、2023HSU-701L-E-K"
   },
   {
     "name": "3-Ethoxy-2-cyclohexenone",
     "cas": "5323-87-5",
     "mw": 140.18,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "4-Fluorostyrene",
     "cas": "405-99-2",
     "mw": 122.14,
-    "location": "2025YJC-R3-9"
+    "location": "2026YJC-R3-5/R3-9"
   },
   {
     "name": "(+ -)-Hydrobenzoin",
     "cas": "655-48-1",
     "mw": 214.27,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "1,1,1,3,5,5,5-Heptamethyltrisiloxane",
     "cas": "1873-88-7",
     "mw": 221.5,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "cis-Dichlorobis(2,2'-bipyridine)ruthenium(II) dihydrate",
     "cas": "15746-57-3",
     "mw": 484.35,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "1-Decanethiol",
     "cas": "143-10-2",
     "mw": 174.35,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "2,4-Difluorophenylboronic acid",
     "cas": "144025-03-6",
     "mw": 157.91,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
-    "name": "Di-tert-butyl dicarbonate, 97+%",
+    "name": "Di-tert-butyl dicarbonate",
     "cas": "24424-99-5",
-    "mw": 218.249,
-    "location": "2025YJC-R3-5、2025YKW-R1-3"
+    "mw": 218.25,
+    "location": "2026YJC-R3-5、2025YKW-R1-3"
   },
   {
     "name": "Sodium trifluoroacetate",
     "cas": "2923-18-4",
     "mw": 136.005,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "3,4-Dihydroxy-3-cyclobutene-1,2-dione",
     "cas": "2892-51-5",
     "mw": 114.06,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Iodobenzene",
     "cas": "591-50-4",
-    "mw": 204.01,
-    "location": "2025YJC-R3-5"
+    "mw": 204.04,
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Methacrylic acid benzyl ester",
     "cas": "2495-37-6",
     "mw": 176.212,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "(S,S)-Jacobsen′s catalyst",
     "cas": "135620-04-1",
     "mw": 635.22,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
-    "name": "4-Iodobenzaldehyde, 97%",
+    "name": "4-Iodobenzaldehyde",
     "cas": "15164-44-0",
-    "mw": 232.01999999999998,
-    "location": "2025YJC-R3-5、2025YKW-F1-3"
+    "mw": 232.02,
+    "location": "2026YJC-R3-5/R1-13、2025YKW-F1-3"
   },
   {
     "name": "5-methyl-2-furfural",
     "cas": "620-02-0",
     "mw": 110.11,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Trans-2-Hexen-1-ol",
     "cas": "928-95-0",
     "mw": 100.16,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "3-Methylthiophene-2-aldehyde",
     "cas": "5834-16-2",
     "mw": 126.18,
-    "location": "2025YJC-R3-5"
+    "location": "2026YJC-R3-5"
   },
   {
     "name": "Ergosterol",
     "cas": "57-87-4",
     "mw": 396.65,
-    "location": "2025YJC-R3-6"
+    "location": "2026YJC-R3-6"
   },
   {
     "name": "Chlorosulfonyl isocyanate",
     "cas": "1189-71-5",
     "mw": 141.53,
-    "location": "2025YJC-R3-6左"
+    "location": "2026YJC-R3-6左"
   },
   {
     "name": "Isopropylmagnesium chloride lithium chloride complex solution",
     "cas": "745038-86-2",
     "mw": 145.24,
-    "location": "2025YJC-R3-7"
+    "location": "2026YJC-R3-7"
   },
   {
     "name": "dimethyl phthalate",
     "cas": "131-11-3",
     "mw": 194.19,
-    "location": "2025YJC-R3-8"
+    "location": "2026YJC-R3-7/R3-8"
   },
   {
     "name": "4-Aminophenylboronic acid pinacol ester",
     "cas": "214360-73-3",
     "mw": 219.09,
-    "location": "2025YJC-R3-7右"
+    "location": "2026YJC-R3-7右"
   },
   {
     "name": "DIBROMOISOCYANURIC ACID",
     "cas": "15114-43-9",
     "mw": 286.87,
-    "location": "2025YJC-R3-7右"
+    "location": "2026YJC-R3-7右"
   },
   {
     "name": "2-Cyclopentenone",
     "cas": "930-30-3",
     "mw": 82.1,
-    "location": "2025YJC-R3-7右"
+    "location": "2026YJC-R3-7右"
   },
   {
     "name": "2-Ethynylthiophene",
     "cas": "4298-52-9",
     "mw": 108.16,
-    "location": "2025YJC-R3-7左"
+    "location": "2026YJC-R3-7左"
   },
   {
-    "name": "Furan",
+    "name": "furane",
     "cas": "110-00-9",
-    "mw": 68.07499999999999,
-    "location": "2025YJC-R3-8、2025YKW-R1-3"
+    "mw": 68.07,
+    "location": "2026YJC-R3-8、2025YKW-R1-3"
   },
   {
-    "name": "1-Methyl-1-propenylmagnesium bromide in THF",
+    "name": "methyl-1-propenylmagnesium bromide, 0.5M solution in tetrahydrofuran",
     "cas": "85676-85-3",
-    "mw": 159.307,
-    "location": "2025YJC-R1-6"
+    "mw": 159.31,
+    "location": "2026YJC-R3-8/R1-6"
   },
   {
-    "name": "Trimethylamine, 1 M soln. in THF",
+    "name": "Trimethylamine solution",
     "cas": "75-50-3",
-    "mw": 59.112,
-    "location": "2025YJC-R3-8、2025YKW-O4-4"
+    "mw": 59.11,
+    "location": "2026YJC-R3-8、2025YKW-O4-4"
   },
   {
-    "name": "Methyl methacrylate,99%,stab",
+    "name": "methyl methacrylate",
     "cas": "80-62-6",
-    "mw": 100.117,
-    "location": "2025YJC-R3-8、2025YKW-O3-2"
+    "mw": 100.12,
+    "location": "2026YJC-R3-8、2025YKW-O3-2"
   },
   {
-    "name": "Hydrobromic acid,48 wt. % in water",
+    "name": "hydrobromic acid 33wt% solution in glacial acetic acid",
     "cas": "10035-10-6",
-    "mw": 80.91199999999999,
-    "location": "2025YJC-R3-9、2023HSU-704-B7、2025YKW-D4"
+    "mw": 80.92,
+    "location": "2026YJC-R3-9、2023HSU-704-B7、2025YKW-D4"
   },
   {
-    "name": "α-Methylstyrene, 99%",
+    "name": "meyhylstyrene monomer",
     "cas": "98-83-9",
-    "mw": 118.17899999999999,
-    "location": "2025YJC-R3-9、2025YKW-O3-4"
+    "mw": 118.18,
+    "location": "2026YJC-R3-9、2025YKW-O3-4"
   },
   {
-    "name": "Bromoethane, 98%",
+    "name": "Bromoethane",
     "cas": "74-96-4",
-    "mw": 108.966,
-    "location": "2025YJC-R3-9、2023HSU-704-B3-2、2025YKW-O4-2"
+    "mw": 108.97,
+    "location": "2026YJC-R3-9、2023HSU-704-B3-2、2025YKW-O4-2"
   },
   {
     "name": "4-Chlorostyrene",
     "cas": "1073-67-2",
     "mw": 138.59,
-    "location": "2025YJC-R3-9、2023HSU-704-R4-5"
+    "location": "2026YJC-R3-9、2023HSU-704-R4-5"
   },
   {
     "name": "4-Bromostyrene",
     "cas": "2039-82-9",
     "mw": 183.05,
-    "location": "2025YJC-R3-9"
+    "location": "2026YJC-R3-9"
   },
   {
     "name": "Cyclopropanecarboxylic acid",
     "cas": "1759-53-1",
     "mw": 86.09,
-    "location": "2025YJC-R3-9"
+    "location": "2026YJC-R3-9"
   },
   {
     "name": "Riboflavin",
     "cas": "83-88-5",
     "mw": 376.36,
-    "location": "2025YJC-R3-9"
+    "location": "2026YJC-R3-9"
   },
   {
-    "name": "1,2-diiodoethane, 99%",
+    "name": "1,2-Diiodoethane",
     "cas": "624-73-7",
-    "mw": 281.86199999999997,
-    "location": "2025YJC-R1-2、2023HSU-704-R4-5、2025YKW-R1-3"
+    "mw": 281.862,
+    "location": "2026YJC-R3-9/R1-2、2023HSU-704-R4-5、2025YKW-R1-3"
   },
   {
     "name": "1-Bromo-2-iodobenzene",
     "cas": "583-55-1",
     "mw": 282.9,
-    "location": "2025YJC-R3-9"
+    "location": "2026YJC-R3-9"
   },
   {
     "name": "1,3-Diphenylisobenzofuran",
     "cas": "5471-63-6",
     "mw": 270.33,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10"
   },
   {
     "name": "Methoxy(cyclooctadiene) iridium(Ⅰ) dimer",
     "cas": "12148-71-9",
     "mw": 662.88,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10/R1-13"
   },
   {
     "name": "Chlorotrimethylsilane",
     "cas": "75-77-4",
     "mw": 108.64,
-    "location": "2025YJC-R1-7、2023HSU-704-R4-6、2025YKW-O1-2"
+    "location": "2026YJC-R3-10/R1-7、2023HSU-704-R4-6、2025YKW-O1-2"
   },
   {
     "name": "Butyryl chloride",
     "cas": "141-75-3",
     "mw": 106.55,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10"
   },
   {
     "name": "2-Ethylhexanoyl chloride",
     "cas": "760-67-8",
     "mw": 162.66,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10"
   },
   {
     "name": "Trimethylolpropane triacrylate",
     "cas": "15625-89-5",
     "mw": 296.32,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10"
   },
   {
     "name": "Lauroyl chloride",
     "cas": "112-16-3",
     "mw": 218.76,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10"
   },
   {
     "name": "Propionyl chloride",
     "cas": "79-03-8",
     "mw": 92.52,
-    "location": "2025YJC-R3-10"
+    "location": "2026YJC-R3-10"
   },
   {
-    "name": "Boron tribromide",
+    "name": "Boron Tribromide",
     "cas": "10294-33-4",
     "mw": 250.522,
-    "location": "2025YJC-R3-10、2023HSU-704-R4-1-B、2025YKW-O3-1"
+    "location": "2026YJC-A2-4/R3-10、2023HSU-704-R4-1-B、2025YKW-O3-1"
   },
   {
     "name": "N-chlorosuccininidc",
     "cas": "128-09-6.",
     "mw": 133.53,
-    "location": "2025YJC-R3-11"
+    "location": "2026YJC-R3-11"
   },
   {
     "name": "Bromotrimethylsilane",
     "cas": "2857-97-8",
     "mw": 153.09,
-    "location": "2025YJC-R3-11"
+    "location": "2026YJC-R3-11"
   },
   {
-    "name": "Trimethylaluminium, 1.0M, solution in heptane",
+    "name": "Trimethylaluminum (15% in Hexane, ca. 1.4mol/L)",
     "cas": "75-24-1",
-    "mw": 72.087,
-    "location": "2025YJC-R3-11、2023HSU-704-R4-2-T、2025YKW-D3"
+    "mw": 72.09,
+    "location": "2026YJC-R3-11、2023HSU-704-R4-2-T、2025YKW-D3"
   },
   {
-    "name": "Allyl bromide, 99%, stab. with 300- 1000ppm Propylene oxide",
+    "name": "allyl bromide",
     "cas": "106-95-6",
-    "mw": 120.977,
-    "location": "2025YJC-R3-11、2023HSU-704-R4-2-T、2025YKW-O1-3"
+    "mw": 120.78,
+    "location": "2026YJC-R3-11、2023HSU-704-R4-2-T、2025YKW-O1-3"
   },
   {
     "name": "Phenylethynylmagnesium bromide solution",
     "cas": "6738-06-3",
     "mw": 205.33,
-    "location": "2025YJC-R3-11"
+    "location": "2026YJC-R3-11"
   },
   {
     "name": "Hoveda-Grubb",
     "cas": "301224-40-8",
     "mw": 626.62,
-    "location": "2025YJC-R3-11"
+    "location": "2026YJC-R3-11"
   },
   {
-    "name": "Bis(1,5-cyclooctadiene)nickel",
+    "name": "Bis(1,5-cyclooctadiene) nickel(0)",
     "cas": "1295-35-8",
-    "mw": 275.06,
-    "location": "2025YJC-R1-5、2023HSU-704-R4-5"
+    "mw": 275.08,
+    "location": "2026YJC-R3-11/R1-5、2023HSU-704-R4-5"
   },
   {
-    "name": "N-Bromosuccinimide, 99%",
+    "name": "N-Bromosuccinimido",
     "cas": "128-08-5",
-    "mw": 177.98499999999999,
-    "location": "2025YJC-R3-11、2023HSU-704-R4-5、2025YKW-O4-3"
+    "mw": 177.99,
+    "location": "2026YJC-R3-11、2023HSU-704-R4-5、2025YKW-O4-3"
   },
   {
     "name": "N-Iodosuccinimide",
     "cas": "516-12-1",
-    "mw": 224.98499999999999,
-    "location": "2025YJC-R1-2、2023HSU-704-R4-12、2025YKW-R3-1"
+    "mw": 224.99,
+    "location": "2026YJC-R3-11/R1-2、2023HSU-704-R4-12、2025YKW-R3-1"
   },
   {
-    "name": "Malonyl chloride",
+    "name": "Malonyl dichoride",
     "cas": "1663-67-8",
     "mw": 140.95,
-    "location": "2025YJC-R1-11、2023HSU-704-R4-12"
+    "location": "2026YJC-R3-11/R1-3/R1-9/R1-11、2023HSU-704-R4-12"
   },
   {
     "name": "2-chloropropane",
     "cas": "75-29-6",
     "mw": 78.54,
-    "location": "2025YJC-R3-11"
+    "location": "2026YJC-R3-11/R1-12"
   },
   {
-    "name": "Ethyl chloroformate, 98%",
+    "name": "Ethyl chloroformate",
     "cas": "541-41-3",
-    "mw": 108.521,
-    "location": "2025YJC-R3-11、2025YKW-R1-5"
+    "mw": 108.52,
+    "location": "2026YJC-R3-11、2025YKW-R1-5"
   },
   {
     "name": "Neocarradodecaose",
     "cas": "133-28-4",
     "mw": 990.86,
-    "location": "2025YJC-R3-12"
+    "location": "2026YJC-R3-12"
   },
   {
     "name": "2,3,6-Trimethylphenol",
     "cas": "2416-94-6",
     "mw": 136.194,
-    "location": "2025YJC-R3-12"
+    "location": "2026YJC-R3-12"
   },
   {
     "name": "Dichloro methylsilane",
     "cas": "75.54-7",
     "mw": 114.02,
-    "location": "2025YJC-R3-12"
+    "location": "2026YJC-R3-12"
   },
   {
-    "name": "N-Butyllithium in Hexane",
+    "name": "N-Butyllithium",
     "cas": "109-72-8",
     "mw": 64.06,
-    "location": "2025YJC-R1-13"
+    "location": "2026YJC-R3-12/R1-4/R1-13"
   },
   {
-    "name": "Methyl trifluoromethanesulfonate 97%",
+    "name": "Methyl Trifluoromethanesulfonate",
     "cas": "333-27-7",
-    "mw": 164.09699999999998,
-    "location": "2025YJC-R3-12、2025YKW-R1-1"
+    "mw": 164.1,
+    "location": "2026YJC-R3-12、2025YKW-R1-1"
   },
   {
-    "name": "silver nitrate",
+    "name": "Silver Nitrate",
     "cas": "7761-88-8",
-    "mw": 169.872,
-    "location": "2025YJC-R3-12、2023HSU-701R、2025YKW-D1"
+    "mw": 169.87,
+    "location": "2026YJC-R3-12、2023HSU-701R、2025YKW-D1"
   },
   {
     "name": "1,2-Dichloroethene",
     "cas": "540-59-0",
     "mw": 96.95,
-    "location": "2025YJC-R3-12"
+    "location": "2026YJC-R3-12"
   },
   {
     "name": "Diethyl carbonate",
     "cas": "105-58-8",
     "mw": 118.13,
-    "location": "2025YJC-R1-1"
+    "location": "2026YJC-R1-1"
   },
   {
-    "name": "Ethnylmagnesium bromide",
+    "name": "Ethylnylmagnesium bromide",
     "cas": "4301-14-8",
     "mw": 129.24,
-    "location": "2025YJC-R1-7"
+    "location": "2026YJC-R1-1/R1-7",
+    "molarity": "0.5"
   },
   {
-    "name": "1H-Pyrrole",
+    "name": "Pyrrole",
     "cas": "109-97-7",
     "mw": 67.09,
-    "location": "2025YJC-R1-1、2023HSU-704-R4-11"
+    "location": "2026YJC-R1-1、2023HSU-704-R4-11"
   },
   {
     "name": "Sodium sulfide nonahydrate",
     "cas": "1313-84-4",
     "mw": 240.18,
-    "location": "2025YJC-R1-1、2023HSU-704-R4-7"
+    "location": "2026YJC-R1-1/R1-7、2023HSU-704-R4-7"
   },
   {
     "name": "Thiophene",
     "cas": "110-02-1",
     "mw": 84.14,
-    "location": "2025YJC-R1-11"
+    "location": "2026YJC-R1-1/R1-11"
   },
   {
     "name": "Thionyl chloride",
     "cas": "7719-09-7",
-    "mw": 118.959,
-    "location": "2025YJC-R1-1、2023HSU-704-B4-5、2025YKW-T1-3"
+    "mw": 118.97,
+    "location": "2026YJC-R1-1、2023HSU-704-B4-5、2025YKW-T1-3"
   },
   {
-    "name": "chloroacetyl chloride",
+    "name": "Chloroacetyl chloride",
     "cas": "79-04-9",
-    "mw": 112.937,
-    "location": "2025YJC-R1-1、2025YKW-O2-3"
+    "mw": 112.94,
+    "location": "2026YJC-R1-1、2025YKW-O2-3"
   },
   {
-    "name": "Bis(pinacolato)diborane",
+    "name": "Bis(pinacolato)diboron",
     "cas": "73183-34-3",
     "mw": 253.94,
-    "location": "2025YJC-R1-2、2023HSU-704-R4-1-B"
+    "location": "2026YJC-R1-1/R1-2、2023HSU-704-R4-1-B"
   },
   {
     "name": "Phosphorus tribromide",
     "cas": "7789-60-8",
-    "mw": 350.59,
-    "location": "2025YJC-R1-11、2025YKW-T1-4"
+    "mw": 270.69,
+    "location": "2026YJC-R1-1/R1-11、2025YKW-T1-4"
   },
   {
     "name": "2-Thiophenecarboxaldehyde",
     "cas": "98-03-3",
     "mw": 112.15,
-    "location": "2025YJC-R1-2、2023HSU-704-R4-6"
+    "location": "2026YJC-R1-1/R1-2、2023HSU-704-R4-6"
   },
   {
     "name": "Isophorone",
     "cas": "78-59-1",
     "mw": 138.21,
-    "location": "2025YJC-R1-1"
+    "location": "2026YJC-R1-1"
   },
   {
     "name": "2,5-Dinitrophenol",
     "cas": "329-71-5",
     "mw": 184.11,
-    "location": "2025YJC-R1-1"
+    "location": "2026YJC-R1-1"
   },
   {
-    "name": "Trifluoroacetic acid, 99%",
+    "name": "Trifluoroacetic acid",
     "cas": "76-05-1",
-    "mw": 114.022,
-    "location": "2025YJC-R1-1、2023HSU-704-R4-6、2025YKW-R1-3"
+    "mw": 114.02,
+    "location": "2026YJC-R1-1、2023HSU-704-R4-6、2025YKW-R1-3"
   },
   {
-    "name": "Tetrabutylammonium fluoride",
+    "name": "Tetrabutylammonium Fluoride",
     "cas": "429-41-4",
-    "mw": 261.469,
-    "location": "2025YJC-R1-1、2023HSU-704-R4-6、2025YKW-R1-1"
+    "mw": 261.47,
+    "location": "2026YJC-R1-1、2023HSU-704-R4-6、2025YKW-R1-1"
   },
   {
     "name": "Methyl Chloroformate",
     "cas": "79-22-1",
-    "mw": 94.494,
-    "location": "2025YJC-R1-1、2025YKW-O4-4"
+    "mw": 94.5,
+    "location": "2026YJC-R1-1、2025YKW-O4-4"
   },
   {
-    "name": "LanthanuM(III) chloride bis(lithiuM chloride)",
+    "name": "Lanthanum(III) chloride bis(lithium chloride) complex",
     "cas": "405204-22-0",
-    "mw": 323.1,
-    "location": "2025YJC-R1-6"
+    "mw": 330.05,
+    "location": "2026YJC-R1-1/R1-6"
   },
   {
     "name": "1,2-Propylenoxid",
     "cas": "75-56-9",
     "mw": 58.08,
-    "location": "2025YJC-R1-1"
+    "location": "2026YJC-R1-1"
   },
   {
     "name": "(R)-(-)-Epichlorohydrin",
     "cas": "51594-55-9",
     "mw": 92.52,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
-    "name": "Tetrachlorosilane",
+    "name": "silicon(IV) chloride",
     "cas": "10026-04-7",
     "mw": 169.9,
-    "location": "2025YJC-R1-2、2023HSU-704-B4-4"
+    "location": "2026YJC-R1-2、2023HSU-704-B4-4"
   },
   {
-    "name": "[Bis(trifluoroacetoxy)iodo]benzene",
+    "name": "[bis(trifluoroacetoxy)iodo]benzene",
     "cas": "2712-78-9",
     "mw": 430.038,
-    "location": "2025YJC-R1-2、2025YKW-O1-2"
+    "location": "2026YJC-R1-2、2025YKW-O1-2"
   },
   {
     "name": "(s)-(-)-1-phenylethylamine",
     "cas": "",
-    "mw": 121.18,
-    "location": "2025YJC-R1-2"
+    "mw": 195.34,
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "6-bromo-1H-2,3-dione",
     "cas": "6326-79-0",
     "mw": 226.03,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
-    "name": "N-Methylpyrrole, 99+%",
+    "name": "N-Methylpyrrole",
     "cas": "96-54-8",
-    "mw": 81.118,
-    "location": "2025YJC-R1-2、2025YKW-O4-2"
+    "mw": 81.12,
+    "location": "2026YJC-R1-2、2025YKW-O4-2"
   },
   {
     "name": "Diethylene Glycol Monomethyl Ether Methacrylate",
     "cas": "45103-58-0",
     "mw": 188.22,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
-    "name": "1-Iodooctadecane >98%",
+    "name": "1-Iodooctandecnae",
     "cas": "629-93-6",
-    "mw": 380.39799999999997,
-    "location": "2025YJC-R1-2、2025YKW-R1-4"
+    "mw": 380.39,
+    "location": "2026YJC-R1-2、2025YKW-R1-4"
   },
   {
     "name": "Trichloroacetic acid",
     "cas": "650-51-1",
     "mw": 163.38,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "4-Octyne",
     "cas": "1942-45-6",
     "mw": 110.2,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-2/R1-3"
   },
   {
     "name": "Chloroacetone",
     "cas": "78-95-5",
     "mw": 92.52,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "4-Fluorophenol",
     "cas": "371-45-5",
     "mw": 112.1,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "Lithium borohydride",
     "cas": "16949-15-8",
     "mw": 21.77,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "2-Thiophenecarbonyl chloride",
     "cas": "5271-67-0",
     "mw": 146.6,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "3-Methylthiophene",
     "cas": "616-44-4",
     "mw": 98.17,
-    "location": "2025YJC-R1-8"
+    "location": "2026YJC-R1-2/R1-8"
   },
   {
     "name": "1,4-Cyclohexanedione",
     "cas": "637-88-7",
     "mw": 112.13,
-    "location": "2025YJC-R1-2、2023HSU-704-B3-2"
+    "location": "2026YJC-R1-2、2023HSU-704-B3-2"
   },
   {
-    "name": "1-Hexyne, 98+%",
+    "name": "1-Hexyne",
     "cas": "693-02-7",
-    "mw": 82.146,
-    "location": "2025YJC-R1-2、2025YKW-O3-2"
+    "mw": 82.13,
+    "location": "2026YJC-R1-2、2025YKW-O3-2"
   },
   {
     "name": "Trichloroacetic acid",
     "cas": "76-03-9",
     "mw": 114.02,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "Trichloro(phenyl)silane",
     "cas": "98-13-5",
     "mw": 211.55,
-    "location": "2025YJC-R1-2、2023HSU-704-防潮箱 L-P"
+    "location": "2026YJC-R1-2、2023HSU-704-防潮箱 L-P"
   },
   {
     "name": "2-Chlorocyclohexanone",
     "cas": "822-87-7",
     "mw": 132.59,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
-    "name": "Oxalyl chloride 98%",
+    "name": "Oxalyl Chloride",
     "cas": "79-37-8",
-    "mw": 126.92,
-    "location": "2025YJC-R1-7、2025YKW-R1-4"
+    "mw": 126.93,
+    "location": "2026YJC-R1-3/R1-2/R1-7、2025YKW-R1-4"
   },
   {
     "name": "Lithium diisopropylamide",
     "cas": "4111-54-0",
-    "mw": 108.13,
-    "location": "2025YJC-R1-13、2023HSU-704-R4-2-T"
+    "mw": 107.12,
+    "location": "2026YJC-R1-3/R1-12、2023HSU-704-R4-2-T"
   },
   {
-    "name": "tert-Butyl nitrite",
+    "name": "2-tert-butyl nitrite",
     "cas": "540-80-7",
-    "mw": 103.12100000000001,
-    "location": "2025YJC-R1-6、2023HSU-704-R4-6、2025YKW-R1-1"
+    "mw": 103.12,
+    "location": "2026YJC-R1-2、2023HSU-704-R4-6、2025YKW-R1-1"
   },
   {
     "name": "3,5-Dimethylbenzoyl chloride",
     "cas": "6613-44-1",
     "mw": 168.622,
-    "location": "2025YJC-R1-2"
+    "location": "2026YJC-R1-2"
   },
   {
     "name": "Allyl iodide",
     "cas": "556-56-9",
     "mw": 167.98,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-2"
   },
   {
-    "name": "2,3-Dibromothiophene",
+    "name": "2,3-dibromothiophene",
     "cas": "3140-93-0",
     "mw": 241.93,
-    "location": "2025YJC-R1-3、2023HSU-704-B3-2"
+    "location": "2026YJC-R1-3、2023HSU-704-B3-2"
   },
   {
     "name": "(2-Ethylhexyl)magnesium bromide",
     "cas": "90224-21-8",
     "mw": 217.43,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3",
+    "molarity": "1"
   },
   {
     "name": "4-Vinylbenzyl chloride",
     "cas": "1592-20-7",
     "mw": 152.62,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "Thiophene-3-carboxaldehyde",
     "cas": "498-62-4",
     "mw": 112.15,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "4-Bromobenzoyl chloride",
     "cas": "586-75-4",
     "mw": 219.46,
-    "location": "2025YJC-R1-10"
-  },
-  {
-    "name": "1,4-Dichloro-2-butyne",
-    "cas": "821-10-3",
-    "mw": 122.98,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3/R1-10"
   },
   {
     "name": "N,N-Dimethylbenzamide",
     "cas": "611-74-5",
     "mw": 149.19,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
-    "name": "Isopentyl nitrite, 97%, STABLIZED",
+    "name": "Isopentyl nitrite",
     "cas": "110-46-3",
-    "mw": 117.14800000000001,
-    "location": "2025YJC-R1-3、2025YKW-R1-5"
+    "mw": 117.15,
+    "location": "2026YJC-R1-3、2025YKW-R1-5"
   },
   {
     "name": "1,2-Difluorobenzene",
     "cas": "367-11-3",
     "mw": 114.09,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "D-Panthenol",
     "cas": "81-13-0",
     "mw": 205.25,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "3-Methoxythiophene",
     "cas": "17573-92-1",
     "mw": 114.17,
-    "location": "2025YJC-R1-3、2023HSU-704-R4-12"
+    "location": "2026YJC-R1-3、2023HSU-704-R4-12"
   },
   {
     "name": "2,2,6,6-Tetramethylpiperidine 1-Oxyl Free Radical(TEMPO)",
     "cas": "2564-83-2",
     "mw": 156.25,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
-    "name": "4,5-Dimethyl-1,2-phenylenediamin4e,",
+    "name": "4,5-dimethyl-1,2-phenylenediamine",
     "cas": "3171-45-7",
     "mw": 136.198,
-    "location": "2025YJC-R1-3、2025YKW-R1-2"
+    "location": "2026YJC-R1-3、2025YKW-R1-2"
   },
   {
     "name": "tetracyanoethylene",
     "cas": "670-54-2",
     "mw": 128.09,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "d2-dichloromethane",
     "cas": "1665-00-5",
     "mw": 86.94,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-5"
   },
   {
     "name": "2,2'-bithiophene",
     "cas": "492-97-7",
     "mw": 166.26,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "2,3-epoxypropanol",
     "cas": "556-52-5",
     "mw": 74.08,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
     "name": "p-Toluenesulfonyl azide",
     "cas": "941-55-9",
     "mw": 197.214,
-    "location": "2025YJC-R1-3"
+    "location": "2026YJC-R1-3"
   },
   {
-    "name": "3,4-Dibromothiophene",
+    "name": "3,4-dibromothiophene",
     "cas": "3141-26-2",
     "mw": 241.93,
-    "location": "2025YJC-R1-3、2023HSU-704-R4-5"
+    "location": "2026YJC-R1-3、2023HSU-704-R4-5"
   },
   {
-    "name": "Tin(IV) Chloride, 99%, anhydrous",
+    "name": "Tin(Ⅳ) chloride",
     "cas": "7646-78-8",
-    "mw": 260.51,
-    "location": "2025YJC-R1-4、2025YKW-O4-3"
+    "mw": 260.5,
+    "location": "2026YJC-R1-4、2025YKW-O4-3"
   },
   {
-    "name": "P-toluenesulfonyl chloride, 99+%",
+    "name": "p-Toluenesulfonyl chloride",
     "cas": "98-59-9",
-    "mw": 190.64100000000002,
-    "location": "2025YJC-R1-4、2025YKW-T2-1"
+    "mw": 190.64,
+    "location": "2026YJC-R1-4、2025YKW-T2-1"
   },
   {
     "name": "Tri-tert-butylphosphine",
     "cas": "13716-12-6",
     "mw": 202.32,
-    "location": "2025YJC-R1-5"
+    "location": "2026YJC-R1-5"
   },
   {
     "name": "Grubbs catalyst",
     "cas": "172222-30-9",
     "mw": 822.96,
-    "location": "2025YJC-R1-5"
+    "location": "2026YJC-R1-5"
   },
   {
     "name": "2,3-Dimethyl-2-butene, 97%",
     "cas": "563-79-1",
     "mw": 84.162,
-    "location": "2025YJC-R1-5、2025YKW-R1-4"
+    "location": "2025YKW-R1-4"
   },
   {
     "name": "2-dimethyl-aminopyridine",
     "cas": "5683-33-0",
     "mw": 122.17,
-    "location": "2025YJC-R1-5"
+    "location": "2026YJC-R1-5"
   },
   {
     "name": "thiophene-2-carboxaldehyde",
     "cas": "98033",
     "mw": 112.15,
-    "location": "2025YJC-R1-6"
+    "location": "2026YJC-R1-6"
   },
   {
     "name": "Borane tetrahydrofuran complex",
     "cas": "14044-65-6",
     "mw": 85.94,
-    "location": "2025YJC-R1-6"
+    "location": "2026YJC-R1-6",
+    "molarity": "1"
   },
   {
     "name": "Phosphorus pentabromide",
     "cas": "7789-69-7",
     "mw": 430.49,
-    "location": "2025YJC-R1-6"
+    "location": "2026YJC-R1-6"
   },
   {
     "name": "Sodium hypochlorite",
     "cas": "7681-52-9",
     "mw": 74.44,
-    "location": "2025YJC-R1-6"
-  },
-  {
-    "name": "Tris(dibenzylideneacetone)dipalladium(0)",
-    "cas": "52409-22-0",
-    "mw": 915.68,
-    "location": "2025YJC-R1-6"
+    "location": "2026YJC-R1-6"
   },
   {
     "name": "Tris(pentafluorophenyl)broane",
     "cas": "1109-15-5",
     "mw": 511.99,
-    "location": "2025YJC-R1-8"
+    "location": "2026YJC-R1-8"
   },
   {
     "name": "3-Hexyne",
     "cas": "928-49-4",
     "mw": 82.14,
-    "location": "2025YJC-R1-9"
+    "location": "2026YJC-R1-9"
   },
   {
     "name": "5-bromo-2-thiophenecarboxaldehyde",
     "cas": "4701-17-1",
     "mw": 191.05,
-    "location": "2025YJC-R1-9"
+    "location": "2026YJC-R1-9"
   },
   {
-    "name": "1-Tetradecyne",
+    "name": "1-tetradecyne",
     "cas": "765-10-6",
     "mw": 194.36,
-    "location": "2025YJC-R1-9、2023HSU-704-B4-4"
+    "location": "2026YJC-R1-9、2023HSU-704-B4-4"
   },
   {
     "name": "Potassium tert-butoxide",
     "cas": "865-47-7",
     "mw": 112.21,
-    "location": "2025YJC-R1-9"
+    "location": "2026YJC-R1-9",
+    "molarity": "1"
   },
   {
-    "name": "Tris(dibenzylideneacetone)dipalladium",
+    "name": "tris(dibenzylideneacetone)dipalladium(0)",
     "cas": "51364-51-3",
     "mw": 915.71,
-    "location": "2025YJC-R1-10、2023HSU-704-R4-2-T"
+    "location": "2026YJC-R1-5、2023HSU-704-R4-2-T"
   },
   {
     "name": "Tetrachloroauric(III) acid",
     "cas": "16961-25-4",
     "mw": 393.83,
-    "location": "2025YJC-R1-10"
+    "location": "2026YJC-R1-10"
   },
   {
     "name": "Diethyl acetylenedicarboxylate",
     "cas": "762-21-0",
     "mw": 170.16,
-    "location": "2025YJC-R1-10"
+    "location": "2026YJC-R1-10"
   },
   {
-    "name": "DIISOBUTYLALUMINIUM HYDRIDE, 1.2M (20 WT%) SOLUTION in",
+    "name": "Diisobutylaluminum Hydride",
     "cas": "1191-15-7",
-    "mw": 142.22199999999998,
-    "location": "2025YJC-R1-10、2025YKW-D3"
+    "mw": 142.22,
+    "location": "2026YJC-R1-10、2025YKW-D3"
   },
   {
     "name": "3-Bromothiophene",
     "cas": "872-31-1",
-    "mw": 163.03199999999998,
-    "location": "2025YJC-R1-11、2025YKW-O4-3"
+    "mw": 163.04,
+    "location": "2026YJC-R1-7/R1-11、2025YKW-O4-3"
   },
   {
     "name": "myristic acid methyl ester",
@@ -5870,80 +5782,82 @@
   {
     "name": "2-hydroxybenzaldehyde",
     "cas": "",
-    "mw": 122.12,
-    "location": ""
+    "mw": 195.34,
+    "location": "2026YJC"
   },
   {
     "name": "2-chloroethanol",
     "cas": "107-07-3",
     "mw": 80.51,
-    "location": "2025YJC-R1-11"
+    "location": "2026YJC-R1-11"
   },
   {
-    "name": "1,1-Dichloroethene",
+    "name": "1,1-Dichlorethylene",
     "cas": "75-35-4",
-    "mw": 97.0,
-    "location": "2025YJC-R1-11、2023HSU-704-B3-2"
+    "mw": 96.95,
+    "location": "2026YJC-R1-11、2023HSU-704-B3-2"
   },
   {
     "name": "Epichlorohydrin",
     "cas": "106-33-8",
     "mw": 92.52,
-    "location": "2025YJC-R1-11"
+    "location": "2026YJC-R1-11"
   },
   {
     "name": "1,2-Dibromopropane",
     "cas": "78-75-1",
     "mw": 201.89,
-    "location": "2025YJC-R1-11"
+    "location": "2026YJC-R1-11"
   },
   {
     "name": "2-Ethylhexyl bromide",
     "cas": "18908-66-2",
-    "mw": 193.12,
-    "location": "2025YJC-R1-11、2023HSU-704-R4-5"
+    "mw": 193.13,
+    "location": "2026YJC-R1-11、2023HSU-704-R4-5"
   },
   {
     "name": "Sec-Butyllithium in Hexane",
     "cas": "598-30-1",
     "mw": 64.06,
-    "location": "2025YJC-R1-13"
+    "location": "2026YJC-R1-13",
+    "molarity": "1.3"
   },
   {
     "name": "tert-Butyllithium in Hexane",
     "cas": "594-19-4",
     "mw": 64.06,
-    "location": "2025YJC-R1-13"
+    "location": "2026YJC-R1-13",
+    "molarity": "1.9"
   },
   {
     "name": "Phenyllithium in dibutylether",
     "cas": "591-51-5",
     "mw": 84.1,
-    "location": "2025YJC-R1-13"
+    "location": "2026YJC-R1-13"
   },
   {
     "name": "Glyoxylic Acid",
     "cas": "298-12-4",
     "mw": 74.04,
-    "location": "2025YJC-R1-13"
+    "location": "2026YJC-R1-13"
   },
   {
-    "name": "2-Dicyclohexylphosphino-2,6'- dimethoxybiphenyl",
+    "name": "2-Dicyclohexylphosphino-2',6'-dimethoxybiphenyl(SPhos)",
     "cas": "657408-07-6",
-    "mw": 410.538,
-    "location": "2025YJC-R1-14、2025YKW-D4"
+    "mw": 410.53,
+    "location": "2026YJC-R1-14、2025YKW-D4"
   },
   {
-    "name": "2-Dicyclohexylphosphino-2′,4′,6′- triisopropylbiphenyl",
+    "name": "X-PHOS",
     "cas": "564483-18-7",
-    "mw": 476.729,
-    "location": "2025YJC-R1-14、2025YKW-D4"
+    "mw": 476.72,
+    "location": "2026YJC-R1-12、2025YKW-D4"
   },
   {
     "name": "2-Ethynylthiophene",
     "cas": "4298-52-6",
     "mw": 108.2,
-    "location": "2025YJC-R1-15"
+    "location": "2026YJC-R1-15"
   },
   {
     "name": "Acetophenone",
@@ -6099,7 +6013,7 @@
     "name": "4-Bromophenol",
     "cas": "106-41-2",
     "mw": 173.009,
-    "location": "2023HSU-704-B3-2、2025YKW-O6-5"
+    "location": "2026YJC-A1-4、2023HSU-704-B3-2、2025YKW-O6-5"
   },
   {
     "name": "Chloroform-D1",
@@ -6282,10 +6196,10 @@
     "location": "2023HSU-704-B3-2"
   },
   {
-    "name": "Bis(dibenzylideneacetone)palladium",
+    "name": "Bis(dibenzylideneacetone)palladium(0)",
     "cas": "32005-36-0",
     "mw": 575.016,
-    "location": "2023HSU-704-防潮箱 A-I、2025YKW-R1-1"
+    "location": "2026YJC-R1-14、2023HSU-704-防潮箱 A-I、2025YKW-R1-1"
   },
   {
     "name": "1,3-BIS(3-(2-HYDROXYETHOXY)PROPYL)TETRAMETHYLDISILOXANE",
@@ -6567,7 +6481,7 @@
     "name": "Hydroquinone",
     "cas": "123-31-9",
     "mw": 110.11,
-    "location": "2023HSU-701L-E-K"
+    "location": "2026YJC-A1-2、2023HSU-701L-E-K"
   },
   {
     "name": "Ethyl Thioglycolate",
@@ -6804,10 +6718,10 @@
     "location": "2023HSU-704-B3-5"
   },
   {
-    "name": "Triton X-100",
+    "name": "TritonTM X-100",
     "cas": "9002-93-1",
-    "mw": 324.41192,
-    "location": "2023HSU-704-B3-5"
+    "mw": 324.412,
+    "location": "2026YJC-A1-6、2023HSU-704-B3-5"
   },
   {
     "name": "Imidazole, 99%",
@@ -7050,10 +6964,10 @@
     "location": "2023HSU-704-B4-3、2025YKW-D1"
   },
   {
-    "name": "diphenyl ether",
+    "name": "Phenyl ether",
     "cas": "101-84-8",
     "mw": 170.211,
-    "location": "2023HSU-704-B6、2025YKW-O6-5"
+    "location": "2026YJC-R1-3、2023HSU-704-B6、2025YKW-O6-5"
   },
   {
     "name": "Perylene",
@@ -7254,10 +7168,10 @@
     "location": "2023HSU-704-B4-5"
   },
   {
-    "name": "Trifluoromethanesulfonic acid, 99%",
+    "name": "Trifluormethanesulfonic acid",
     "cas": "1493-13-6",
     "mw": 150.07,
-    "location": "2023HSU-704-R4-2-T、2025YKW-T1-3"
+    "location": "2026YJC-A1-2、2023HSU-704-R4-2-T、2025YKW-T1-3"
   },
   {
     "name": "Tetrabutylammonium hydroxide",
@@ -7626,10 +7540,10 @@
     "location": "2023HSU-704-防潮箱 A-I"
   },
   {
-    "name": "Cerium(III) chloride",
+    "name": "Cerium(III) chloride anhydrous",
     "cas": "7790-86-5",
     "mw": 246.466,
-    "location": "2023HSU-704-防潮箱 A-I、2025YKW-D1"
+    "location": "2026YJC-A2-3、2023HSU-704-防潮箱 A-I、2025YKW-D1"
   },
   {
     "name": "Calcium hydride, 90-95%",
@@ -7716,10 +7630,10 @@
     "location": "2023HSU-704-防潮箱 L-P"
   },
   {
-    "name": "Octylmagnesium bromide",
+    "name": "n-Octhylmagnesium bromide",
     "cas": "17049-49-9",
     "mw": 217.43,
-    "location": "2023HSU-704-防潮箱 L-P"
+    "location": "2026YJC-A1-2、2023HSU-704-防潮箱 L-P"
   },
   {
     "name": "Palladium, 5% on calcium carbonate",
@@ -8106,10 +8020,10 @@
     "location": "2023HSU-701L-L-P、2025YKW-ether"
   },
   {
-    "name": "Methylamine, 40% w/w aq,soln",
+    "name": "Methylamine solution",
     "cas": "74-89-5",
     "mw": 31.058,
-    "location": "2023HSU-701L-L-P、2025YKW-O1-2"
+    "location": "2026YJC-R1-3、2023HSU-701L-L-P、2025YKW-O1-2"
   },
   {
     "name": "m-Phenylenediamine",
@@ -8160,10 +8074,10 @@
     "location": "2023HSU-701L-Q-Z"
   },
   {
-    "name": "4-tert-butylphenol",
+    "name": "4-tert-Butylphenol",
     "cas": "98-54-4",
-    "mw": 150.22099999999998,
-    "location": "2023HSU-701L-Q-Z、2025YKW-O1-3"
+    "mw": 150.221,
+    "location": "2026YJC-A2-2、2023HSU-701L-Q-Z、2025YKW-O1-3"
   },
   {
     "name": "2,2',6,6'-Tetramethyl-4,4'-biphenol",
@@ -8568,10 +8482,10 @@
     "location": "2023HSU-704-R4-7、2025YKW-R3-1"
   },
   {
-    "name": "1,4-Cyclohexanediene",
+    "name": "1,4-cyclohexadiene",
     "cas": "628-41-1",
     "mw": 80.13,
-    "location": "2023HSU-704-R4-5、2025YKW-R1-3"
+    "location": "2026YJC-R1-6、2023HSU-704-R4-5、2025YKW-R1-3"
   },
   {
     "name": "1-Ethyl-3-(3′-dimethylaminopropyl)carbodiimide hydrochloride",
@@ -8808,10 +8722,10 @@
     "location": "2025YKW-D1"
   },
   {
-    "name": "Sodium periodate",
+    "name": "Sodium metaperiodate (INaO4)",
     "cas": "7790-28-5",
-    "mw": 213.89000000000001,
-    "location": "2025YKW-D3"
+    "mw": 213.89,
+    "location": "2026YJC-Dry上、2025YKW-D3"
   },
   {
     "name": "Tetrabutylammonium Fluoride",
@@ -9276,10 +9190,10 @@
     "location": "2025YKW-D4"
   },
   {
-    "name": "tert-Butyldimethylchlorosilane, 97%",
+    "name": "(tert-Butyldimethylsilyl) chloride",
     "cas": "18162-48-6",
     "mw": 150.721,
-    "location": "2025YKW-D4"
+    "location": "2026YJC-A1-3、2025YKW-D4"
   },
   {
     "name": "Vinylmagnesium bromide solution, 0.7M in THF",
@@ -9354,10 +9268,10 @@
     "location": "2025YKW-D4"
   },
   {
-    "name": "2-Dicyclohexylphosphino-2′,6′- diisopropoxybiphenyl",
+    "name": "Ruphos",
     "cas": "787618-22-8",
-    "mw": 466.64599999999996,
-    "location": "2025YKW-D4"
+    "mw": 466.646,
+    "location": "2026YJC-Dry上、2025YKW-D4"
   },
   {
     "name": "1,1'-Bis(di-tert- butylphosphino)ferrocene ,98%",
@@ -10197,7 +10111,7 @@
     "name": "4-Methylmorpholine",
     "cas": "109-02-4",
     "mw": 101.149,
-    "location": "2025YKW-O2-2"
+    "location": "2026YJC、2025YKW-O2-2"
   },
   {
     "name": "Benzenesulfonyl chloride, 98%",
@@ -10749,7 +10663,7 @@
     "name": "2-Bromoaniline",
     "cas": "615-36-1",
     "mw": 172.025,
-    "location": "2025YKW-O3-3"
+    "location": "2026YJC-A2-1、2025YKW-O3-3"
   },
   {
     "name": "p-Tolylacetic acid",
@@ -11228,8 +11142,8 @@
   {
     "name": "Ethyl 2-bromobenzoate",
     "cas": "6091-64-1",
-    "mw": 229.07299999999998,
-    "location": "2025YKW-O4-2"
+    "mw": 229.073,
+    "location": "2026YJC-A1-2、2025YKW-O4-2"
   },
   {
     "name": "2-Chloroquinoline, 99%",
@@ -12240,10 +12154,10 @@
     "location": "2025YKW-O5-5"
   },
   {
-    "name": "Diethylene glycol methyl ether",
+    "name": "Diethylene Glycol Monomethyl Ether",
     "cas": "111-77-3",
     "mw": 120.148,
-    "location": "2025YKW-O5-5"
+    "location": "2026YJC、2025YKW-O5-5"
   },
   {
     "name": "3,5-Dimethoxybenzoic Acid, 99% 3",
@@ -12642,10 +12556,10 @@
     "location": "2025YKW-O6-4"
   },
   {
-    "name": "L-Alanine, 99%",
+    "name": "L-Alanine",
     "cas": "56-41-7",
     "mw": 89.094,
-    "location": "2025YKW-O6-4"
+    "location": "2026YJC-A2-1、2025YKW-O6-4"
   },
   {
     "name": "5-Nitroindole, 98%",
@@ -13044,10 +12958,10 @@
     "location": "2025YKW-R1-1"
   },
   {
-    "name": "Bis(trimethylsilyl)acetylene 二（",
+    "name": "Bis(trimethylsilyl)acetylene",
     "cas": "14630-40-1",
     "mw": 170.402,
-    "location": "2025YKW-R1-1"
+    "location": "2026YJC-R1-3、2025YKW-R1-1"
   },
   {
     "name": "2-Chloroacrylonitrile",
@@ -13578,10 +13492,10 @@
     "location": "2025YKW-R1-5"
   },
   {
-    "name": "Ethyl vinyl ether, 99%, stablized",
+    "name": "Ethyl vinyl ether",
     "cas": "109-92-2",
     "mw": 72.107,
-    "location": "2025YKW-R1-5"
+    "location": "2026YJC-R1-12、2025YKW-R1-5"
   },
   {
     "name": "Acetaldehyde",
@@ -13810,5 +13724,245 @@
     "cas": "1634-04-4",
     "mw": 88.14999999999999,
     "location": "2025YKW-T2-5"
+  },
+  {
+    "name": "4-Hexylphenol",
+    "cas": "2446-69-7",
+    "mw": 178.28,
+    "location": "2026YJC-A1-2"
+  },
+  {
+    "name": "(tert-Butyldimethylsilyl)acetylene",
+    "cas": "86318-61-8",
+    "mw": 140.3,
+    "location": "2026YJC-A1-3"
+  },
+  {
+    "name": "Molibdenum(V) chloride",
+    "cas": "1024-05-1",
+    "mw": 273.2,
+    "location": "2026YJC-A1-3"
+  },
+  {
+    "name": "ruthenium(Ⅲ) chlonde hydrate",
+    "cas": "14898-67-0",
+    "mw": 207.42,
+    "location": "2026YJC-A1-4"
+  },
+  {
+    "name": "Dipivaloylmethane",
+    "cas": "1118-71-4",
+    "mw": 184.28,
+    "location": "2026YJC"
+  },
+  {
+    "name": "1,2,3,4-cyclobutanetetracarboxlic",
+    "cas": "53159-92-5",
+    "mw": 232.14,
+    "location": "2026YJC-A2-1"
+  },
+  {
+    "name": "Hexachloroplatinic acid",
+    "cas": "26023-84-7",
+    "mw": 409.8,
+    "location": "2026YJC-A2-1"
+  },
+  {
+    "name": "1-Iodohexane",
+    "cas": "638-45-9",
+    "mw": 212.07,
+    "location": "2026YJC-A2-2"
+  },
+  {
+    "name": "1,1'-Ferrocenedicarboxylic acid",
+    "cas": "1293-87-4",
+    "mw": 274.05,
+    "location": "2026YJC-A2-3"
+  },
+  {
+    "name": "4-Ethyl-[1,1-biphenyl]-4-carboxylic acid",
+    "cas": "5731-13-5",
+    "mw": 226.28,
+    "location": "2026YJC-A2-3"
+  },
+  {
+    "name": "Calcium sulfate",
+    "cas": "7778-18-9",
+    "mw": 136.13,
+    "location": "2026YJC-A2-3"
+  },
+  {
+    "name": "2,5-Dihydroxyterephthalic Acid",
+    "cas": "610-92-4",
+    "mw": 198.13,
+    "location": "2026YJC-A2-4"
+  },
+  {
+    "name": "Disodium sulfide",
+    "cas": "1313-82-2",
+    "mw": 78.04,
+    "location": "2026YJC-A2-5"
+  },
+  {
+    "name": "Silica gel (60A)",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A2-6"
+  },
+  {
+    "name": "molecular sieve 0.4nm",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A3-5"
+  },
+  {
+    "name": "Normal phase silica",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A3-6"
+  },
+  {
+    "name": "Dimethyl sulfoxide,tetra methyl ammonium hydroxide",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A4-1"
+  },
+  {
+    "name": "SPR920",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A4-1"
+  },
+  {
+    "name": "Poly(formaldehyde)",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A4-1"
+  },
+  {
+    "name": "Silica gel 45-75 um",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-A4-2"
+  },
+  {
+    "name": "PEDOT 4083",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-R3-5"
+  },
+  {
+    "name": "5nm Colloidal Gold",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-R3-6右"
+  },
+  {
+    "name": "20nm Colloidal Gold",
+    "cas": "",
+    "mw": 195.34,
+    "location": "2026YJC-R3-6右"
+  },
+  {
+    "name": "4-Bromo-N,N-Diethylaniline",
+    "cas": "2052-06-4",
+    "mw": 228.13,
+    "location": "2026YJC-R1-3"
+  },
+  {
+    "name": "1,4-Bis(trimethylsilyl)-1,3-butadiyne",
+    "cas": "4526-07-2",
+    "mw": 194.42,
+    "location": "2026YJC-R1-3"
+  },
+  {
+    "name": "2-chloro-N-methoxy-N-methylacetamide",
+    "cas": "67442-07-3",
+    "mw": 137.56,
+    "location": "2026YJC-R1-3"
+  },
+  {
+    "name": "tert-Butyl hydroperoxide",
+    "cas": "75-91-2",
+    "mw": 90.12,
+    "location": "2026YJC-R1-3"
+  },
+  {
+    "name": "3-iodothiophene",
+    "cas": "10486-61-0",
+    "mw": 210.03,
+    "location": "2026YJC-R1-3"
+  },
+  {
+    "name": "5,5'-Dibromo-2,2'-bithiophene",
+    "cas": "4805-22-5",
+    "mw": 324.05,
+    "location": "2026YJC-R1-3"
+  },
+  {
+    "name": "4-hydroxy-tempo",
+    "cas": "2226-96-2",
+    "mw": 172.25,
+    "location": "2026YJC-R1-4"
+  },
+  {
+    "name": "Tetramethylhydroquinone",
+    "cas": "527-18-4",
+    "mw": 166.22,
+    "location": "2026YJC-R1-6"
+  },
+  {
+    "name": "Dichloro(pentamethylcyclopentadienyl)rhodium(III)",
+    "cas": "12354-85-7",
+    "mw": 618.08,
+    "location": "2026YJC-R1-7"
+  },
+  {
+    "name": "Trimethylphenylsilane",
+    "cas": "768-32-1",
+    "mw": 150.3,
+    "location": "2026YJC-R1-8"
+  },
+  {
+    "name": "4-Vinylpyridine",
+    "cas": "100-43-6",
+    "mw": 105.14,
+    "location": "2026YJC-R1-12"
+  },
+  {
+    "name": "Tetrahydrofuran-d8",
+    "cas": "1693-74-9",
+    "mw": 80.16,
+    "location": "2026YJC-R1-13"
+  },
+  {
+    "name": "2,2,6,6-Tetramethylpiperidinylmagnesium chloride lithium chloride complex",
+    "cas": "898838-07-8",
+    "mw": 242.39,
+    "location": "2026YJC-R1-13"
+  },
+  {
+    "name": "3,5-Dimethylphenylboronic acid",
+    "cas": "172975-69-8",
+    "mw": 149.98,
+    "location": "2026YJC-R1-13"
+  },
+  {
+    "name": "2-Mesitylmagnesium bromide",
+    "cas": "2633-66-1",
+    "mw": 223.4,
+    "location": "2026YJC-R1-13"
+  },
+  {
+    "name": "3-Furanylboronic acid",
+    "cas": "55552-70-0",
+    "mw": 111.89,
+    "location": "2026YJC-R1-14"
+  },
+  {
+    "name": "N-Acetyl-L-cysteine methyl ester",
+    "cas": "7652-46-2",
+    "mw": 177.22,
+    "location": "2026YJC-R1-14"
   }
 ]
