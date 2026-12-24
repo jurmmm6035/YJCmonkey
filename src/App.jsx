@@ -1,34 +1,24 @@
-import React, { useState, useEffect, useMemo, useRef } from "react";
+import React, { useState, useEffect, useMemo, useRef, useDeferredValue } from "react";
 import {
   Plus, Trash2, Search, Database, Calculator, Upload, Download, Save, Check, X, AlertCircle,
   FlaskConical, ChevronDown, History, Undo2, MoreHorizontal, Copy, SlidersHorizontal, FilePlus2,
-  BookmarkPlus, Pin,
+  BookmarkPlus, Pin, ShieldCheck,
 } from "lucide-react";
 import "./storage.js"; // installs window.storage backed by localStorage
 import defaultReagentDb from "./default-reagent-db.json"; // bundled 藥冊 snapshot (2026YJC + 2023HSU + 2025YKW)
 import { filterReagents } from "./chemAliases.js"; // 化學式/縮寫搜尋對照表（例如 K2CO3、dppf、TBAF）
+import { toNumber, UNIT, parseEquivInput, isPercentText, csvToRows, rowsToCsv, readTextFile } from "./inputParsing.js";
+import { buildBackup, isBackup, readBackup, mergeById, saveTextFile } from "./backup.js";
 
 const ACCENT = "#185FA5";
 const VOLUME_COLOR = "#0f766e";
 const HISTORY_LIMIT = 200; // 自動紀錄最多保留幾筆，避免 localStorage 爆掉
 const UNDO_LIMIT = 50;
+const RECENT_LIMIT = 15; // 「最近使用」保留幾種試劑
+const DB_PAGE_SIZE = 60; // 資料庫清單一次畫幾筆，捲到底再接著畫
 const AUTO_LOG_DELAY = 1500; // 停止輸入多久後自動記錄（毫秒）
 
 // ---------- helpers ----------
-
-function parseEquivInput(raw) {
-  if (raw === null || raw === undefined) return null;
-  const trimmed = String(raw).trim();
-  if (trimmed === "") return null;
-  if (trimmed.endsWith("%")) {
-    const n = parseFloat(trimmed.slice(0, -1));
-    if (isNaN(n)) return null;
-    return { equiv: n / 100, isPercent: true, display: trimmed };
-  }
-  const n = parseFloat(trimmed);
-  if (isNaN(n)) return null;
-  return { equiv: n, isPercent: false, display: trimmed };
-}
 
 function fmt(n, digits = 2) {
   if (n === null || n === undefined || isNaN(n)) return "—";
@@ -49,6 +39,11 @@ function formatVolume(uL) {
   return `${fmt(uL, 1)} µL`;
 }
 
+function formatYield(pct) {
+  if (pct === null || pct === undefined || isNaN(pct)) return "—";
+  return `${fmt(pct, 1)}%`;
+}
+
 function formatMmol(mmol) {
   if (mmol === null || mmol === undefined || isNaN(mmol)) return "—";
   return `${fmt(mmol, 4)} mmol`;
@@ -64,13 +59,13 @@ function formatMmol(mmol) {
 //     注意濃度模式不需要分子量，n-BuLi 這類溶液只填濃度就能算。
 function computeVolumeUL(row, mmol, massMg) {
   if (row.liquidMode === "density") {
-    const d = parseFloat(row.density);
+    const d = toNumber(row.density, UNIT.density);
     if (isNaN(d) || d <= 0) return null;
     if (massMg === null || massMg === undefined || isNaN(massMg)) return null;
     return massMg / d;
   }
   if (row.liquidMode === "molarity") {
-    const m = parseFloat(row.molarity);
+    const m = toNumber(row.molarity, UNIT.molarity);
     if (isNaN(m) || m <= 0) return null;
     if (mmol === null || mmol === undefined || isNaN(mmol)) return null;
     return (mmol / m) * 1000;
@@ -79,12 +74,17 @@ function computeVolumeUL(row, mmol, massMg) {
 }
 
 // 純度（wt%）換算係數：例如 NaH 60% in mineral oil → 0.6。
-// 空白或不合理的值視為 100%。溶液（濃度模式）已經用 M 表示，不再套用純度。
+// 空白視為 100%；看不懂或不合理的值（≤ 0、> 100）回傳 NaN，讓結果顯示「—」而不是默默當成 100%。
+// 溶液（濃度模式）已經用 M 表示，不再套用純度。
 function purityFactor(row) {
-  if (row.liquidMode === "molarity") return 1;
-  const p = parseFloat(row.purity);
-  if (isNaN(p) || p <= 0 || p > 100) return 1;
+  if (row.liquidMode === "molarity" || isBlank(row.purity)) return 1;
+  const p = toNumber(row.purity, UNIT.purity);
+  if (isNaN(p) || p <= 0 || p > 100) return NaN;
   return p / 100;
+}
+
+function isBlank(v) {
+  return v === undefined || v === null || String(v).trim() === "";
 }
 
 function formatTimestampLabel(ts) {
@@ -108,26 +108,25 @@ function nameKey(s) {
 // overwrites just that label's entry; a different label (a different lab)
 // is kept alongside the existing ones.
 function mergeLocations(existing, incoming) {
-  const trimmedIncoming = String(incoming || "").trim();
-  if (!trimmedIncoming) return existing || "";
-  const map = new Map();
-  const existingParts = String(existing || "")
-    .split(/、|,/)
-    .map((s) => s.trim())
-    .filter(Boolean);
-  for (const part of existingParts) {
-    const label = part.includes("-") ? part.split("-")[0] : part;
-    map.set(label, part);
-  }
-  const incomingLabel = trimmedIncoming.includes("-") ? trimmedIncoming.split("-")[0] : trimmedIncoming;
-  map.set(incomingLabel, trimmedIncoming);
-  return Array.from(map.values()).join("、");
+  // 兩邊都可能有好幾個位置（例如 "2026YJC-A1-1、2023HSU-704-B4-3"），要逐一依標籤比對
+  const byLabel = (s) => {
+    const map = new Map();
+    for (const part of String(s || "").split(/、|,/).map((p) => p.trim()).filter(Boolean)) {
+      map.set(labelOf(part), [...(map.get(labelOf(part)) || []), part]);
+    }
+    return map;
+  };
+  const next = byLabel(incoming);
+  if (next.size === 0) return existing || "";
+  const merged = byLabel(existing);
+  for (const [label, parts] of next) merged.set(label, parts);
+  return [...new Set([...merged.values()].flat())].join("、");
 }
 
 // ---------- 內建藥冊版本 ----------
 // 換新的 default-reagent-db.json 時，把 BUNDLED_DB_VERSION 改掉，已安裝的手機下次開啟就會自動合併新版。
-const BUNDLED_DB_VERSION = "2026-11-YJC";
-const BUNDLED_DB_LABEL = "2026/11 鄭家藥冊";
+const BUNDLED_DB_VERSION = "2026-12-YJC-mwfix";
+const BUNDLED_DB_LABEL = "修正 2 筆分子量";
 // 由內建藥冊管理的位置標籤（含被取代的舊版標籤）；其他標籤視為使用者自己匯入的，合併時保留
 const MANAGED_LABELS = new Set(["2025YJC", "2026YJC", "2023HSU", "2025YKW"]);
 
@@ -136,6 +135,16 @@ function locationParts(s) {
 }
 function labelOf(part) {
   return part.includes("-") ? part.split("-")[0] : part;
+}
+
+// 用名稱比對的索引（給沒有 CAS 的試劑用）。同名有好幾筆時，優先對到同樣沒有 CAS 的那筆
+function indexByName(list) {
+  const map = new Map();
+  for (const d of list) {
+    const cur = map.get(nameKey(d.name));
+    if (!cur || nameKey(cur.cas)) map.set(nameKey(d.name), d);
+  }
+  return map;
 }
 
 function seedFromBundled(bundled) {
@@ -151,11 +160,8 @@ function seedFromBundled(bundled) {
 function migrateReagentDb(local, bundled) {
   const base = seedFromBundled(bundled);
   const byCas = new Map();
-  const byName = new Map();
-  for (const e of base) {
-    if (e.cas) byCas.set(String(e.cas).trim().toLowerCase(), e);
-    byName.set(String(e.name).trim().toLowerCase(), e);
-  }
+  for (const e of base) if (e.cas) byCas.set(String(e.cas).trim().toLowerCase(), e);
+  const byName = indexByName(base);
   const extra = [];
   for (const l of local) {
     const cas = String(l.cas || "").trim().toLowerCase();
@@ -166,7 +172,7 @@ function migrateReagentDb(local, bundled) {
       for (const f of ["density", "molarity", "purity"]) {
         if (l[f] !== undefined && l[f] !== null && String(l[f]) !== "" && !match[f]) match[f] = String(l[f]);
       }
-      for (const p of ownParts) match.location = mergeLocations(match.location, p);
+      match.location = mergeLocations(match.location, ownParts.join("、"));
     } else if (parts.length === 0 || ownParts.length > 0) {
       extra.push({ ...l, id: l.id || uid(), location: ownParts.join("、") });
     }
@@ -174,40 +180,11 @@ function migrateReagentDb(local, bundled) {
   return [...base, ...extra];
 }
 
-function csvToRows(text) {
-  const lines = text.split(/\r?\n/).filter((l) => l.trim().length > 0);
-  if (lines.length === 0) return [];
-  const splitLine = (l) => l.split(",").map((c) => c.trim().replace(/^"|"$/g, ""));
-  const header = splitLine(lines[0]).map((h) => h.toLowerCase());
-  const nameIdx = header.findIndex((h) => h.includes("name") || h.includes("名稱") || h.includes("試劑"));
-  const casIdx = header.findIndex((h) => h.includes("cas"));
-  const mwIdx = header.findIndex((h) => h.includes("mw") || h.includes("分子量"));
-  const locationIdx = header.findIndex((h) => h.includes("location") || h.includes("位置"));
-  const densityIdx = header.findIndex((h) => h.includes("density") || h.includes("密度"));
-  const molarityIdx = header.findIndex((h) => h.includes("molarity") || h.includes("concentration") || h.includes("濃度"));
-  const purityIdx = header.findIndex((h) => h.includes("purity") || h.includes("純度"));
-  const rows = [];
-  for (let i = 1; i < lines.length; i++) {
-    const cols = splitLine(lines[i]);
-    const name = nameIdx >= 0 ? cols[nameIdx] : cols[0];
-    const cas = casIdx >= 0 ? cols[casIdx] : "";
-    const mwRaw = mwIdx >= 0 ? cols[mwIdx] : cols[cols.length - 1];
-    const mw = parseFloat(mwRaw);
-    const location = locationIdx >= 0 ? cols[locationIdx] : "";
-    const density = densityIdx >= 0 ? cols[densityIdx] : "";
-    const molarity = molarityIdx >= 0 ? cols[molarityIdx] : "";
-    const purity = purityIdx >= 0 ? cols[purityIdx] : "";
-    if (name && !isNaN(mw)) {
-      rows.push({ name, cas: cas || "", mw, location: location || "", density: density || "", molarity: molarity || "", purity: purity || "" });
-    }
-  }
-  return rows;
-}
-
 function newRow() {
   return {
     id: uid(), name: "", cas: "", mw: "", mmol: "", scaleUnit: "mmol", scaleValue: "", equivInput: "",
     remember: false, sampleCode: "", liquidMode: "", density: "", molarity: "", purity: "",
+    source: null, // 從清單選試劑時帶入的原始值，用來提醒「名稱改了但數值還是舊的」
   };
 }
 
@@ -221,19 +198,34 @@ function cloneRows(rows) {
 }
 
 function hasScale(row) {
-  return row.scaleValue !== undefined && row.scaleValue !== null && String(row.scaleValue).trim() !== "";
+  return !isBlank(row.scaleValue);
 }
 
-const SCALE_UNITS = ["mmol", "mg", "g"];
+const SCALE_UNITS = ["mmol", "mg", "g", "µL", "mL"];
+const isVolumeUnit = (unit) => unit === "µL" || unit === "mL";
 
-// Raw mmol implied by the "known amount" row's own scale input (mmol/mg/g),
+// Raw mmol implied by the "known amount" row's own scale input (mmol/mg/g/µL/mL),
 // independent of what equivalent that row happens to represent.
 // 秤重（mg / g）時會乘上純度：秤 100 mg 的 60% NaH 只有 60 mg 是 NaH。
 function computeBaseMmol(row) {
-  const mw = parseFloat(row.mw);
-  const val = parseFloat(row.scaleValue);
+  const mw = toNumber(row.mw, UNIT.mw);
+  const val = toNumber(row.scaleValue);
   if (isNaN(val)) return NaN;
   if (row.scaleUnit === "mmol") return val;
+  if (isVolumeUnit(row.scaleUnit)) {
+    const uL = row.scaleUnit === "mL" ? val * 1000 : val;
+    // 溶液：mmol = 體積(µL) × 濃度(M) ÷ 1000，不需要分子量
+    if (row.liquidMode === "molarity") {
+      const m = toNumber(row.molarity, UNIT.molarity);
+      return m > 0 ? (uL * m) / 1000 : NaN;
+    }
+    // 純液體：秤重(mg) = 體積(µL) × 密度(g/mL)，再乘純度、除以分子量
+    if (row.liquidMode === "density") {
+      const d = toNumber(row.density, UNIT.density);
+      return d > 0 && mw > 0 ? (uL * d * purityFactor(row)) / mw : NaN;
+    }
+    return NaN;
+  }
   if (isNaN(mw) || mw <= 0) return NaN;
   const pf = purityFactor(row);
   if (row.scaleUnit === "mg") return (val * pf) / mw;
@@ -248,7 +240,8 @@ function computeReaction(rows) {
   const multipleScaleFilled = withScale.length > 1;
   const rawKnownMmol = referenceRow ? computeBaseMmol(referenceRow) : NaN;
   const knownEquivParsed = referenceRow ? parseEquivInput(referenceRow.equivInput) : null;
-  const knownEquiv = knownEquivParsed ? knownEquivParsed.equiv : 1; // blank = assume 1.0 equiv
+  // 空白 = 1.0 equiv；有填但看不懂時不要猜，整個反應先不算
+  const knownEquiv = knownEquivParsed ? knownEquivParsed.equiv : (referenceRow && !isBlank(referenceRow.equivInput) ? NaN : 1);
   // True 1.0-equivalent scale of the reaction, back-calculated from the reference row.
   const baseMmol = !isNaN(rawKnownMmol) && knownEquiv > 0 ? rawKnownMmol / knownEquiv : NaN;
   const baseValid = !!referenceRow && !isNaN(baseMmol) && baseMmol > 0;
@@ -256,7 +249,7 @@ function computeReaction(rows) {
   const results = {};
   for (const row of rows) {
     const empty = { mmol: null, mass: null, volumeUL: null };
-    const mw = parseFloat(row.mw);
+    const mw = toNumber(row.mw, UNIT.mw);
     const mwValid = !isNaN(mw) && mw > 0;
     let mmol;
     if (referenceRow && row.id === referenceRow.id) {
@@ -271,7 +264,100 @@ function computeReaction(rows) {
     const mass = mwValid ? (mmol * mw) / purityFactor(row) : null;
     results[row.id] = { mmol, mass, volumeUL: computeVolumeUL(row, mmol, mass) };
   }
-  return { referenceRow, multipleScaleFilled, baseValid, results };
+  return { referenceRow, multipleScaleFilled, baseValid, baseMmol: baseValid ? baseMmol : null, results };
+}
+
+// ---------- 溶劑、產物與產率 ----------
+
+const EMPTY_EXTRAS = {
+  solventName: "", conc: "",
+  productName: "", productMw: "", productEquiv: "", productSource: null,
+  actualValue: "", actualUnit: "mg",
+};
+
+// 舊資料沒有 extras，補成空白
+function normalizeExtras(e) {
+  return { ...EMPTY_EXTRAS, ...(e && typeof e === "object" ? e : {}) };
+}
+
+// 存範本、或載入舊反應重做時，不帶上次秤到的產物重量，免得算出錯的產率
+function withoutActual(e) {
+  return { ...normalizeExtras(e), actualValue: "", actualUnit: "mg" };
+}
+
+// 都以「1 equiv 的 mmol」計算：
+// - 溶劑體積(mL) = mmol ÷ 濃度(M)
+// - 理論產量(mg) = mmol × 產物當量 × 產物分子量；產率 = 實際重量 ÷ 理論產量
+function computeExtras(extras, baseMmol) {
+  const x = normalizeExtras(extras);
+  const positive = (n) => (n > 0 ? n : null);
+  const base = positive(baseMmol);
+  const conc = positive(toNumber(x.conc, UNIT.molarity));
+  const mw = positive(toNumber(x.productMw, UNIT.mw));
+  const eq = isBlank(x.productEquiv) ? 1 : positive(toNumber(x.productEquiv, UNIT.equiv));
+  const actual = positive(toNumber(x.actualValue));
+  const solventUL = base && conc ? (base / conc) * 1000 : null;
+  const productMmol = base && eq ? base * eq : null;
+  const theoreticalMg = productMmol && mw ? productMmol * mw : null;
+  const actualMg = actual ? actual * (x.actualUnit === "g" ? 1000 : 1) : null;
+  const yieldPct = theoreticalMg && actualMg ? (actualMg / theoreticalMg) * 100 : null;
+  return { solventUL, productMmol, theoreticalMg, yieldPct };
+}
+
+function extrasWarnings(x, yieldPct) {
+  const out = [];
+  const bad = (v, unit) => { if (isBlank(v)) return false; const n = toNumber(v, unit); return isNaN(n) || n < 0; };
+  const msg = (label, v) => `${label}「${v}」無法計算，請只填數字，小數點用「.」`;
+  if (bad(x.productMw, UNIT.mw)) out.push({ type: "error", text: msg("分子量", x.productMw) });
+  if (bad(x.productEquiv, UNIT.equiv)) out.push({ type: "error", text: msg("當量", x.productEquiv) });
+  if (bad(x.actualValue)) out.push({ type: "error", text: msg("實際重量", x.actualValue) });
+  if (yieldPct > 100.5) out.push({ type: "warn", text: "產率超過 100%，產物可能還有溶劑或雜質，或重量單位選錯" });
+  const src = x.productSource;
+  if (src && !isBlank(x.productName) && nameKey(x.productName) !== nameKey(src.name) && !isBlank(x.productMw) && String(x.productMw) === String(src.mw)) {
+    out.push({ type: "stale", text: `分子量還是「${src.name}」的數值` });
+  }
+  return out;
+}
+
+const SOURCE_LABELS = { mw: "分子量", density: "密度", molarity: "濃度", purity: "純度" };
+
+// 名稱已經改掉、但數值還是上一個試劑的欄位
+function staleFields(row) {
+  if (!row.source || isBlank(row.name) || nameKey(row.name) === nameKey(row.source.name)) return [];
+  return Object.keys(SOURCE_LABELS).filter((f) => !isBlank(row[f]) && String(row[f]) === String(row.source[f] ?? ""));
+}
+
+// 這一列需要提醒使用者的事。error = 這列（或整個反應）因此算不出來；warn = 算得出來但很可能不是本意
+function rowWarnings(row) {
+  const out = [];
+  const error = (text) => out.push({ type: "error", text });
+  const hint = "請只填數字，小數點用「.」";
+  // 0 不提醒：打「0.5」打到一半時就是 0，而且結果本來就會顯示「—」
+  const bad = (v, unit) => { const n = toNumber(v, unit); return isNaN(n) || n < 0; };
+  if (hasScale(row) && bad(row.scaleValue)) error(`用量「${row.scaleValue}」無法計算，${hint}`);
+  if (!isBlank(row.equivInput) && !parseEquivInput(row.equivInput)) error(`當量「${row.equivInput}」無法計算，請填像 1.2 或 5%`);
+  if (!isBlank(row.mw) && bad(row.mw, UNIT.mw)) error(`分子量「${row.mw}」無法計算，${hint}`);
+  if (row.liquidMode === "density" && !isBlank(row.density) && bad(row.density, UNIT.density)) error(`密度「${row.density}」無法計算，${hint}`);
+  if (row.liquidMode === "molarity" && !isBlank(row.molarity) && bad(row.molarity, UNIT.molarity)) error(`濃度「${row.molarity}」無法計算，${hint}`);
+  if (row.liquidMode !== "molarity" && !isBlank(row.purity)) {
+    const p = toNumber(row.purity, UNIT.purity);
+    if (isNaN(purityFactor(row))) error(`純度「${row.purity}」不合理，請填 0–100 之間的數字`);
+    else if (p <= 1) {
+      const suggested = String(Number((p * 100).toPrecision(6)));
+      out.push({ type: "purity", text: `純度現在是 ${p}%，是不是要填 ${suggested}%？`, suggested });
+    }
+  }
+  if (hasScale(row) && isVolumeUnit(row.scaleUnit)) {
+    if (!row.liquidMode) out.push({ type: "volume", text: "用體積當用量，要先選「純液體」填密度，或選「溶液」填濃度" });
+    else if (row.liquidMode === "density" && isBlank(row.density)) out.push({ type: "volume", text: "用體積當用量，還需要密度" });
+    else if (row.liquidMode === "molarity" && isBlank(row.molarity)) out.push({ type: "volume", text: "用體積當用量，還需要濃度" });
+    else if (row.liquidMode === "density" && isBlank(row.mw)) out.push({ type: "volume-mw", text: "用體積當用量，還需要分子量" });
+  }
+  const stale = staleFields(row);
+  if (stale.length) {
+    out.push({ type: "stale", fields: stale, text: `${stale.map((f) => SOURCE_LABELS[f]).join("、")}還是「${row.source.name}」的數值` });
+  }
+  return out;
 }
 
 // 至少要有用量基準、而且有兩個以上有名字的試劑，才算是一筆值得自動記錄的計算
@@ -286,7 +372,9 @@ function resultChips(row, result, isBase) {
   const chips = [];
   if (weighedRef) {
     chips.push({ kind: "mmol", text: formatMmol(result.mmol) });
-    if (row.liquidMode) chips.push({ kind: "volume", text: formatVolume(result.volumeUL) });
+    // 已經用體積填的，就改顯示重量方便對照；溶液不需要重量
+    if (isVolumeUnit(row.scaleUnit)) { if (row.liquidMode === "density") chips.push({ kind: "mass", text: formatMass(result.mass) }); }
+    else if (row.liquidMode) chips.push({ kind: "volume", text: formatVolume(result.volumeUL) });
   } else if (row.liquidMode === "molarity") {
     chips.push({ kind: "volume", text: formatVolume(result.volumeUL) });
   } else if (row.liquidMode === "density") {
@@ -303,7 +391,7 @@ function resultChips(row, result, isBase) {
 // 收合時顯示在「更多」按鈕上的小標籤，讓人一眼看出這列有套用純度／密度／濃度
 function rowModifierTags(row) {
   const tags = [];
-  const p = parseFloat(row.purity);
+  const p = toNumber(row.purity, UNIT.purity);
   if (row.liquidMode !== "molarity" && !isNaN(p) && p > 0 && p < 100) tags.push(`純度 ${p}%`);
   if (row.liquidMode === "density" && String(row.density || "").trim()) tags.push(`密度 ${row.density}`);
   if (row.liquidMode === "molarity" && String(row.molarity || "").trim()) tags.push(`${row.molarity} M`);
@@ -333,8 +421,12 @@ async function copyText(text) {
   }
 }
 
+let onPersistError = null; // 主元件掛上提示用；儲存失敗（例如空間滿了）不能默默吞掉
 function persistKey(key, value) {
-  window.storage.set(key, JSON.stringify(value), false).catch((e) => console.error(`Failed to save ${key}`, e));
+  window.storage.set(key, JSON.stringify(value), false).catch((e) => {
+    console.error(`Failed to save ${key}`, e);
+    onPersistError?.();
+  });
 }
 
 const EMPTY_DB_ENTRY = { name: "", cas: "", mw: "", location: "", density: "", molarity: "", purity: "" };
@@ -348,6 +440,8 @@ export default function ReactionCalculator() {
   const [sampleCompounds, setSampleCompounds] = useState([]);
 
   const [rows, setRows] = useState([newRow(), newRow(), newRow()]);
+  const [extras, setExtras] = useState(EMPTY_EXTRAS); // 溶劑、產物與產率
+  const [recentReagents, setRecentReagents] = useState([]); // 最近用過的試劑 { name, cas, mw }，新的在前
   const [savedReactions, setSavedReactions] = useState([]);
   const [currentReactionId, setCurrentReactionId] = useState(null);
   const [reactionNameInput, setReactionNameInput] = useState("");
@@ -371,9 +465,11 @@ export default function ReactionCalculator() {
 
   // ---- 永遠指向最新值的 refs：給計時器、復原、visibilitychange 等非同步流程使用 ----
   const rowsRef = useRef(rows);
+  const extrasRef = useRef(extras);
   const nameRef = useRef(reactionNameInput);
   const currentIdRef = useRef(currentReactionId);
   rowsRef.current = rows;
+  extrasRef.current = extras;
   nameRef.current = reactionNameInput;
   currentIdRef.current = currentReactionId;
   const savedRef = useRef([]);
@@ -396,6 +492,11 @@ export default function ReactionCalculator() {
     toastTimerRef.current = setTimeout(() => setToast(null), action ? 5000 : 2200);
   }
   useEffect(() => () => { if (toastTimerRef.current) clearTimeout(toastTimerRef.current); }, []);
+
+  useEffect(() => {
+    onPersistError = () => setTimeout(() => showToast("儲存失敗，手機空間可能不足，請先備份再清理紀錄", "error"), 0);
+    return () => { onPersistError = null; };
+  }, []);
 
   // ---- 寫入 state + refs + localStorage 的集中入口 ----
   function setSaved(next) { savedRef.current = next; setSavedReactions(next); persistKey("saved-reactions", next); }
@@ -447,12 +548,26 @@ export default function ReactionCalculator() {
         const res4 = await window.storage.get("calc-history", false);
         if (res4 && res4.value) { history = JSON.parse(res4.value); historyRef.current = history; setHistoryEntries(history); }
       } catch (e) {}
+      try {
+        const res6 = await window.storage.get("recent-reagents", false);
+        const v = JSON.parse(res6.value);
+        if (Array.isArray(v)) setRecentReagents(v.filter((r) => r && r.name));
+      } catch (e) {
+        // 還沒有「最近使用」：先從自動紀錄整理一份，不用從零開始累積
+        const seen = new Map();
+        for (const r of history.flatMap((h) => h.rows || [])) {
+          const key = nameKey(r.cas) || nameKey(r.name);
+          if (key && !seen.has(key)) seen.set(key, { name: r.name, cas: r.cas || "", mw: r.mw });
+        }
+        setRecentReagents([...seen.values()].slice(0, RECENT_LIMIT * 2));
+      }
       // 還原上次關掉 App 時正在算的內容
       try {
         const res5 = await window.storage.get("calc-draft", false);
         const draft = res5 && res5.value ? JSON.parse(res5.value) : null;
         if (draft && Array.isArray(draft.rows) && draft.rows.length > 0) {
           setRows(draft.rows.map(normalizeRow));
+          setExtras(normalizeExtras(draft.extras));
           setReactionNameInput(draft.name || "");
           setCurrentReactionId(saved.some((s) => s.id === draft.currentReactionId) ? draft.currentReactionId : null);
           const hid = draft.historyId && history.some((h) => h.id === draft.historyId) ? draft.historyId : null;
@@ -472,6 +587,7 @@ export default function ReactionCalculator() {
   function saveDraft() {
     persistKey("calc-draft", {
       rows: rowsRef.current,
+      extras: extrasRef.current,
       name: nameRef.current,
       currentReactionId: currentIdRef.current,
       historyId: sessionRef.current.historyId,
@@ -491,11 +607,11 @@ export default function ReactionCalculator() {
     let next;
     if (idx >= 0) {
       const old = hist[idx];
-      const entry = { ...old, name: name || old.autoName || old.name, rows: rowsCopy, savedAt: now };
+      const entry = { ...old, name: name || old.autoName || old.name, rows: rowsCopy, extras: extrasRef.current, savedAt: now };
       next = [entry, ...hist.filter((_, i) => i !== idx)];
     } else {
       const label = formatTimestampLabel(now);
-      const entry = { id: uid(), name: name || label, autoName: label, rows: rowsCopy, savedAt: now };
+      const entry = { id: uid(), name: name || label, autoName: label, rows: rowsCopy, extras: extrasRef.current, savedAt: now };
       next = [entry, ...hist].slice(0, HISTORY_LIMIT);
       sessionRef.current.historyId = entry.id;
     }
@@ -524,7 +640,7 @@ export default function ReactionCalculator() {
       autoLog();
       saveDraft();
     }, AUTO_LOG_DELAY);
-  }, [rows, reactionNameInput, currentReactionId, dbLoaded]);
+  }, [rows, extras, reactionNameInput, currentReactionId, dbLoaded]);
 
   // App 切到背景或關閉前，馬上把還沒存的修改記下來
   useEffect(() => {
@@ -546,6 +662,7 @@ export default function ReactionCalculator() {
   function pushUndo() {
     undoStackRef.current.push({
       rows: rowsRef.current,
+      extras: extrasRef.current,
       name: nameRef.current,
       currentId: currentIdRef.current,
       historyId: sessionRef.current.historyId,
@@ -561,6 +678,7 @@ export default function ReactionCalculator() {
     lastEditKeyRef.current = null;
     if (!snap) return;
     setRows(snap.rows);
+    setExtras(snap.extras);
     setReactionNameInput(snap.name);
     setCurrentReactionId(snap.currentId);
     setConfirmOverwrite(false);
@@ -590,6 +708,31 @@ export default function ReactionCalculator() {
     setRows((rs) => rs.map((r) => (r.id === id ? { ...r, [field]: value } : r)));
   }
 
+  function updateExtra(field, value) {
+    beginEdit(`extra:${field}`);
+    setExtras((x) => ({ ...x, [field]: value }));
+  }
+
+  function selectProduct(entry) {
+    pushUndo();
+    markEdited();
+    setConfirmOverwriteRowId(null);
+    const mw = String(entry.mw);
+    // 樣品化合物只帶代號，才對得回「已記住」的那一筆
+    const id = String(entry.id || "");
+    const name = id.startsWith("sample-") ? id.slice("sample-".length) : entry.name;
+    setExtras((x) => ({ ...x, productName: name, productMw: mw, productSource: { name, mw } }));
+  }
+
+  function recordReagentUse(entry) {
+    if (!entry.name || String(entry.id || "").startsWith("sample-")) return; // 樣品化合物本來就固定排在清單最前面
+    const key = nameKey(entry.cas) || nameKey(entry.name);
+    const next = [{ name: entry.name, cas: entry.cas || "", mw: entry.mw },
+      ...recentReagents.filter((r) => (nameKey(r.cas) || nameKey(r.name)) !== key)].slice(0, RECENT_LIMIT);
+    setRecentReagents(next);
+    persistKey("recent-reagents", next);
+  }
+
   // 在某列輸入用量 → 自動清掉其他列的用量，這列直接成為新的用量基準。
   // 原本的基準列如果當量是空白（代表 1.0），會自動補上 "1"，讓它換算結果不變。
   function handleScaleChange(id, value) {
@@ -610,6 +753,7 @@ export default function ReactionCalculator() {
   }
 
   function handleSelectReagent(id, entry) {
+    recordReagentUse(entry);
     pushUndo();
     markEdited();
     // 換試劑時先清掉上一個試劑的密度／濃度／純度，再帶入資料庫裡有存的值
@@ -627,7 +771,24 @@ export default function ReactionCalculator() {
     if (entry.purity !== undefined && entry.purity !== null && String(entry.purity) !== "") {
       patch.purity = String(entry.purity);
     }
+    patch.source = { name: patch.name, mw: patch.mw, density: patch.density, molarity: patch.molarity, purity: patch.purity };
     setRows((rs) => rs.map((r) => (r.id === id ? { ...r, ...patch } : r)));
+  }
+
+  // 名稱改掉後，清掉上一個試劑留下的數值
+  function clearStaleFields(id) {
+    pushUndo();
+    markEdited();
+    setRows((rs) => rs.map((r) => {
+      if (r.id !== id) return r;
+      const patch = { cas: "", source: null };
+      for (const f of staleFields(r)) {
+        patch[f] = "";
+        if (r.liquidMode === f) patch.liquidMode = "";
+      }
+      return { ...r, ...patch };
+    }));
+    showToast("已清掉舊數值，請填新的分子量", "success", { label: "復原", fn: undo });
   }
 
   function addRow() {
@@ -648,6 +809,7 @@ export default function ReactionCalculator() {
     flushAuto();
     pushUndo();
     setRows([newRow(), newRow(), newRow()]);
+    setExtras(EMPTY_EXTRAS);
     setReactionNameInput("");
     setCurrentReactionId(null);
     setConfirmOverwrite(false);
@@ -666,6 +828,7 @@ export default function ReactionCalculator() {
     sessionRef.current.dirty = true;
     flushAuto();
     startNewSession();
+    setExtras((x) => withoutActual(x)); // 新的一筆還沒秤產物
     showToast("已固定這筆紀錄，接下來的修改會另存成新的一筆");
   }
 
@@ -679,6 +842,7 @@ export default function ReactionCalculator() {
     flushAuto();
     pushUndo();
     setRows(cloneRows(entry.rows));
+    setExtras(withoutActual(entry.extras));
     // 沒有命名、只用時間標示的自動紀錄，載入後名稱留空
     setReactionNameInput(kind === "history" && entry.autoName && entry.name === entry.autoName ? "" : entry.name);
     setCurrentReactionId(kind === "saved" ? entry.id : null);
@@ -710,13 +874,14 @@ export default function ReactionCalculator() {
       return;
     }
     const rowsCopy = cloneRows(rowsRef.current);
+    const extrasCopy = withoutActual(extrasRef.current);
     let next, id, msg;
     if (existing) {
-      next = saved.map((s) => (s.id === existing.id ? { ...s, name, rows: rowsCopy, savedAt: Date.now() } : s));
+      next = saved.map((s) => (s.id === existing.id ? { ...s, name, rows: rowsCopy, extras: extrasCopy, savedAt: Date.now() } : s));
       id = existing.id;
       msg = `已更新範本「${name}」`;
     } else {
-      const entry = { id: uid(), name, savedAt: Date.now(), rows: rowsCopy };
+      const entry = { id: uid(), name, savedAt: Date.now(), rows: rowsCopy, extras: extrasCopy };
       next = [...saved, entry];
       id = entry.id;
       msg = `已儲存範本「${name}」`;
@@ -751,6 +916,12 @@ export default function ReactionCalculator() {
     });
   }
 
+  // 在紀錄頁補填產物重量（通常是隔天純化完才秤）；如果剛好是計算頁正在算的那筆，兩邊一起更新
+  function updateHistoryActual(id, patch) {
+    setHistory(historyRef.current.map((h) => (h.id === id ? { ...h, extras: { ...normalizeExtras(h.extras), ...patch } } : h)));
+    if (sessionRef.current.historyId === id) setExtras((x) => ({ ...x, ...patch }));
+  }
+
   function clearAllHistory() {
     const prev = historyRef.current;
     const prevSession = sessionRef.current.historyId;
@@ -769,7 +940,7 @@ export default function ReactionCalculator() {
     let name = h.name;
     let n = 2;
     while (prev.some((s) => nameKey(s.name) === nameKey(name))) name = `${h.name} (${n++})`;
-    const entry = { id: uid(), name, savedAt: Date.now(), rows: cloneRows(h.rows) };
+    const entry = { id: uid(), name, savedAt: Date.now(), rows: cloneRows(h.rows), extras: withoutActual(h.extras) };
     setSaved([...prev, entry]);
     showToast(`已存成範本「${name}」`, "success", { label: "復原", fn: () => setSaved(prev) });
   }
@@ -784,8 +955,8 @@ export default function ReactionCalculator() {
       showToast("請先填好名稱、分子量與樣品代號", "error");
       return false;
     }
-    const mw = parseFloat(row.mw);
-    if (isNaN(mw)) {
+    const mw = toNumber(row.mw, UNIT.mw);
+    if (!(mw > 0)) {
       showToast("分子量格式不正確", "error");
       return false;
     }
@@ -801,6 +972,13 @@ export default function ReactionCalculator() {
     return true;
   }
 
+  // 記住產物：用產物名稱當代號，下一步反應就能直接搜尋帶入
+  function saveProduct() {
+    const code = extrasRef.current.productName.trim();
+    const known = samplesRef.current.find((c) => nameKey(c.code) === nameKey(code));
+    return saveSampleCompound({ id: "product", sampleCode: code, name: known ? known.name : code, mw: extrasRef.current.productMw });
+  }
+
   function deleteSampleCompound(code) {
     const prev = samplesRef.current;
     setSamples(prev.filter((s) => s.code !== code));
@@ -814,8 +992,8 @@ export default function ReactionCalculator() {
     setSampleEditBuffer({ name: s.name, mw: String(s.mw) });
   }
   function saveEditSample(code) {
-    const mw = parseFloat(sampleEditBuffer.mw);
-    if (!sampleEditBuffer.name.trim() || isNaN(mw)) {
+    const mw = toNumber(sampleEditBuffer.mw, UNIT.mw);
+    if (!sampleEditBuffer.name.trim() || !(mw > 0)) {
       showToast("請填好名稱與分子量", "error");
       return;
     }
@@ -826,43 +1004,57 @@ export default function ReactionCalculator() {
 
   // ---------- 資料庫 ----------
 
-  function handleImportClick() { fileInputRef.current?.click(); }
+  const fileModeRef = useRef("import"); // 同一個檔案選擇器給「匯入藥冊」和「還原備份」共用
+  function pickFile(mode) { fileModeRef.current = mode; fileInputRef.current?.click(); }
 
   async function handleFileChange(e) {
-    const file = e.target.files?.[0];
+    const input = e.target;
+    const file = input.files?.[0];
     if (!file) return;
-    const text = await file.text();
-    let incoming = [];
+    const restoring = fileModeRef.current === "restore";
+    fileModeRef.current = "import";
+    const fail = (text) => { if (restoring) showToast(text, "error"); else setImportMsg({ type: "error", text }); };
+    let incoming = [], skipped = 0;
     try {
-      if (file.name.endsWith(".json")) {
+      const text = await readTextFile(file);
+      if (/\.json$/i.test(file.name)) {
         const parsed = JSON.parse(text);
+        if (isBackup(parsed)) {
+          setPendingRestore(readBackup(parsed));
+          setDbPanel("backup");
+          return;
+        }
         incoming = Array.isArray(parsed) ? parsed : [];
-      } else {
-        incoming = csvToRows(text);
+      } else if (!restoring) {
+        ({ rows: incoming, skipped } = csvToRows(text));
       }
     } catch (err) {
-      setImportMsg({ type: "error", text: "檔案解析失敗，請確認格式（需含 name / cas / mw 欄位）" });
+      fail(restoring ? "檔案讀不出來，請選備份的 .json 檔" : "檔案解析失敗，請確認格式（需含 name / cas / mw 欄位）");
       return;
+    } finally {
+      input.value = ""; // 清掉才能再選同一個檔案
     }
+    if (restoring) { fail("這不是反應計算器的備份檔"); return; }
     if (incoming.length === 0) {
-      setImportMsg({ type: "error", text: "沒有讀到任何有效資料列" });
+      fail("沒有讀到任何有效資料列");
       return;
     }
+    const prevDb = dbRef.current;
     let added = 0, updated = 0;
     const next = dbRef.current.map((d) => ({ ...d }));
     const byCas = new Map(next.map((d) => [String(d.cas || "").toLowerCase(), d]));
-    const byName = new Map(next.map((d) => [String(d.name || "").toLowerCase(), d]));
+    const byName = indexByName(next);
     for (const item of incoming) {
       const cas = String(item.cas || "").trim();
       const name = String(item.name || "").trim();
-      const mw = parseFloat(item.mw);
+      const mw = toNumber(item.mw, UNIT.mw);
       const location = String(item.location || "").trim();
       const density = String(item.density ?? "").trim();
       const molarity = String(item.molarity ?? "").trim();
       const purity = String(item.purity ?? "").trim();
-      if (!name || isNaN(mw)) continue;
+      if (!name || !(mw > 0)) { skipped++; continue; }
       const key = cas ? cas.toLowerCase() : null;
-      const existing = key ? byCas.get(key) : byName.get(name.toLowerCase());
+      const existing = key ? byCas.get(key) : byName.get(nameKey(name));
       if (existing) {
         existing.name = name; existing.mw = mw;
         if (cas) existing.cas = cas;
@@ -876,34 +1068,94 @@ export default function ReactionCalculator() {
         const entry = { id: uid(), name, cas, mw, location, density, molarity, purity };
         next.push(entry);
         if (cas) byCas.set(cas.toLowerCase(), entry);
-        byName.set(name.toLowerCase(), entry);
+        if (!cas || !byName.has(nameKey(name))) byName.set(nameKey(name), entry);
         added++;
       }
     }
     setDbPersist(next);
-    setImportMsg({ type: "success", text: `匯入完成：新增 ${added} 筆，更新 ${updated} 筆` });
-    showToast(`匯入完成：新增 ${added} 筆，更新 ${updated} 筆`);
-    e.target.value = "";
+    const summary = `匯入完成：新增 ${added} 筆，更新 ${updated} 筆${skipped ? `，略過 ${skipped} 筆（缺名稱或分子量不對）` : ""}`;
+    setImportMsg({ type: "success", text: summary });
+    showToast(summary, "success", { label: "復原", fn: () => { setDbPersist(prevDb); setImportMsg(null); } });
   }
 
-  function exportDb() {
-    const csv = [
-      "name,cas,mw,location,density,molarity,purity",
-      ...dbRef.current.map((d) => `"${d.name}","${d.cas || ""}",${d.mw},"${d.location || ""}","${d.density || ""}","${d.molarity || ""}","${d.purity || ""}"`),
-    ].join("\n");
-    const blob = new Blob([csv], { type: "text/csv" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url; a.download = "reagent-database.csv"; a.click();
-    URL.revokeObjectURL(url);
-    showToast(`已匯出 ${dbRef.current.length} 筆試劑為 CSV`);
-    return true;
+  async function exportDb() {
+    try {
+      const ok = await saveTextFile("reagent-database.csv", rowsToCsv(dbRef.current), "text/csv");
+      if (ok) showToast(`已匯出 ${dbRef.current.length} 筆試劑為 CSV`);
+      return ok;
+    } catch (e) {
+      showToast("匯出失敗，請再試一次", "error");
+      return false;
+    }
+  }
+
+  // ---------- 備份／還原 ----------
+  // 備份檔包含範本、自動紀錄、樣品化合物和整份試劑資料庫。
+  // 還原是「合併」：不會刪掉手機上現有的資料。
+
+  const [pendingRestore, setPendingRestore] = useState(null); // 已讀取、等使用者確認的備份
+  const [lastBackupAt, setLastBackupAt] = useState(() => {
+    try { return JSON.parse(localStorage.getItem("reaction-calc:last-backup")) || null; } catch (e) { return null; }
+  });
+
+  async function exportBackup() {
+    flushAuto(); // 正在算的這筆也要進備份
+    const now = new Date();
+    const pad = (n) => String(n).padStart(2, "0");
+    const stamp = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}-${pad(now.getHours())}${pad(now.getMinutes())}`;
+    const backup = buildBackup({
+      db: dbRef.current, dbVersion: BUNDLED_DB_VERSION,
+      saved: savedRef.current, history: historyRef.current, samples: samplesRef.current,
+    });
+    try {
+      const ok = await saveTextFile(`反應計算器備份-${stamp}.json`, JSON.stringify(backup), "application/json");
+      if (!ok) return false;
+      persistKey("last-backup", backup.exportedAt);
+      setLastBackupAt(backup.exportedAt);
+      showToast("已匯出備份檔，請存到雲端或電腦");
+      return true;
+    } catch (e) {
+      showToast("備份失敗，請再試一次", "error");
+      return false;
+    }
+  }
+
+  // 試劑：同 CAS（沒有 CAS 就比對名稱）以備份為準；手機上多出來的試劑、位置，以及備份裡空白的密度／濃度／純度都保留
+  function mergeBackupDb(local, b) {
+    const base = (b.dbVersion === BUNDLED_DB_VERSION ? b.db : migrateReagentDb(b.db, defaultReagentDb)).map((d) => ({ ...d, id: d.id || uid() }));
+    const byCas = new Map(base.filter((d) => d.cas).map((d) => [nameKey(d.cas), d]));
+    const byName = indexByName(base);
+    const ids = new Set(base.map((d) => d.id));
+    const extra = [];
+    for (const l of local) {
+      const match = nameKey(l.cas) ? byCas.get(nameKey(l.cas)) : byName.get(nameKey(l.name));
+      if (!match) { extra.push(ids.has(l.id) ? { ...l, id: uid() } : l); continue; }
+      for (const f of ["density", "molarity", "purity"]) if (isBlank(match[f]) && !isBlank(l[f])) match[f] = l[f];
+      const own = new Set(locationParts(match.location).map(labelOf));
+      match.location = mergeLocations(match.location, locationParts(l.location).filter((p) => !own.has(labelOf(p))).join("、"));
+    }
+    return [...base, ...extra];
+  }
+
+  function applyRestore() {
+    const b = pendingRestore;
+    flushAuto();
+    const prev = { db: dbRef.current, saved: savedRef.current, history: historyRef.current, samples: samplesRef.current };
+    if (b.db.length > 0) setDbPersist(mergeBackupDb(prev.db, b));
+    setSaved(mergeById(prev.saved, b.saved));
+    setHistory(mergeById(prev.history, b.history).sort((x, y) => (y.savedAt || 0) - (x.savedAt || 0)).slice(0, HISTORY_LIMIT));
+    const codes = new Set(b.samples.map((s) => nameKey(s.code)));
+    setSamples([...prev.samples.filter((s) => !codes.has(nameKey(s.code))), ...b.samples]);
+    setPendingRestore(null);
+    showToast("已還原備份", "success", {
+      label: "復原", fn: () => { setDbPersist(prev.db); setSaved(prev.saved); setHistory(prev.history); setSamples(prev.samples); },
+    });
   }
 
   const [newEntry, setNewEntry] = useState(EMPTY_DB_ENTRY);
   function addDbEntry() {
-    const mw = parseFloat(newEntry.mw);
-    if (!newEntry.name || isNaN(mw)) {
+    const mw = toNumber(newEntry.mw, UNIT.mw);
+    if (!newEntry.name || !(mw > 0)) {
       showToast("請先填好名稱與分子量", "error");
       return false;
     }
@@ -945,8 +1197,8 @@ export default function ReactionCalculator() {
     setEditBuffer({ name: d.name, cas: s(d.cas), mw: s(d.mw), location: s(d.location), density: s(d.density), molarity: s(d.molarity), purity: s(d.purity) });
   }
   function saveEditDbEntry(id) {
-    const mw = parseFloat(editBuffer.mw);
-    if (!editBuffer.name.trim() || isNaN(mw)) {
+    const mw = toNumber(editBuffer.mw, UNIT.mw);
+    if (!editBuffer.name.trim() || !(mw > 0)) {
       showToast("請填好名稱與分子量", "error");
       return;
     }
@@ -959,7 +1211,23 @@ export default function ReactionCalculator() {
     showToast(`已更新「${name}」`);
   }
 
-  const filteredDb = useMemo(() => filterReagents(db, dbFilter, ["location"]), [db, dbFilter]);
+  // 打字優先：清單晚一點點更新沒關係，輸入框不能卡
+  const deferredFilter = useDeferredValue(dbFilter);
+  const filteredDb = useMemo(() => filterReagents(db, deferredFilter, ["location"]), [db, deferredFilter]);
+  const dbListRef = useRef(null);
+  const [dbVisible, setDbVisible] = useState(DB_PAGE_SIZE);
+  useEffect(() => {
+    setDbVisible(DB_PAGE_SIZE);
+    if (dbListRef.current) dbListRef.current.scrollTop = 0;
+  }, [deferredFilter, tab]);
+
+  // 「最近使用」只記名稱和 CAS，顯示時回資料庫拿最新的分子量、密度等；資料庫裡已經沒有的就不顯示
+  const recentEntries = useMemo(() => {
+    const byCas = new Map(db.filter((d) => d.cas).map((d) => [nameKey(d.cas), d]));
+    const byName = indexByName(db);
+    const found = recentReagents.map((r) => (nameKey(r.cas) ? byCas.get(nameKey(r.cas)) : byName.get(nameKey(r.name)))).filter(Boolean);
+    return [...new Set(found)].slice(0, RECENT_LIMIT);
+  }, [db, recentReagents]);
 
   async function handleCopy(text) {
     if (!text || text === "—") return;
@@ -969,6 +1237,14 @@ export default function ReactionCalculator() {
 
   const calc = computeReaction(rows);
   const { referenceRow, multipleScaleFilled } = calc;
+  const extra = computeExtras(extras, calc.baseMmol);
+  const extraNotices = extrasWarnings(extras, extra.yieldPct);
+  const productMwNum = toNumber(extras.productMw, UNIT.mw);
+  const productRemembered = sampleCompounds.some((c) => nameKey(c.code) === nameKey(extras.productName) && Number(c.mw) === productMwNum);
+  // 分子量還是別的化合物的數值時不給記，免得記錯
+  const canRemember = !isBlank(extras.productName) && productMwNum > 0 && !extraNotices.some((w) => w.type === "stale");
+  const concBad = !isBlank(extras.conc) && isNaN(toNumber(extras.conc, UNIT.molarity));
+  const baseNote = calc.baseMmol ? `以 1 equiv = ${formatMmol(calc.baseMmol)} 計算` : "填好用量基準後就會算出來";
 
   const inputCls = "w-full border border-slate-200 rounded-lg px-2.5 py-2 text-sm focus:outline-none focus:ring-2";
   const ringStyle = { "--tw-ring-color": ACCENT };
@@ -1083,7 +1359,7 @@ export default function ReactionCalculator() {
           <div className="bg-white rounded-xl border border-slate-200 p-3">
             {!referenceRow && !multipleScaleFilled && (
               <div className="text-xs text-amber-600 flex items-center gap-1.5 bg-amber-50 rounded-lg px-3 py-2 mb-2">
-                <AlertCircle size={14} className="shrink-0" /> 在任一列的「用量」填入秤重或 mmol，那列就是換算基準
+                <AlertCircle size={14} className="shrink-0" /> 在任一列的「用量」填入 mmol、重量或體積，那列就是換算基準
               </div>
             )}
             {multipleScaleFilled && (
@@ -1101,7 +1377,7 @@ export default function ReactionCalculator() {
                 const { chips, mmolText } = resultChips(row, result, isBase);
                 const tags = rowModifierTags(row);
                 const isMore = !!moreOpen[row.id];
-                const equivHasPercent = String(row.equivInput || "").includes("%");
+                const equivHasPercent = isPercentText(row.equivInput);
                 return (
                   <SwipeToDeleteRow key={row.id} onDelete={() => removeRow(row.id)} disabled={rows.length <= 1}>
                   <div className={`rounded-lg px-1.5 py-2 ${isBase ? "bg-sky-50" : "bg-slate-50"}`}>
@@ -1109,6 +1385,7 @@ export default function ReactionCalculator() {
                       <ReagentPicker
                         db={db}
                         samples={sampleCompounds}
+                        recent={recentEntries}
                         value={row.name}
                         onSelect={(entry) => handleSelectReagent(row.id, entry)}
                         onNameChange={(v) => updateRowField(row.id, "name", v)}
@@ -1119,19 +1396,9 @@ export default function ReactionCalculator() {
                         <input type="text" inputMode="decimal" value={row.scaleValue}
                           onChange={(e) => handleScaleChange(row.id, e.target.value)}
                           placeholder="用量"
-                          className={inputCls + " pr-14"} style={ringStyle} />
-                        <button
-                          type="button"
-                          onClick={() => {
-                            const idx = SCALE_UNITS.indexOf(row.scaleUnit);
-                            updateRowField(row.id, "scaleUnit", SCALE_UNITS[(idx + 1) % SCALE_UNITS.length]);
-                          }}
-                          className="absolute right-1 top-1/2 -translate-y-1/2 text-xs font-medium px-1.5 py-1 rounded-md border border-slate-200 bg-white"
-                          style={{ color: ACCENT }}
-                          title="切換單位（mmol / mg / g）"
-                        >
-                          {row.scaleUnit}
-                        </button>
+                          className={inputCls + " pr-16"} style={ringStyle} />
+                        <UnitSelect label="用量單位" value={row.scaleUnit} options={SCALE_UNITS}
+                          onChange={(u) => updateRowField(row.id, "scaleUnit", u)} />
                       </div>
                       <SuffixInput value={row.mw} onChange={(v) => updateRowField(row.id, "mw", v)}
                         placeholder="分子量" suffix="g/mol" inputMode="decimal" />
@@ -1168,6 +1435,27 @@ export default function ReactionCalculator() {
                         </button>
                       </div>
                     </div>
+
+                    {rowWarnings(row).map((w) => (
+                      <Notice key={w.text} type={w.type} text={w.text}>
+                        {w.type === "volume" && !isMore && (
+                          <button type="button" onClick={() => setMoreOpen((m) => ({ ...m, [row.id]: true }))}
+                            className="px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">去填</button>
+                        )}
+                        {w.type === "purity" && (
+                          <button type="button" onClick={() => updateRowField(row.id, "purity", w.suggested)}
+                            className="px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">改成 {w.suggested}%</button>
+                        )}
+                        {w.type === "stale" && (
+                          <>
+                            <button type="button" onClick={() => clearStaleFields(row.id)}
+                              className="px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">清掉</button>
+                            <button type="button" onClick={() => updateRowField(row.id, "source", null)}
+                              className="px-3 py-2 rounded-lg border border-amber-300 bg-white font-medium">沿用</button>
+                          </>
+                        )}
+                      </Notice>
+                    ))}
 
                     {isMore && (
                       <div className="mt-2 p-2.5 rounded-lg bg-white border border-slate-200 space-y-3">
@@ -1264,6 +1552,79 @@ export default function ReactionCalculator() {
               <Plus size={16} /> 新增試劑
             </button>
           </div>
+
+          {/* 溶劑：由反應濃度算要加多少 */}
+          <div data-card="solvent" className="bg-white rounded-xl border border-slate-200 p-3 mt-3">
+            <div className="flex items-baseline justify-between gap-2 mb-2 px-1">
+              <span className="text-sm font-semibold text-slate-700">溶劑</span>
+              <span className="text-[11px] text-slate-500">{baseNote}</span>
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <input type="text" value={extras.solventName} onChange={(e) => updateExtra("solventName", e.target.value)}
+                placeholder="溶劑名稱（選填）" className={inputCls} style={ringStyle} />
+              <SuffixInput value={extras.conc} onChange={(v) => updateExtra("conc", v)} placeholder="反應濃度" suffix="M" inputMode="decimal" />
+            </div>
+            <div className="mt-2 px-0.5">
+              <ResultChip primary text={formatVolume(extra.solventUL)} color={VOLUME_COLOR} onCopy={() => handleCopy(formatVolume(extra.solventUL))} />
+            </div>
+            {concBad && <Notice type="error" text={`濃度「${extras.conc}」無法計算，請填像 0.1 的數字（單位 M）`} />}
+          </div>
+
+          {/* 產物：理論產量與產率 */}
+          <div data-card="product" className="bg-white rounded-xl border border-slate-200 p-3 mt-3">
+            <div className="flex items-baseline justify-between gap-2 mb-2 px-1">
+              <span className="text-sm font-semibold text-slate-700">產物與產率</span>
+              <span className="text-[11px] text-slate-500">{baseNote}</span>
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <ReagentPicker db={db} samples={sampleCompounds} value={extras.productName}
+                onSelect={selectProduct} onNameChange={(v) => { updateExtra("productName", v); setConfirmOverwriteRowId(null); }} placeholder="產物名稱/代號" />
+              <SuffixInput value={extras.productMw} onChange={(v) => updateExtra("productMw", v)} placeholder="產物分子量" suffix="g/mol" inputMode="decimal" />
+              <SuffixInput value={extras.productEquiv} onChange={(v) => updateExtra("productEquiv", v)} placeholder="當量（預設 1）" suffix="equiv" inputMode="decimal" />
+              <div className="relative">
+                <input type="text" inputMode="decimal" value={extras.actualValue} onChange={(e) => updateExtra("actualValue", e.target.value)}
+                  placeholder="實際重量" className={inputCls + " pr-14"} style={ringStyle} />
+                <UnitSelect label="產物重量單位" value={extras.actualUnit} options={["mg", "g"]} onChange={(u) => updateExtra("actualUnit", u)} />
+              </div>
+            </div>
+            <div className="flex items-center gap-x-4 gap-y-1.5 flex-wrap mt-2 px-0.5 text-xs text-slate-500">
+              <span className="flex items-center gap-1.5">理論產量
+                <ResultChip primary text={formatMass(extra.theoreticalMg)} color={ACCENT} onCopy={() => handleCopy(formatMass(extra.theoreticalMg))} />
+              </span>
+              <span className="flex items-center gap-1.5">產率
+                <ResultChip primary text={formatYield(extra.yieldPct)} color={ACCENT} onCopy={() => handleCopy(formatYield(extra.yieldPct))} />
+              </span>
+            </div>
+            <div className="flex items-center gap-2 flex-wrap mt-2.5 px-0.5 text-xs text-slate-500">
+              {productRemembered ? (
+                <span className="text-emerald-700 flex items-center gap-1 py-2"><Check size={13} /> 已記住，之後在試劑欄搜尋名稱就能帶入</span>
+              ) : confirmOverwriteRowId === "product" ? (
+                <>
+                  <span className="text-amber-700">「{extras.productName.trim()}」已經記過，要改成新的分子量嗎？</span>
+                  <button type="button" onClick={saveProduct} className="px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">覆蓋</button>
+                  <button type="button" onClick={() => setConfirmOverwriteRowId(null)} className="px-3 py-2 rounded-lg border border-slate-200 bg-white">取消</button>
+                </>
+              ) : (
+                <>
+                  <button type="button" onClick={saveProduct} disabled={!canRemember}
+                    className="px-3 py-2 rounded-lg border font-medium flex items-center gap-1.5 disabled:opacity-40" style={{ borderColor: ACCENT, color: ACCENT }}>
+                    <BookmarkPlus size={14} /> 記住這個產物
+                  </button>
+                  {!canRemember && <span>填好名稱和分子量就能記住</span>}
+                </>
+              )}
+            </div>
+            {extraNotices.map((w) => (
+              <Notice key={w.text} type={w.type} text={w.text}>
+                {w.type === "stale" && (
+                  <>
+                    <button type="button" onClick={() => updateExtra("productMw", "")} className="px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">清掉</button>
+                    <button type="button" onClick={() => updateExtra("productSource", null)} className="px-3 py-2 rounded-lg border border-amber-300 bg-white font-medium">沿用</button>
+                  </>
+                )}
+              </Notice>
+            ))}
+          </div>
         </div>
       )}
 
@@ -1275,7 +1636,8 @@ export default function ReactionCalculator() {
         ].sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
         const items = all.filter((it) =>
           (recordsFilter === "all" || it.kind === recordsFilter) &&
-          (!q || it.name.toLowerCase().includes(q) || it.rows.some((r) => String(r.name || "").toLowerCase().includes(q)))
+          (!q || it.name.toLowerCase().includes(q) || it.rows.some((r) => String(r.name || "").toLowerCase().includes(q)) ||
+            String(it.extras?.productName || "").toLowerCase().includes(q))
         );
         const filters = [
           ["all", "全部", all.length],
@@ -1360,7 +1722,7 @@ export default function ReactionCalculator() {
                       </div>
                       <div className="divide-y divide-slate-50">
                         {it.rows.map((r, i) => {
-                          const p = parseFloat(r.purity);
+                          const p = toNumber(r.purity, UNIT.purity);
                           const purityText = !isNaN(p) && p > 0 && p < 100 && r.liquidMode !== "molarity" ? ` · ${p}%` : "";
                           return (
                             <div key={r.id || i} className="grid gap-2 items-center py-1.5 px-1 text-sm" style={{ gridTemplateColumns: "minmax(0,1.6fr) minmax(0,0.8fr) minmax(0,1.6fr)" }}>
@@ -1369,13 +1731,15 @@ export default function ReactionCalculator() {
                               <div className="text-slate-500 leading-snug">
                                 {hasScale(r) ? (
                                   <span style={{ color: ACCENT }}>{r.scaleValue} {r.scaleUnit || "mmol"}</span>
-                                ) : (r.equivInput ? `${r.equivInput}${String(r.equivInput).includes("%") ? "" : " equiv"}` : "—")}
+                                ) : (r.equivInput ? `${r.equivInput}${isPercentText(r.equivInput) ? "" : " equiv"}` : "—")}
                                 {purityText}
                               </div>
                             </div>
                           );
                         })}
                       </div>
+
+                      <RecordExtras entry={it} onActualChange={it.kind === "history" ? (patch) => updateHistoryActual(it.id, patch) : null} />
 
                       <div className="flex items-center gap-2 mt-3 pt-3 border-t border-slate-100 flex-wrap">
                         <button onClick={() => loadEntry(it, it.kind)}
@@ -1425,8 +1789,8 @@ export default function ReactionCalculator() {
                 <div className="text-[11px] text-slate-400 mb-1.5 px-1">
                   共 {filteredDb.length} 筆 · 點一列可編輯，向左滑動可刪除
                 </div>
-                <div className="space-y-1 max-h-[55vh] overflow-y-auto">
-                  {filteredDb.map((d) => {
+                <div ref={dbListRef} className="space-y-1 max-h-[55vh] overflow-y-auto">
+                  {filteredDb.slice(0, dbVisible).map((d) => {
                     const isEditing = editingDbId === d.id;
                     return (
                       <SwipeToDeleteRow key={d.id} onDelete={() => deleteDbEntry(d.id)} disabled={isEditing}>
@@ -1435,7 +1799,7 @@ export default function ReactionCalculator() {
                             <DbEntryFields value={editBuffer} onChange={setEditBuffer} inputCls={inputCls + " text-sm bg-white"} ringStyle={ringStyle} />
                             <div className="flex gap-2 mt-1.5">
                               <button onClick={() => saveEditDbEntry(d.id)}
-                                disabled={!editBuffer.name.trim() || isNaN(parseFloat(editBuffer.mw))}
+                                disabled={!editBuffer.name.trim() || !(toNumber(editBuffer.mw, UNIT.mw) > 0)}
                                 className="flex-1 text-xs py-2 rounded-lg text-white disabled:opacity-30 flex items-center justify-center gap-1"
                                 style={{ backgroundColor: ACCENT }}>
                                 <Check size={13} /> 儲存
@@ -1461,6 +1825,10 @@ export default function ReactionCalculator() {
                       </SwipeToDeleteRow>
                     );
                   })}
+                  {filteredDb.length > dbVisible && (
+                    <LoadMore key={dbVisible} rootRef={dbListRef} onMore={() => setDbVisible((n) => n + DB_PAGE_SIZE)}
+                      label={`還有 ${filteredDb.length - dbVisible} 筆，點這裡繼續顯示`} />
+                  )}
                 </div>
               </>
             )}
@@ -1488,7 +1856,7 @@ export default function ReactionCalculator() {
                           </div>
                           <div className="flex gap-2">
                             <button onClick={() => saveEditSample(s.code)}
-                              disabled={!sampleEditBuffer.name.trim() || isNaN(parseFloat(sampleEditBuffer.mw))}
+                              disabled={!sampleEditBuffer.name.trim() || !(toNumber(sampleEditBuffer.mw, UNIT.mw) > 0)}
                               className="flex-1 text-xs py-2 rounded-lg text-white disabled:opacity-30 flex items-center justify-center gap-1"
                               style={{ backgroundColor: ACCENT }}>
                               <Check size={13} /> 儲存
@@ -1526,7 +1894,7 @@ export default function ReactionCalculator() {
 
           <Collapsible title="藥冊匯入／匯出" icon={<Upload size={15} />} open={dbPanel === "import"} onToggle={() => setDbPanel((p) => (p === "import" ? null : "import"))}>
             <div className="flex gap-2 flex-wrap">
-              <button onClick={handleImportClick} className="text-sm px-3 py-2 rounded-lg text-white flex items-center gap-1.5" style={{ backgroundColor: ACCENT }}>
+              <button onClick={() => pickFile("import")} className="text-sm px-3 py-2 rounded-lg text-white flex items-center gap-1.5" style={{ backgroundColor: ACCENT }}>
                 <Upload size={14} /> 匯入 CSV / JSON
               </button>
               <ActionButton onAction={exportDb} doneLabel="已匯出"
@@ -1537,10 +1905,40 @@ export default function ReactionCalculator() {
             <div className="text-xs text-slate-400 mt-2 leading-relaxed">
               CSV 欄位需含 name（名稱）、mw（分子量），可另外加 cas、location（位置）、purity（純度 %）、density（密度 g/mL）、molarity（濃度 M）。CAS 相符會覆蓋更新，沒有 CAS 則用名稱比對；匯入檔沒填的純度／密度／濃度會保留原有的值。
             </div>
-            {importMsg && (
+            {importMsg && dbPanel === "import" && (
               <div className={`mt-2 text-xs px-3 py-2 rounded-lg flex items-center gap-1.5 ${importMsg.type === "success" ? "bg-emerald-50 text-emerald-700" : "bg-red-50 text-red-600"}`}>
                 {importMsg.type === "success" ? <Check size={14} /> : <AlertCircle size={14} />}
                 {importMsg.text}
+              </div>
+            )}
+          </Collapsible>
+
+          <Collapsible title="備份／還原" icon={<ShieldCheck size={15} />} open={dbPanel === "backup"} onToggle={() => setDbPanel((p) => (p === "backup" ? null : "backup"))}>
+            <div className="flex gap-2 flex-wrap">
+              <ActionButton onAction={exportBackup} doneLabel="已備份"
+                className="text-sm px-3 py-2.5 rounded-lg text-white flex items-center gap-1.5" style={{ backgroundColor: ACCENT }}>
+                <Download size={14} /> 備份全部資料
+              </ActionButton>
+              <button onClick={() => pickFile("restore")}
+                className="text-sm px-3 py-2.5 rounded-lg border border-slate-200 text-slate-600 flex items-center gap-1.5">
+                <Upload size={14} /> 從備份檔還原
+              </button>
+            </div>
+            <div className="text-xs text-slate-500 mt-2 leading-relaxed">
+              {lastBackupAt ? `上次備份：${formatTimestampLabel(lastBackupAt)}。` : "還沒有備份過。"}
+              資料只存在這支手機裡，換手機、移除 App 或清除瀏覽資料前請先備份。包含範本、自動紀錄、樣品化合物和試劑資料庫。
+            </div>
+            {pendingRestore && (
+              <div className="mt-2 rounded-lg bg-amber-50 px-3 py-2.5 text-xs text-amber-900 leading-relaxed">
+                <div className="font-medium">
+                  {pendingRestore.exportedAt ? `${formatTimestampLabel(pendingRestore.exportedAt)} 的備份` : "備份檔"}：
+                  範本 {pendingRestore.saved.length}、自動紀錄 {pendingRestore.history.length}、樣品 {pendingRestore.samples.length}、試劑 {pendingRestore.db.length}
+                </div>
+                <div>會合併到目前的資料，不會刪掉現有的東西。兩邊都有時，範本和紀錄留較新的，試劑和樣品以備份為準。</div>
+                <div className="flex gap-2 mt-2">
+                  <button onClick={applyRestore} className="text-sm px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">確定還原</button>
+                  <button onClick={() => setPendingRestore(null)} className="text-sm px-3 py-2 rounded-lg border border-amber-300 bg-white">取消</button>
+                </div>
               </div>
             )}
           </Collapsible>
@@ -1652,6 +2050,79 @@ function DbEntryFields({ value, onChange, inputCls, ringStyle }) {
       <input type="text" inputMode="decimal" value={value.density} onChange={set("density")} placeholder="密度 g/mL（選填）" className={inputCls} style={ringStyle} />
       <input type="text" inputMode="decimal" value={value.molarity} onChange={set("molarity")} placeholder="濃度 M（選填）" className={inputCls} style={ringStyle} />
       <input type="text" value={value.location} onChange={set("location")} placeholder="位置（選填，如 2025YJC-A1-1）" className={inputCls + " col-span-2"} style={ringStyle} />
+    </div>
+  );
+}
+
+// ---------- 紀錄頁展開後的溶劑、產物與產率 ----------
+
+function RecordExtras({ entry, onActualChange }) {
+  const x = normalizeExtras(entry.extras);
+  const r = computeExtras(x, computeReaction(entry.rows).baseMmol);
+  const hasSolvent = !isBlank(x.conc) || !isBlank(x.solventName);
+  const hasProduct = !isBlank(x.productMw) || !isBlank(x.productName);
+  if (!hasSolvent && !hasProduct) return null;
+  return (
+    <div className="mt-2 pt-2 px-1 border-t border-slate-100 text-sm text-slate-600 space-y-1.5">
+      {hasSolvent && (
+        <div>溶劑：{x.solventName || "—"}{isBlank(x.conc) ? "" : ` · ${x.conc} M`}{r.solventUL ? ` · ${formatVolume(r.solventUL)}` : ""}</div>
+      )}
+      {hasProduct && (
+        <div>產物：{x.productName || "—"}{r.theoreticalMg ? ` · 理論 ${formatMass(r.theoreticalMg)}` : ""}{r.yieldPct ? ` · 產率 ${formatYield(r.yieldPct)}` : ""}</div>
+      )}
+      {onActualChange && r.theoreticalMg && (
+        <div className="flex items-center gap-2">
+          <span className="text-xs text-slate-500 shrink-0">實際重量</span>
+          <div className="relative w-36">
+            <input type="text" inputMode="decimal" aria-label="補填實際重量" value={x.actualValue}
+              onChange={(e) => onActualChange({ actualValue: e.target.value })} placeholder="純化後補填"
+              className="w-full border border-slate-200 rounded-lg pl-2.5 pr-14 py-2 text-sm focus:outline-none focus:ring-2" style={{ "--tw-ring-color": ACCENT }} />
+            <UnitSelect label="補填重量單位" value={x.actualUnit} options={["mg", "g"]} onChange={(u) => onActualChange({ actualUnit: u })} />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---------- 長清單：快捲到底時自動接著顯示，也可以用點的 ----------
+
+function LoadMore({ rootRef, onMore, label }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) onMore(); },
+      { root: rootRef.current, rootMargin: "600px" });
+    io.observe(ref.current);
+    return () => io.disconnect();
+  }, []);
+  return <button ref={ref} type="button" onClick={onMore} className="w-full py-3 text-xs text-slate-500">{label}</button>;
+}
+
+// ---------- 單位選單：透明的原生選單蓋在標籤上，手機會跳出系統的選擇器 ----------
+
+function UnitSelect({ value, options, onChange, label }) {
+  return (
+    <div className="absolute right-1 inset-y-1 flex items-center">
+      <span className="text-xs font-medium pl-1.5 pr-0.5 py-1 rounded-md border border-slate-200 bg-white flex items-center pointer-events-none" style={{ color: ACCENT }}>
+        {value}<ChevronDown size={11} className="opacity-60" />
+      </span>
+      <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}
+        className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" style={{ fontSize: 16 }}>
+        {options.map((u) => <option key={u} value={u}>{u}</option>)}
+      </select>
+    </div>
+  );
+}
+
+// ---------- 提醒條 ----------
+
+function Notice({ type, text, children }) {
+  return (
+    <div role="alert" className={`mt-2 rounded-lg px-2.5 py-2 text-xs flex items-center gap-2 flex-wrap ${type === "error" ? "bg-red-50 text-red-700" : "bg-amber-50 text-amber-800"}`}>
+      <AlertCircle size={14} className="shrink-0" />
+      <span className="flex-1 min-w-[150px] leading-snug">{text}</span>
+      {children}
     </div>
   );
 }
@@ -1768,7 +2239,7 @@ function SwipeToDeleteRow({ onDelete, disabled, children }) {
 
 // ---------- reagent picker with autocomplete ----------
 
-function ReagentPicker({ db, samples = [], value, onSelect, onNameChange, placeholder }) {
+function ReagentPicker({ db, samples = [], recent = [], value, onSelect, onNameChange, placeholder }) {
   const [open, setOpen] = useState(false);
   const [anchor, setAnchor] = useState(null);
   const inputRef = useRef(null);
@@ -1778,13 +2249,27 @@ function ReagentPicker({ db, samples = [], value, onSelect, onNameChange, placeh
     function reposition() {
       if (inputRef.current) {
         const r = inputRef.current.getBoundingClientRect();
-        setAnchor({ top: r.bottom + 4, left: r.left, width: r.width });
+        // visualViewport 是扣掉手機鍵盤後真正看得到的範圍；下面放不下就往上開
+        const vv = window.visualViewport;
+        const viewTop = vv ? vv.offsetTop : 0;
+        const below = viewTop + (vv ? vv.height : window.innerHeight) - r.bottom - 12;
+        const above = r.top - viewTop - 12;
+        const up = below < 220 && above > below;
+        setAnchor({
+          top: up ? r.top - 4 : r.bottom + 4, left: r.left, width: r.width,
+          transform: up ? "translateY(-100%)" : undefined,
+          maxHeight: Math.max(120, Math.min(270, up ? above : below)),
+        });
       }
     }
     reposition();
     window.addEventListener("scroll", reposition, true);
     window.addEventListener("resize", reposition);
+    window.visualViewport?.addEventListener("resize", reposition);
+    window.visualViewport?.addEventListener("scroll", reposition);
     return () => {
+      window.visualViewport?.removeEventListener("resize", reposition);
+      window.visualViewport?.removeEventListener("scroll", reposition);
       window.removeEventListener("scroll", reposition, true);
       window.removeEventListener("resize", reposition);
     };
@@ -1792,15 +2277,14 @@ function ReagentPicker({ db, samples = [], value, onSelect, onNameChange, placeh
 
   const options = useMemo(() => {
     const q = value.trim().toLowerCase();
-    const dbMatches = filterReagents(db, value)
-      .slice(0, 15)
-      .map((d) => ({ ...d }));
+    const dbMatches = q ? filterReagents(db, value).slice(0, 15) : recent;
     const sampleMatches = samples
       .filter((s) => !q || s.code.toLowerCase().includes(q) || s.name.toLowerCase().includes(q))
       .slice(0, 6)
       .map((s) => ({ id: `sample-${s.code}`, name: s.code === s.name ? s.code : `${s.code} — ${s.name}`, mw: s.mw, cas: "" }));
     return [...sampleMatches, ...dbMatches];
-  }, [db, samples, value]);
+  }, [db, samples, recent, value]);
+  const firstRecent = value.trim() ? null : recent[0];
 
   return (
     <div className="relative">
@@ -1816,21 +2300,24 @@ function ReagentPicker({ db, samples = [], value, onSelect, onNameChange, placeh
           <div className="fixed inset-0 z-30" onClick={() => setOpen(false)} />
           <div
             className="fixed z-40 bg-white border border-slate-300 rounded-lg shadow-lg overflow-y-auto"
-            style={{ top: anchor.top, left: anchor.left, width: anchor.width, maxHeight: "270px", WebkitOverflowScrolling: "touch" }}
+            style={{ ...anchor, WebkitOverflowScrolling: "touch" }}
             onTouchStart={(e) => e.stopPropagation()}
             onTouchMove={(e) => e.stopPropagation()}
             onTouchEnd={(e) => e.stopPropagation()}
           >
             {options.length === 0 ? (
-              <div className="text-xs text-slate-400 text-center py-4 px-2">沒有符合的試劑，可直接輸入自訂名稱</div>
+              <div className="text-xs text-slate-400 text-center py-4 px-2">{value.trim() ? "沒有符合的試劑，可直接輸入自訂名稱" : "輸入名稱、化學式或 CAS 搜尋"}</div>
             ) : (
               options.map((o) => (
-                <button key={o.id}
+                <React.Fragment key={o.id}>
+                {o === firstRecent && <div className="text-[11px] text-slate-500 px-3 pt-2 pb-1">最近使用</div>}
+                <button
                   onMouseDown={() => { onSelect(o); setOpen(false); }}
                   className="w-full text-left px-3 py-2 hover:bg-slate-50 flex flex-col gap-0.5 border-b border-slate-50 last:border-b-0">
                   <span className="text-sm text-slate-700 leading-snug whitespace-normal break-words">{o.name}</span>
                   <span className="text-xs text-slate-400">MW {o.mw}{o.purity ? ` · ${o.purity}%` : ""}{o.cas ? ` · CAS ${o.cas}` : ""}</span>
                 </button>
+                </React.Fragment>
               ))
             )}
           </div>

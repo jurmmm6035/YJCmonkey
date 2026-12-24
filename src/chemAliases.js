@@ -319,26 +319,58 @@ export function reagentMatchesQuery(entry, rawQuery, extraFields = []) {
   return false;
 }
 
+const isWordChar = (ch) => ch !== undefined && /[a-z0-9]/.test(ch);
+
+// 名稱結尾的純度（"triethylamine, 99%"）不影響「是不是同一個東西」
+const stripGrade = (name) => name.replace(/[\s,]+\(?[≥>]?\s*\d+(\.\d+)?\s*%.*$/, "").trim();
+
 /**
- * 批次過濾一整份試劑清單。只展開一次化學式/縮寫關鍵字（O(對照表筆數)），
- * 而不是每一筆試劑都重新展開一次，避免資料庫筆數一多就明顯卡頓。
+ * 相關程度分數，越小越前面；null 代表不符合。
+ * 完全符合 → 縮寫完全符合 → 名稱開頭 → 單字開頭 → 縮寫打到一半 → 名稱中間 → CAS／位置
+ */
+function matchScore(entry, q, aliases, extraFields) {
+  const name = String(entry?.name || "").toLowerCase();
+  const cas = String(entry?.cas || "").toLowerCase();
+  const base = stripGrade(name);
+  if (name === q || base === q || cas === q) return 0;
+  let best = Infinity;
+  const hit = (score) => { if (score < best) best = score; };
+  for (const { keyword, rank } of aliases) {
+    if (!name.includes(keyword)) continue;
+    if (rank === "exact") hit(base === keyword ? 1 : name.startsWith(keyword) ? 2 : 5);
+    else if (rank === "prefix") hit(base === keyword ? 7 : 8);
+    else hit(10);
+  }
+  const at = name.indexOf(q);
+  if (at === 0) hit(isWordChar(name[q.length]) ? 4 : 3);
+  else if (at > 0) hit(isWordChar(name[at - 1]) ? 9 : 6);
+  if (cas.includes(q) || extraFields.some((f) => String(entry?.[f] || "").toLowerCase().includes(q))) hit(11);
+  return best === Infinity ? null : best;
+}
+
+/**
+ * 搜尋整份試劑清單，並依相關程度排序（同分時名稱短的在前）。
+ * 化學式/縮寫關鍵字只展開一次再重複使用，避免資料庫筆數一多就卡頓。
  */
 export function filterReagents(list, rawQuery, extraFields = []) {
-  const q = String(rawQuery || "").trim().toLowerCase();
+  const q = String(rawQuery || "").normalize("NFKC").trim().toLowerCase();
   if (!q) return list;
 
-  const aliasKeywords = expandChemAliasKeywords(q);
+  const aliases = [];
+  if (q.length >= MIN_PREFIX_LEN) {
+    for (const { abbr, keywords } of CHEM_ALIASES) {
+      const a = abbr.toLowerCase();
+      const rank = a === q ? "exact" : a.startsWith(q) ? "prefix" : q.startsWith(a) ? "loose" : null;
+      if (rank) keywords.forEach((keyword) => aliases.push({ keyword, rank }));
+    }
+  }
 
-  return list.filter((entry) => {
-    const name = String(entry?.name || "").toLowerCase();
-    if (name.includes(q)) return true;
-    if (String(entry?.cas || "").toLowerCase().includes(q)) return true;
-    for (const field of extraFields) {
-      if (String(entry?.[field] || "").toLowerCase().includes(q)) return true;
-    }
-    for (const keyword of aliasKeywords) {
-      if (name.includes(keyword)) return true;
-    }
-    return false;
+  const hits = [];
+  list.forEach((entry, i) => {
+    const score = matchScore(entry, q, aliases, extraFields);
+    if (score !== null) hits.push({ entry, score, i, len: String(entry.name || "").length });
   });
+  // 只靠 CAS／位置符合的維持原本順序，查某個櫃位時才會照藥冊排
+  hits.sort((x, y) => x.score - y.score || (x.score === 11 ? 0 : x.len - y.len) || x.i - y.i);
+  return hits.map((h) => h.entry);
 }
