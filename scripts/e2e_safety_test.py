@@ -251,7 +251,7 @@ with sync_playwright() as p:
     if GROUP == "search":
         page = fresh(browser.new_context(**phone))
         names = page.locator('input[placeholder="名稱/代號/CAS"]')
-        options = page.locator("div.fixed.z-40 button")
+        options = page.locator("div[data-menu=reagent] button")
         body = lambda: page.inner_text("body")
 
         def first(q):
@@ -264,6 +264,37 @@ with sync_playwright() as p:
                         ("THF", "tetrahydrofuran"), ("PPh3", "triphenylphosphine"), ("KI", "potassium iodide"), ("lithium", "lithium"), ("7646-69-7", "sodium hydride")]:
             got = first(q)
             check(f"打 {q} 第一筆是 {want}", got.lower() == want, got)
+
+        # 選單要黏著輸入框、不被試劑列裁掉（iPhone 放大或捲動時曾經跑掉）
+        GAP = """() => { const m = document.querySelector('[data-menu=reagent]'), r = m.getBoundingClientRect(),
+            i = m.parentElement.querySelector('input').getBoundingClientRect(), hit = document.elementFromPoint(r.left + 20, r.bottom - 8);
+            return [Math.round(r.top >= i.bottom ? r.top - i.bottom : i.top - r.bottom), Math.round(r.left - i.left), Math.round(r.width - i.width), Math.round(r.height), m.contains(hit)]; }"""
+        page.mouse.click(5, 5)
+        names.nth(1).fill("benz"); page.wait_for_timeout(150)
+        before = page.evaluate(GAP)
+        check("選單接在輸入框正下方、沒有被裁掉", before[:3] == [4, 0, 0] and before[3] > 200 and before[4], before)
+        page.evaluate("document.querySelector('[data-scroll-area]').scrollTop = 60"); page.wait_for_timeout(100)
+        check("捲動後選單還是跟著輸入框", page.evaluate(GAP)[:3] == [4, 0, 0], page.evaluate(GAP))
+        page.evaluate("document.querySelector('[data-scroll-area]').scrollTop = 0")
+        cdp = page.context.new_cdp_session(page)
+        cdp.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 1.4}); page.wait_for_timeout(200)
+        scale = page.evaluate("visualViewport.scale")
+        check("畫面放大後選單還是跟著輸入框", scale > 1.3 and page.evaluate(GAP)[:3] == [4, 0, 0], [scale, page.evaluate(GAP)])
+        cdp.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 1}); page.wait_for_timeout(100)
+        names.nth(1).fill(""); page.mouse.click(5, 5)
+
+        # 小於 16px 的輸入框會讓 iPhone 自動放大畫面
+        SMALL = "() => [...document.querySelectorAll('input:not([type=file]), select, textarea')].filter((e) => parseFloat(getComputedStyle(e).fontSize) < 16).map((e) => e.placeholder || e.ariaLabel)"
+        page.locator("button:has-text('純度・液體')").first.click()
+        small = page.evaluate(SMALL)
+        page.locator("button:has-text('純度・液體')").first.click()
+        for name in ("紀錄", "資料庫"):
+            tab(page, name)
+            if name == "資料庫":
+                panel(page, "手動新增試劑")
+            small += page.evaluate(SMALL)
+        check("所有輸入框至少 16px（iPhone 不會自動放大）", small == [], small)
+        tab(page, "計算")
 
         # 最近使用
         for q in ["aniline", "NaH"]:
@@ -362,9 +393,9 @@ with sync_playwright() as p:
         pname = product.locator('input[placeholder="產物名稱/代號"]')
         page.evaluate("document.querySelector('.flex-1.overflow-y-auto').scrollTop = 9999")
         pname.fill("benz"); page.wait_for_timeout(200)
-        drop, field = page.locator("div.fixed.z-40").bounding_box(), pname.bounding_box()
+        drop, field = page.locator("div[data-menu=reagent]").bounding_box(), pname.bounding_box()
         check("頁面底部的搜尋清單往上開、不會超出畫面", drop["y"] >= 0 and drop["height"] > 150 and drop["y"] + drop["height"] <= field["y"], [drop, field])
-        page.locator("div.fixed.z-40 button").first.dispatch_event("mousedown")
+        page.locator("div[data-menu=reagent] button").first.dispatch_event("mousedown")
         check("產物可以從清單帶入分子量", product.locator('input[placeholder="產物分子量"]').input_value() != "")
         pname.fill("Product P"); page.mouse.click(5, 5)
         check("產物改名後提醒分子量還是舊的", "分子量還是「" in product.inner_text(), product.inner_text())
@@ -401,7 +432,7 @@ with sync_playwright() as p:
         page.locator("button:has-text('新的計算')").click()
         check("新的計算會清掉溶劑與產物", conc.input_value() == "" and pname.input_value() == "")
         names.nth(0).fill("Product P"); page.wait_for_timeout(150)
-        page.locator("div.fixed.z-40 button").first.dispatch_event("mousedown"); page.wait_for_timeout(100)
+        page.locator("div[data-menu=reagent] button").first.dispatch_event("mousedown"); page.wait_for_timeout(100)
         check("下一個反應可以搜尋記住的產物當原料", mws.nth(0).input_value() == "300", mws.nth(0).input_value())
         tab(page, "紀錄")
         page.locator("button:has-text('自動紀錄 1')").click()

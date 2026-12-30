@@ -53,7 +53,7 @@ src/
 scripts/
   update_reagent_db.py       用新藥冊 xlsx 更新 default-reagent-db.json
   e2e_test.py                Playwright 端對端測試（22 項）
-  e2e_safety_test.py         輸入防呆、匯入匯出、備份、搜尋、體積基準、溶劑與產率測試（88 項）
+  e2e_safety_test.py         輸入防呆、匯入匯出、備份、搜尋、體積基準、溶劑與產率、選單位置測試（92 項）
 vite.config.js               base 由 VITE_BASE_PATH 決定（Actions 會設成 /YJCmonkey/）
 capacitor.config.json        appId com.yjclab.reactioncalculator
 ```
@@ -106,6 +106,7 @@ capacitor.config.json        appId com.yjclab.reactioncalculator
 ## 介面行為（使用者確認過的設計）
 
 - **單一儲存鍵**：名稱跟目前載入的範本相同就「更新」，改了名稱就另存新範本，撞到別的同名範本會先問要不要覆蓋
+- **輸入框字級**：所有輸入框都用 `text-base`（16px），再小 iPhone 的 Safari 會自動放大畫面。試劑選單用 absolute 接在輸入框上下，不要改回 fixed（放大或捲動時會跑位）
 - **自動記錄**：有用量基準 + 至少兩個有名字的試劑時，停止輸入 1.5 秒自動記錄；App 切到背景時立即記錄。同一次計算只更新同一筆紀錄。⋯ 選單的「固定這筆紀錄」會讓之後的修改另開新的一筆
 - **回上一步**：名稱旁的 ↶ 按鈕；同一個欄位連續打字只算一步。刪除、清除、載入、切換基準之後，toast 也有「復原」
 - 結果數字點一下複製；輸入框內有單位後綴（g/mol、equiv）

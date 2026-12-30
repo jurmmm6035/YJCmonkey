@@ -1246,7 +1246,8 @@ export default function ReactionCalculator() {
   const concBad = !isBlank(extras.conc) && isNaN(toNumber(extras.conc, UNIT.molarity));
   const baseNote = calc.baseMmol ? `以 1 equiv = ${formatMmol(calc.baseMmol)} 計算` : "填好用量基準後就會算出來";
 
-  const inputCls = "w-full border border-slate-200 rounded-lg px-2.5 py-2 text-sm focus:outline-none focus:ring-2";
+  // iPhone 的 Safari 遇到小於 16px 的輸入框會自動放大畫面，所以輸入框一律用 text-base
+  const inputCls = "w-full border border-slate-200 rounded-lg px-2.5 py-2 text-base placeholder:text-sm focus:outline-none focus:ring-2";
   const ringStyle = { "--tw-ring-color": ACCENT };
 
   // ---------- render ----------
@@ -1268,7 +1269,7 @@ export default function ReactionCalculator() {
         </div>
 
         {/* scrollable content */}
-        <div className="flex-1 overflow-y-auto pb-20">
+        <div data-scroll-area className="flex-1 overflow-y-auto pb-20">
 
         {tab === "calc" && (
         <div className="px-4 py-4">
@@ -1281,7 +1282,7 @@ export default function ReactionCalculator() {
                 value={reactionNameInput}
                 onChange={(e) => handleNameChange(e.target.value)}
                 placeholder="反應名稱（選填）"
-                className="border border-slate-200 rounded-lg px-3 h-10 text-sm flex-1 min-w-0 focus:outline-none focus:ring-2"
+                className="border border-slate-200 rounded-lg px-3 h-10 text-base placeholder:text-sm flex-1 min-w-0 focus:outline-none focus:ring-2"
                 style={ringStyle}
               />
               <button
@@ -1516,7 +1517,7 @@ export default function ReactionCalculator() {
                             <input type="text" value={row.sampleCode}
                               onChange={(e) => { updateRowField(row.id, "sampleCode", e.target.value); setConfirmOverwriteRowId(null); }}
                               placeholder={row.name ? `代號（預設 ${row.name}）` : "樣品代號"}
-                              className="border border-slate-200 rounded-lg px-2 py-1.5 text-xs flex-1 min-w-[110px] focus:outline-none focus:ring-2" style={ringStyle} />
+                              className="border border-slate-200 rounded-lg px-2 py-1.5 text-base placeholder:text-sm flex-1 min-w-[110px] focus:outline-none focus:ring-2" style={ringStyle} />
                             {confirmOverwriteRowId === row.id ? (
                               <>
                                 <span className="text-xs text-amber-600">代號已存在，覆蓋？</span>
@@ -1650,7 +1651,7 @@ export default function ReactionCalculator() {
               <div className="flex items-center gap-2">
                 <Search size={14} className="text-slate-300 shrink-0" />
                 <input type="text" value={recordsSearch} onChange={(e) => setRecordsSearch(e.target.value)}
-                  placeholder="搜尋反應名稱或試劑" className="flex-1 text-sm focus:outline-none min-w-0" />
+                  placeholder="搜尋反應名稱或試劑" className="flex-1 text-base placeholder:text-sm focus:outline-none min-w-0" />
               </div>
               <div className="flex items-center gap-1.5 flex-wrap">
                 {filters.map(([key, label, count]) => {
@@ -1773,7 +1774,7 @@ export default function ReactionCalculator() {
             <div className="flex items-center gap-2 mb-2 border border-slate-200 rounded-lg px-2.5 h-10">
               <Search size={15} className="text-slate-400 shrink-0" />
               <input type="text" value={dbFilter} onChange={(e) => setDbFilter(e.target.value)}
-                placeholder="搜尋名稱、化學式、CAS 或位置" className="flex-1 text-sm focus:outline-none min-w-0" />
+                placeholder="搜尋名稱、化學式、CAS 或位置" className="flex-1 text-base placeholder:text-sm focus:outline-none min-w-0" />
               {dbFilter && (
                 <button onClick={() => setDbFilter("")} className="text-slate-400" aria-label="清除搜尋"><X size={15} /></button>
               )}
@@ -1796,7 +1797,7 @@ export default function ReactionCalculator() {
                       <SwipeToDeleteRow key={d.id} onDelete={() => deleteDbEntry(d.id)} disabled={isEditing}>
                         {isEditing ? (
                           <div className="bg-sky-50 rounded-lg p-2.5">
-                            <DbEntryFields value={editBuffer} onChange={setEditBuffer} inputCls={inputCls + " text-sm bg-white"} ringStyle={ringStyle} />
+                            <DbEntryFields value={editBuffer} onChange={setEditBuffer} inputCls={inputCls + " bg-white"} ringStyle={ringStyle} />
                             <div className="flex gap-2 mt-1.5">
                               <button onClick={() => saveEditDbEntry(d.id)}
                                 disabled={!editBuffer.name.trim() || !(toNumber(editBuffer.mw, UNIT.mw) > 0)}
@@ -1849,10 +1850,10 @@ export default function ReactionCalculator() {
                           <div className="grid grid-cols-2 gap-1.5 mb-1.5">
                             <input type="text" value={sampleEditBuffer.name}
                               onChange={(e) => setSampleEditBuffer((b) => ({ ...b, name: e.target.value }))}
-                              placeholder="名稱" className={inputCls + " text-sm bg-white"} style={ringStyle} />
+                              placeholder="名稱" className={inputCls + " bg-white"} style={ringStyle} />
                             <input type="text" inputMode="decimal" value={sampleEditBuffer.mw}
                               onChange={(e) => setSampleEditBuffer((b) => ({ ...b, mw: e.target.value }))}
-                              placeholder="MW" className={inputCls + " text-sm bg-white"} style={ringStyle} />
+                              placeholder="MW" className={inputCls + " bg-white"} style={ringStyle} />
                           </div>
                           <div className="flex gap-2">
                             <button onClick={() => saveEditSample(s.code)}
@@ -1976,7 +1977,7 @@ export default function ReactionCalculator() {
         <style>{`@keyframes toastIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }`}</style>
 
         {/* bottom nav */}
-        <div className="absolute bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex items-stretch px-1 pt-1.5 shrink-0" style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}>
+        <div data-bottom-nav className="absolute bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex items-stretch px-1 pt-1.5 shrink-0" style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}>
           {[
             ["calc", "計算", Calculator],
             ["records", "紀錄", History],
@@ -2007,7 +2008,7 @@ function SuffixInput({ value, onChange, placeholder, suffix, inputMode, compact,
         disabled={disabled}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className={`w-full border border-slate-200 rounded-lg pl-2.5 ${compact ? "py-1.5" : "py-2"} ${suffix ? "pr-12" : "pr-2.5"} text-sm focus:outline-none focus:ring-2 disabled:bg-slate-50 disabled:text-slate-300`}
+        className={`w-full border border-slate-200 rounded-lg pl-2.5 ${compact ? "py-1.5" : "py-2"} ${suffix ? "pr-12" : "pr-2.5"} text-base placeholder:text-sm focus:outline-none focus:ring-2 disabled:bg-slate-50 disabled:text-slate-300`}
         style={{ "--tw-ring-color": ACCENT }}
       />
       {suffix && (
@@ -2076,7 +2077,7 @@ function RecordExtras({ entry, onActualChange }) {
           <div className="relative w-36">
             <input type="text" inputMode="decimal" aria-label="補填實際重量" value={x.actualValue}
               onChange={(e) => onActualChange({ actualValue: e.target.value })} placeholder="純化後補填"
-              className="w-full border border-slate-200 rounded-lg pl-2.5 pr-14 py-2 text-sm focus:outline-none focus:ring-2" style={{ "--tw-ring-color": ACCENT }} />
+              className="w-full border border-slate-200 rounded-lg pl-2.5 pr-14 py-2 text-base placeholder:text-sm focus:outline-none focus:ring-2" style={{ "--tw-ring-color": ACCENT }} />
             <UnitSelect label="補填重量單位" value={x.actualUnit} options={["mg", "g"]} onChange={(u) => onActualChange({ actualUnit: u })} />
           </div>
         </div>
@@ -2211,7 +2212,8 @@ function SwipeToDeleteRow({ onDelete, disabled, children }) {
   }
 
   return (
-    <div className="relative overflow-x-hidden rounded-lg">
+    // 只在滑開時裁切：平常要讓試劑選單能超出這一列
+    <div className={`relative rounded-lg ${offset < 0 ? "overflow-x-hidden" : ""}`}>
       {/* 只在滑動時才放刪除鈕，避免紅色從圓角邊緣透出來 */}
       {!disabled && (offset < 0 || dragging) && (
         <div className="absolute inset-y-0 right-0 flex" style={{ width: SWIPE_DELETE_WIDTH }}>
@@ -2241,37 +2243,37 @@ function SwipeToDeleteRow({ onDelete, disabled, children }) {
 
 function ReagentPicker({ db, samples = [], recent = [], value, onSelect, onNameChange, placeholder }) {
   const [open, setOpen] = useState(false);
-  const [anchor, setAnchor] = useState(null);
+  const [menu, setMenu] = useState(null);
   const inputRef = useRef(null);
 
+  // 選單直接接在輸入框上下（absolute），畫面放大、捲動或鍵盤推動時都會跟著輸入框走；
+  // 這裡只決定往下或往上開，以及最多多高。
   useEffect(() => {
     if (!open) return;
-    function reposition() {
-      if (inputRef.current) {
-        const r = inputRef.current.getBoundingClientRect();
-        // visualViewport 是扣掉手機鍵盤後真正看得到的範圍；下面放不下就往上開
-        const vv = window.visualViewport;
-        const viewTop = vv ? vv.offsetTop : 0;
-        const below = viewTop + (vv ? vv.height : window.innerHeight) - r.bottom - 12;
-        const above = r.top - viewTop - 12;
-        const up = below < 220 && above > below;
-        setAnchor({
-          top: up ? r.top - 4 : r.bottom + 4, left: r.left, width: r.width,
-          transform: up ? "translateY(-100%)" : undefined,
-          maxHeight: Math.max(120, Math.min(270, up ? above : below)),
-        });
-      }
+    function place() {
+      if (!inputRef.current) return;
+      const r = inputRef.current.getBoundingClientRect();
+      // visualViewport 是扣掉手機鍵盤後真正看得到的範圍；下面放不下就往上開
+      const vv = window.visualViewport;
+      const viewTop = vv ? vv.offsetTop : 0;
+      // 底部導覽列會蓋住畫面最下面，不能算進可用空間
+      const navTop = document.querySelector("[data-bottom-nav]")?.getBoundingClientRect().top ?? Infinity;
+      const viewBottom = Math.min(viewTop + (vv ? vv.height : window.innerHeight), navTop);
+      const areaTop = inputRef.current.closest("[data-scroll-area]")?.getBoundingClientRect().top ?? 0;
+      const below = viewBottom - r.bottom - 12;
+      const above = r.top - Math.max(viewTop, areaTop) - 12;
+      const up = below < 220 && above > below;
+      setMenu({ up, maxHeight: Math.max(120, Math.min(270, up ? above : below)) });
     }
-    reposition();
-    window.addEventListener("scroll", reposition, true);
-    window.addEventListener("resize", reposition);
-    window.visualViewport?.addEventListener("resize", reposition);
-    window.visualViewport?.addEventListener("scroll", reposition);
+    place();
+    const vv = window.visualViewport;
+    window.addEventListener("resize", place);
+    vv?.addEventListener("resize", place);
+    vv?.addEventListener("scroll", place);
     return () => {
-      window.visualViewport?.removeEventListener("resize", reposition);
-      window.visualViewport?.removeEventListener("scroll", reposition);
-      window.removeEventListener("scroll", reposition, true);
-      window.removeEventListener("resize", reposition);
+      window.removeEventListener("resize", place);
+      vv?.removeEventListener("resize", place);
+      vv?.removeEventListener("scroll", place);
     };
   }, [open]);
 
@@ -2292,15 +2294,16 @@ function ReagentPicker({ db, samples = [], recent = [], value, onSelect, onNameC
         onChange={(e) => { onNameChange(e.target.value); setOpen(true); }}
         onFocus={() => setOpen(true)}
         placeholder={placeholder}
-        className="w-full border border-slate-200 rounded-lg px-2.5 py-2 text-sm focus:outline-none focus:ring-2"
+        className="w-full border border-slate-200 rounded-lg px-2.5 py-2 text-base placeholder:text-sm focus:outline-none focus:ring-2"
         style={{ "--tw-ring-color": ACCENT }} />
 
-      {open && anchor && (
+      {open && menu && (
         <>
           <div className="fixed inset-0 z-30" onClick={() => setOpen(false)} />
           <div
-            className="fixed z-40 bg-white border border-slate-300 rounded-lg shadow-lg overflow-y-auto"
-            style={{ ...anchor, WebkitOverflowScrolling: "touch" }}
+            data-menu="reagent"
+            className={`absolute left-0 w-full z-40 bg-white border border-slate-300 rounded-lg shadow-lg overflow-y-auto overscroll-contain ${menu.up ? "bottom-full mb-1" : "top-full mt-1"}`}
+            style={{ maxHeight: menu.maxHeight, WebkitOverflowScrolling: "touch" }}
             onTouchStart={(e) => e.stopPropagation()}
             onTouchMove={(e) => e.stopPropagation()}
             onTouchEnd={(e) => e.stopPropagation()}
