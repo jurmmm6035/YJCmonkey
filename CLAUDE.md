@@ -53,7 +53,7 @@ src/
 scripts/
   update_reagent_db.py       用新藥冊 xlsx 更新 default-reagent-db.json
   e2e_test.py                Playwright 端對端測試（22 項）
-  e2e_safety_test.py         輸入防呆、匯入匯出、備份、搜尋、體積基準、溶劑與產率、選單位置測試（92 項）
+  e2e_safety_test.py         輸入防呆、匯入匯出、備份、搜尋、體積基準、溶劑與產率、選單位置、存回藥冊測試（109 項）
 vite.config.js               base 由 VITE_BASE_PATH 決定（Actions 會設成 /YJCmonkey/）
 capacitor.config.json        appId com.yjclab.reactioncalculator
 ```
@@ -72,7 +72,7 @@ capacitor.config.json        appId com.yjclab.reactioncalculator
 
 | key | 內容 |
 |---|---|
-| `reagent-db` | 試劑資料庫陣列：`{id, name, cas, mw, location, density, molarity, purity}` |
+| `reagent-db` | 試劑資料庫陣列：`{id, name, cas, mw, location, density, molarity, purity, userSet?}`；`userSet` 是使用者自己改過的欄位名稱，更新內建藥冊時以使用者的為準 |
 | `reagent-db-version` | 已合併的內建藥冊版本（JSON 字串，例如 `"2026-11-YJC"`） |
 | `saved-reactions` | 範本：`{id, name, savedAt, rows, extras}` |
 | `calc-history` | 自動紀錄：`{id, name, autoName, savedAt, rows, extras}`，最多 200 筆 |
@@ -110,7 +110,8 @@ capacitor.config.json        appId com.yjclab.reactioncalculator
 - **自動記錄**：有用量基準 + 至少兩個有名字的試劑時，停止輸入 1.5 秒自動記錄；App 切到背景時立即記錄。同一次計算只更新同一筆紀錄。⋯ 選單的「固定這筆紀錄」會讓之後的修改另開新的一筆
 - **回上一步**：名稱旁的 ↶ 按鈕；同一個欄位連續打字只算一步。刪除、清除、載入、切換基準之後，toast 也有「復原」
 - 結果數字點一下複製；輸入框內有單位後綴（g/mol、equiv）
-- 「純度・液體」展開區：狀態（固體／純液體／溶液）、純度、記住為樣品化合物
+- 「純度・液體」展開區：藥品位置、狀態（固體／純液體／溶液）、純度、存回藥冊、記住為樣品化合物
+- **存回藥冊**：密度／濃度／純度跟藥冊不同時才出現，按了才存（不要改成自動存：不同瓶濃度可能不同）。每種只記一個，蓋掉舊值前先問；存密度會清掉濃度，反之亦然。只認從清單選的試劑（`findDbEntry`）
 - 紀錄頁合併範本與自動紀錄，用「全部／範本／自動紀錄」篩選；資料庫頁搜尋在最上方
 - **備份／還原**（資料庫頁最下面）：一個 .json 檔包含範本、自動紀錄、樣品、試劑資料庫。還原是合併，不刪現有資料；範本和紀錄留較新的，試劑和樣品以備份為準
 - 試劑欄沒打字時顯示「最近使用」；資料庫頁一次畫 60 筆，捲到底自動接著顯示

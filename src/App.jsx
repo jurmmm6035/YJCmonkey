@@ -169,7 +169,10 @@ function migrateReagentDb(local, bundled) {
     const parts = locationParts(l.location);
     const ownParts = parts.filter((p) => !MANAGED_LABELS.has(labelOf(p)));
     if (match) {
+      const own = l.userSet || [];
+      if (own.length) match.userSet = own;
       for (const f of ["density", "molarity", "purity"]) {
+        if (own.includes(f)) { match[f] = String(l[f] ?? ""); continue; } // 使用者自己存回藥冊的，優先於內建值
         if (l[f] !== undefined && l[f] !== null && String(l[f]) !== "" && !match[f]) match[f] = String(l[f]);
       }
       match.location = mergeLocations(match.location, ownParts.join("、"));
@@ -325,6 +328,38 @@ const SOURCE_LABELS = { mw: "分子量", density: "密度", molarity: "濃度", 
 function staleFields(row) {
   if (!row.source || isBlank(row.name) || nameKey(row.name) === nameKey(row.source.name)) return [];
   return Object.keys(SOURCE_LABELS).filter((f) => !isBlank(row[f]) && String(row[f]) === String(row.source[f] ?? ""));
+}
+
+// ---------- 存回藥冊 ----------
+
+const DB_VALUE_TEXT = { density: (v) => `密度 ${v} g/mL`, molarity: (v) => `濃度 ${v} M`, purity: (v) => `純度 ${v}%` };
+
+// 這一列對應藥冊裡的哪一筆。只認從清單選的試劑；名稱改掉之後就不算同一個
+function findDbEntry(row, dbIndex) {
+  if (isBlank(row.cas) && !row.source) return null;
+  const entry = isBlank(row.cas) ? dbIndex.byName.get(nameKey(row.name)) : dbIndex.byCas.get(nameKey(row.cas));
+  return entry && nameKey(entry.name) === nameKey(row.name) ? entry : null;
+}
+
+// 這一列有哪些數值跟藥冊不同、可以存回去；沒有就回傳 null。看不懂或不合理的數字不能存
+function dbChanges(row, entry) {
+  if (!entry) return null;
+  const patch = {};
+  const add = (f, max = Infinity) => {
+    const v = toNumber(row[f], UNIT[f]);
+    if (v > 0 && v <= max && v !== toNumber(entry[f], UNIT[f])) patch[f] = String(v);
+  };
+  if (row.liquidMode === "density") add("density");
+  if (row.liquidMode === "molarity") add("molarity");
+  // 純度 ≤ 1 多半是把 60% 填成 0.6，畫面會先問，改好才能存；空白等於 100%
+  else if (toNumber(row.purity, UNIT.purity) > 1 && !(isBlank(entry.purity) && toNumber(row.purity, UNIT.purity) === 100)) add("purity", 100);
+  // 一瓶藥不是純液體就是溶液：存了其中一種就清掉另一種，下次才會帶入正確的狀態
+  if (patch.density && !isBlank(entry.molarity)) patch.molarity = "";
+  if (patch.molarity && !isBlank(entry.density)) patch.density = "";
+  const fields = Object.keys(patch);
+  if (fields.length === 0) return null;
+  const list = (src) => fields.filter((f) => !isBlank(src[f])).map((f) => DB_VALUE_TEXT[f](src[f])).join("、");
+  return { patch, newText: list(patch), oldText: list(entry) };
 }
 
 // 這一列需要提醒使用者的事。error = 這列（或整個反應）因此算不出來；warn = 算得出來但很可能不是本意
@@ -979,6 +1014,17 @@ export default function ReactionCalculator() {
     return saveSampleCompound({ id: "product", sampleCode: code, name: known ? known.name : code, mw: extrasRef.current.productMw });
   }
 
+  // 存回藥冊：會蓋掉藥冊原有的數值時先問
+  const [confirmDbSave, setConfirmDbSave] = useState(null);
+  function saveToDb(entry, change, confirmKey) {
+    if (change.oldText && confirmDbSave !== confirmKey) { setConfirmDbSave(confirmKey); return; }
+    const prev = dbRef.current;
+    setDbPersist(prev.map((d) => (d.id === entry.id
+      ? { ...d, ...change.patch, userSet: [...new Set([...(d.userSet || []), ...Object.keys(change.patch)])] } : d)));
+    setConfirmDbSave(null);
+    showToast(`已存回藥冊：${change.newText}`, "success", { label: "復原", fn: () => setDbPersist(prev) });
+  }
+
   function deleteSampleCompound(code) {
     const prev = samplesRef.current;
     setSamples(prev.filter((s) => s.code !== code));
@@ -1130,7 +1176,11 @@ export default function ReactionCalculator() {
     for (const l of local) {
       const match = nameKey(l.cas) ? byCas.get(nameKey(l.cas)) : byName.get(nameKey(l.name));
       if (!match) { extra.push(ids.has(l.id) ? { ...l, id: uid() } : l); continue; }
-      for (const f of ["density", "molarity", "purity"]) if (isBlank(match[f]) && !isBlank(l[f])) match[f] = l[f];
+      for (const f of ["density", "molarity", "purity"]) {
+        if (!isBlank(match[f]) || isBlank(l[f]) || match.userSet?.includes(f)) continue;
+        match[f] = l[f];
+        if (l.userSet?.includes(f)) match.userSet = [...(match.userSet || []), f];
+      }
       const own = new Set(locationParts(match.location).map(labelOf));
       match.location = mergeLocations(match.location, locationParts(l.location).filter((p) => !own.has(labelOf(p))).join("、"));
     }
@@ -1203,10 +1253,15 @@ export default function ReactionCalculator() {
       return;
     }
     const name = editBuffer.name.trim();
-    setDbPersist(dbRef.current.map((d) => (d.id === id ? {
-      ...d, name, cas: editBuffer.cas.trim(), mw, location: editBuffer.location.trim(),
-      density: editBuffer.density.trim(), molarity: editBuffer.molarity.trim(), purity: editBuffer.purity.trim(),
-    } : d)));
+    setDbPersist(dbRef.current.map((d) => {
+      if (d.id !== id) return d;
+      const values = { density: editBuffer.density.trim(), molarity: editBuffer.molarity.trim(), purity: editBuffer.purity.trim() };
+      const changed = Object.keys(values).filter((f) => values[f] !== String(d[f] ?? ""));
+      return {
+        ...d, name, cas: editBuffer.cas.trim(), mw, location: editBuffer.location.trim(), ...values,
+        ...(changed.length ? { userSet: [...new Set([...(d.userSet || []), ...changed])] } : {}),
+      };
+    }));
     setEditingDbId(null);
     showToast(`已更新「${name}」`);
   }
@@ -1222,12 +1277,14 @@ export default function ReactionCalculator() {
   }, [deferredFilter, tab]);
 
   // 「最近使用」只記名稱和 CAS，顯示時回資料庫拿最新的分子量、密度等；資料庫裡已經沒有的就不顯示
+  const dbIndex = useMemo(() => ({
+    byCas: new Map(db.filter((d) => d.cas).map((d) => [nameKey(d.cas), d])), byName: indexByName(db),
+  }), [db]);
   const recentEntries = useMemo(() => {
-    const byCas = new Map(db.filter((d) => d.cas).map((d) => [nameKey(d.cas), d]));
-    const byName = indexByName(db);
+    const { byCas, byName } = dbIndex;
     const found = recentReagents.map((r) => (nameKey(r.cas) ? byCas.get(nameKey(r.cas)) : byName.get(nameKey(r.name)))).filter(Boolean);
     return [...new Set(found)].slice(0, RECENT_LIMIT);
-  }, [db, recentReagents]);
+  }, [dbIndex, recentReagents]);
 
   async function handleCopy(text) {
     if (!text || text === "—") return;
@@ -1378,6 +1435,9 @@ export default function ReactionCalculator() {
                 const { chips, mmolText } = resultChips(row, result, isBase);
                 const tags = rowModifierTags(row);
                 const isMore = !!moreOpen[row.id];
+                const dbEntry = isMore ? findDbEntry(row, dbIndex) : null;
+                const dbChange = dbChanges(row, dbEntry);
+                const dbSaveKey = dbChange && `${row.id}|${dbEntry.id}|${dbChange.oldText}|${dbChange.newText}`;
                 const equivHasPercent = isPercentText(row.equivInput);
                 return (
                   <SwipeToDeleteRow key={row.id} onDelete={() => removeRow(row.id)} disabled={rows.length <= 1}>
@@ -1460,6 +1520,15 @@ export default function ReactionCalculator() {
 
                     {isMore && (
                       <div className="mt-2 p-2.5 rounded-lg bg-white border border-slate-200 space-y-3">
+                        {dbEntry && locationParts(dbEntry.location).length > 0 && (
+                          <div data-part="location">
+                            <div className="text-[11px] text-slate-500 mb-1">藥品位置</div>
+                            {locationParts(dbEntry.location).map((p) => (
+                              <div key={p} className="text-sm text-slate-700 leading-snug break-words">{p}</div>
+                            ))}
+                          </div>
+                        )}
+
                         {/* 狀態：固體 / 純液體（密度）/ 溶液（濃度） */}
                         <div>
                           <div className="text-[11px] text-slate-500 mb-1">狀態</div>
@@ -1509,6 +1578,27 @@ export default function ReactionCalculator() {
                             </span>
                           </div>
                         </div>
+
+                        {/* 填的數值跟藥冊不同才出現；按了才存 */}
+                        {dbChange && (
+                          <div data-part="save-db" className="flex items-center gap-2 flex-wrap text-xs rounded-lg bg-sky-50 px-2.5 py-2">
+                            {dbChange.oldText && confirmDbSave === dbSaveKey ? (
+                              <>
+                                <span className="flex-1 min-w-[150px] text-amber-700 leading-snug">藥冊原本是{dbChange.oldText}，要改成{dbChange.newText}嗎？</span>
+                                <button type="button" onClick={() => saveToDb(dbEntry, dbChange, dbSaveKey)}
+                                  className="px-3 py-2 rounded-lg text-white bg-amber-600 font-medium">改成新的</button>
+                                <button type="button" onClick={() => setConfirmDbSave(null)}
+                                  className="px-3 py-2 rounded-lg border border-slate-200 bg-white text-slate-500">取消</button>
+                              </>
+                            ) : (
+                              <>
+                                <span className="flex-1 min-w-[110px] text-slate-600 leading-snug">{dbChange.newText}<br />下次選這個試劑自動帶入</span>
+                                <button type="button" onClick={() => saveToDb(dbEntry, dbChange, dbSaveKey)}
+                                  className="px-3 py-2 rounded-lg border bg-white font-medium" style={{ borderColor: ACCENT, color: ACCENT }}>存回藥冊</button>
+                              </>
+                            )}
+                          </div>
+                        )}
 
                         {/* 記住為樣品化合物 */}
                         <div>

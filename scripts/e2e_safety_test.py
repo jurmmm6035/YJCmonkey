@@ -3,7 +3,7 @@
 
 用法跟 e2e_test.py 一樣（先 build + preview），兩支互不影響，可以同時跑：
     python scripts/e2e_safety_test.py [網址，預設 http://localhost:4173/] [組別]
-沒指定組別時，六組（input / csv / backup / device / search / features）會同時跑。
+沒指定組別時，七組（input / csv / backup / device / search / features / savedb）會同時跑。
 """
 import json, os, re, subprocess, sys, tempfile
 from playwright.sync_api import sync_playwright
@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUNDLED = json.load(open(os.path.join(ROOT, "src", "default-reagent-db.json"), encoding="utf-8"))
 TMP = tempfile.mkdtemp(prefix="yjc-e2e-")
 IPHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
-GROUPS = ["input", "csv", "backup", "device", "search", "features"]
+GROUPS = ["input", "csv", "backup", "device", "search", "features", "savedb"]
 results, errors = [], []
 
 if len(sys.argv) < 3:
@@ -452,6 +452,80 @@ with sync_playwright() as p:
         page.locator("button:has-text('Old one')").first.click()
         page.locator("button:has-text('載入到計算頁')").click(); page.wait_for_timeout(200)
         check("舊版範本照常載入", "100 mg" in text(1) and conc.input_value() == "", text(1))
+
+    if GROUP == "savedb":
+        page = fresh(browser.new_context(**phone))
+        names = page.locator('input[placeholder="名稱/代號/CAS"]')
+        row = lambda i: page.locator("div.space-y-2 > div").nth(i)
+        more = lambda i: row(i).locator("button:has(svg.lucide-sliders-horizontal), button:has-text('純度・液體')").first
+        save, loc = page.locator("[data-part=save-db]"), page.locator("[data-part=location]")
+        toast = lambda label: page.locator(f"button:has-text('{label}')").last.click()
+
+        def pick(i, q):
+            names.nth(i).fill(q); page.wait_for_timeout(150)
+            page.locator("div[data-menu=reagent] button").first.dispatch_event("mousedown"); page.wait_for_timeout(100)
+
+        def entry(cas):
+            return next(d for d in stored(page, "reagent-db") if d["cas"] == cas)
+
+        def fill(label, v):
+            row(0).locator(f'input[placeholder="{label}"]').fill(v); page.wait_for_timeout(50)
+
+        # ---------- 位置 ----------
+        pick(0, "aniline"); more(0).click(); page.wait_for_timeout(100)
+        want = [p for p in next(d for d in BUNDLED if d["cas"] == "62-53-3")["location"].split("、")]
+        check("展開區列出藥冊裡的所有位置", loc.inner_text().split("\n")[1:] == want, [loc.inner_text(), want])
+        check("沒改數字時不出現存回藥冊", save.count() == 0)
+
+        # ---------- 存密度與純度 ----------
+        row(0).locator("button:has-text('純液體')").click()
+        fill("密度", "1.02")
+        check("填了密度出現存回藥冊、還沒存", "密度 1.02 g/mL" in save.inner_text() and not entry("62-53-3").get("density"))
+        fill("100", "600")
+        check("不合理的純度不能存", "純度" not in save.inner_text(), save.inner_text())
+        fill("100", "0.6")
+        check("純度 0.6 改好之前不能存", "純度" not in save.inner_text(), save.inner_text())
+        fill("100", "100")
+        check("純度 100 等於沒填，不用存", "純度" not in save.inner_text(), save.inner_text())
+        fill("100", "98%"); fill("密度", "1,5")
+        check("看不懂的密度不能存、純度可以", "密度" not in save.inner_text() and "純度 98%" in save.inner_text(), save.inner_text())
+        fill("密度", "1.02")
+        save.locator("button").click(); page.wait_for_timeout(100)
+        e = entry("62-53-3")
+        check("存進藥冊、按鈕消失", (e["density"], e["purity"]) == ("1.02", "98") and save.count() == 0, e)
+        pick(1, "aniline")
+        check("下次選同一個試劑自動帶入", "密度 1.02" in row(1).inner_text() and "純度 98%" in row(1).inner_text(), row(1).inner_text())
+
+        # ---------- 蓋掉舊值先問、復原 ----------
+        fill("密度", "1.05")
+        save.locator("button").click(); page.wait_for_timeout(50)
+        check("要蓋掉舊數字時先問", "藥冊原本是密度 1.02 g/mL，要改成密度 1.05 g/mL嗎" in save.inner_text() and entry("62-53-3")["density"] == "1.02", save.inner_text())
+        save.locator("button:has-text('取消')").click()
+        check("取消不會存", entry("62-53-3")["density"] == "1.02" and "存回藥冊" in save.inner_text())
+        save.locator("button").click(); fill("密度", "1.06")
+        check("問到一半改數字要重新問", "存回藥冊" in save.inner_text(), save.inner_text())
+        save.locator("button").click(); save.locator("button:has-text('改成新的')").click(); page.wait_for_timeout(100)
+        check("確認後才蓋掉", entry("62-53-3")["density"] == "1.06")
+        toast("復原"); page.wait_for_timeout(100)
+        check("存回藥冊可以復原", entry("62-53-3")["density"] == "1.02")
+
+        # ---------- 純液體改成溶液 ----------
+        row(0).locator("button:has-text('溶液')").click(); fill("濃度", "2.5")
+        save.locator("button").click(); save.locator("button:has-text('改成新的')").click(); page.wait_for_timeout(100)
+        e = entry("62-53-3")
+        pick(1, "aniline")
+        check("改存濃度會清掉密度，下次帶入溶液", (e["density"], e["molarity"]) == ("", "2.5") and "2.5 M" in row(1).inner_text(), [e, row(1).inner_text()])
+
+        # ---------- 不是藥冊試劑 ----------
+        names.nth(0).fill("Compound X"); page.mouse.click(5, 5); fill("濃度", "3")
+        check("名稱改掉後不能存、不顯示位置", save.count() == 0 and loc.count() == 0)
+
+        # ---------- 內建藥冊更新後保留使用者存的濃度 ----------
+        pick(0, "14092-04-7"); fill("濃度", "0.7")
+        save.locator("button").click(); save.locator("button:has-text('改成新的')").click(); page.wait_for_timeout(100)
+        page.evaluate("localStorage.setItem('reaction-calc:reagent-db-version', JSON.stringify('old'))")
+        page.reload(); page.wait_for_timeout(700)
+        check("更新內建藥冊後保留存過的數字", entry("14092-04-7")["molarity"] == "0.7" and (entry("62-53-3")["density"], entry("62-53-3")["molarity"], entry("62-53-3")["purity"]) == ("", "2.5", "98"), entry("14092-04-7"))
 
     browser.close()
 
